@@ -287,7 +287,7 @@ Estado a 20/11: M1–M5 continuam em aberto; M6 e M7 são novas.
 - *Recomendação:* 5–10 entrevistas em Águas Santas antes de fechar o plano (Análise §15, "Próximo estudo").
 
 **M6. GrowNear Pro: 5 €/mês e 10 % de adesão desde o mês 13? (novo)**
-- *Contexto:* decidido a 20/11 (PP1) para aproximar receitas e gastos. Não há base no inquérito (só se inquiriram compradores). O Plano Organizacional (§1) e o Plano de Produção ainda dizem "ano 3".
+- *Contexto:* decidido a 20/11 (PP1) para aproximar receitas e gastos. Não há base no inquérito (só se inquiriram compradores). O Plano Organizacional (§1) e o Plano de Produção já foram alinhados com o mês 13.
 - *Recomendação:* confirmar no grupo; perguntar o preço e a adesão nas entrevistas a produtores (M5); alinhar os outros planos.
 
 **M7. Compradores que a oferta não serve. (novo)**

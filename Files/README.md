@@ -27,6 +27,9 @@ Pasta `Entrega_2_Plano_Negocio/`
 
 | O quê | Ficheiro |
 |---|---|
+| **Decisões e tarefas da semana 11** (página para a reunião de 26/11; não entregável) | `GrowNear_Decisoes_Semana_11.html` |
+| **I. Sumário Executivo** (rascunho) | `Sumario_Executivo/GrowNear_Sumario_Executivo.md` |
+| **II. Apresentação do Negócio** (rascunho; campos a preencher pelo grupo) | `Apresentacao_Negocio/GrowNear_Apresentacao_Negocio.md` |
 | Análise dos resultados do inquérito (IC, testes, segmentos) | `Analise_Inquerito/GrowNear_Analise_Resultados.md` |
 | Cálculos da análise (`node GrowNear_Analise_Estatistica.js`) | `Analise_Inquerito/GrowNear_Analise_Estatistica.js` |
 | **Plano Organizacional** | `Plano_Organizacional/GrowNear_Plano_Organizacional.md` / `.html` |
@@ -35,7 +38,7 @@ Pasta `Entrega_2_Plano_Negocio/`
 | Fluxogramas dos processos do comprador e do produtor (draw.io + imagem) | `Fluxogramas/GrowNear_Fluxograma_Comprador.drawio` / `.svg`, `Fluxogramas/GrowNear_Fluxograma_Vendedor.drawio` / `.svg` |
 | **Plano de Marketing** (rascunho) | `Plano_Marketing/GrowNear_Plano_Marketing.md` |
 | **Plano Financeiro** | `Plano_Financeiro/GrowNear_Plano_Financeiro.md` |
-| Modelo financeiro (Excel, fórmulas vivas, 10 anos; respostas do professor de 19/11 aplicadas a 20/11) | `Plano_Financeiro/GrowNear_Plano_Financeiro.xlsx` |
+| Modelo financeiro (Excel, fórmulas vivas, 10 anos; respostas do professor de 19/11 aplicadas a 20/11; a 26/11, mapas da FAP do IAPMEI: fluxos por atividade, rácios e WACC) | `Plano_Financeiro/GrowNear_Plano_Financeiro.xlsx` |
 | Valores do inquérito para o Excel (`node GrowNear_Plano_Financeiro.js`) | `Plano_Financeiro/GrowNear_Plano_Financeiro.js` |
 
 Os dois scripts Node leem as respostas em `Entrega_1_Ideia_Estudo_Mercado/Estudo_Mercado/`.

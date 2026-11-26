@@ -1,0 +1,409 @@
+<!doctype html>
+<html lang="pt-PT">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Decisões da semana 11</title>
+<style>
+:root{
+  --bg:#f7f6f2; --card:#ffffff; --ink:#1d2321; --muted:#5d6763; --line:#dfe3df;
+  --accent:#2f7d4f; --accent-soft:#e3f1e8; --warn:#9a5b00; --warn-soft:#fbf0dc; --bad:#a23b2c; --rec:#2f7d4f;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --bg:#141816; --card:#1c211f; --ink:#e7ebe8; --muted:#9aa5a0; --line:#2e3532;
+    --accent:#6cc28f; --accent-soft:#1f3328; --warn:#e3a94b; --warn-soft:#33291a; --bad:#e8826f; --rec:#6cc28f;
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#141816; --card:#1c211f; --ink:#e7ebe8; --muted:#9aa5a0; --line:#2e3532;
+  --accent:#6cc28f; --accent-soft:#1f3328; --warn:#e3a94b; --warn-soft:#33291a; --bad:#e8826f; --rec:#6cc28f;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+main{max-width:900px;margin:0 auto;padding:32px 16px 80px}
+h1{font-size:1.9rem;line-height:1.2;margin:0 0 4px}
+h2{font-size:1.3rem;margin:44px 0 12px;padding-bottom:6px;border-bottom:2px solid var(--line)}
+h3{font-size:1.08rem;margin:0 0 6px}
+p{margin:0 0 10px}
+.sub{color:var(--muted);margin-bottom:24px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:18px 18px 14px;margin:14px 0}
+.ctx{color:var(--muted);font-size:.95rem}
+.tag{display:inline-block;font-size:.75rem;font-weight:600;padding:2px 8px;border-radius:99px;background:var(--accent-soft);color:var(--accent);margin-right:6px;vertical-align:middle}
+.tag.warn{background:var(--warn-soft);color:var(--warn)}
+.opt{display:flex;gap:10px;align-items:flex-start;border:1px solid var(--line);border-radius:10px;padding:10px 12px;margin:8px 0;cursor:pointer}
+.opt:hover{border-color:var(--accent)}
+.opt input{margin-top:5px;accent-color:var(--accent);flex:none}
+.opt b{display:block}
+.opt .d{color:var(--muted);font-size:.93rem;display:block}
+.opt.rec b::after{content:" · Recomendado";color:var(--rec);font-weight:600;font-size:.85rem}
+.opt:has(input:checked){border-color:var(--accent);background:var(--accent-soft)}
+.pc{display:grid;grid-template-columns:1fr 1fr;gap:4px 16px;margin-top:6px;font-size:.9rem}
+.pc ul{margin:0;padding-left:18px}
+.pc .h{font-weight:600;font-size:.8rem;text-transform:uppercase;letter-spacing:.03em}
+.pro .h{color:var(--accent)} .con .h{color:var(--bad)}
+@media (max-width:620px){.pc{grid-template-columns:1fr}}
+.recbox{border-left:3px solid var(--accent);padding:6px 10px;margin:10px 0 4px;font-size:.93rem;background:var(--accent-soft);border-radius:0 8px 8px 0}
+textarea{width:100%;min-height:54px;margin-top:6px;padding:8px 10px;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink);font:inherit;font-size:.93rem}
+table{width:100%;border-collapse:collapse;font-size:.93rem}
+th,td{text-align:left;padding:8px 6px;border-bottom:1px solid var(--line);vertical-align:top}
+th{color:var(--muted);font-weight:600}
+td.n{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
+select{font:inherit;padding:4px 6px;border-radius:6px;border:1px solid var(--line);background:var(--bg);color:var(--ink);max-width:100%}
+ul{margin:4px 0 10px;padding-left:20px}
+li{margin:3px 0}
+.affects{font-size:.85rem;color:var(--muted);margin-top:8px}
+.btn{font:inherit;font-weight:600;background:var(--accent);color:var(--bg);border:0;border-radius:8px;padding:10px 16px;cursor:pointer}
+#summary{width:100%;min-height:280px;font-family:ui-monospace,Consolas,monospace;font-size:.85rem}
+.wrap{overflow-x:auto}
+code{overflow-wrap:anywhere}
+.ok{color:var(--accent);font-weight:600} .no{color:var(--bad);font-weight:600}
+@media print{.btn,#summary,textarea:placeholder-shown{display:none}.card{break-inside:avoid}}
+</style>
+</head>
+<body>
+<main>
+<h1>GrowNear: decisões e tarefas da semana 11</h1>
+<p class="sub">Reunião de grupo · 26/11/2026 · Semana 11 (Plano financeiro: ferramentas em Excel) · Faltam ≈ 3 semanas para a entrega e apresentação final (19/12)</p>
+
+<div class="card">
+  <h3>Como usar esta página</h3>
+  <p class="ctx">Cada decisão tem o contexto, as opções com prós e contras e uma recomendação, que é só um ponto de partida. Marquem a opção escolhida e anotem as razões. Na secção de tarefas, escolham um responsável. As escolhas ficam guardadas neste browser. No fim, o botão <b>Copiar resumo</b> gera o texto para colar no Claude e atualizar o modelo e os planos.</p>
+  <p class="ctx">Números do cenário de referência do modelo <code>Plano_Financeiro/GrowNear_Plano_Financeiro.xlsx</code> (decisões de 20/11), salvo indicação. Os detalhes estão no <code>GrowNear_Plano_Financeiro.md</code> (§8–§10), no Plano de Marketing (§7) e no Plano Organizacional (§13.3).</p>
+</div>
+
+<h2>1. Onde estamos</h2>
+
+<div class="card">
+  <h3>O que foi feito hoje (26/11), sem precisar de decisão</h3>
+  <ul>
+    <li><b>Ferramenta FAP do IAPMEI</b> (o Excel da aula, <code>Inovel.Context/FAP5_anos_V8.xlsm</code>) guardada no repositório. Vem em branco. O professor já aceitou que se entregue o nosso Excel (PP7), por isso usámo-la como lista de verificação.</li>
+    <li>Acrescentado ao nosso Excel o que a FAP tem e nós não tínhamos:
+      <ul>
+        <li><b>fluxos de caixa anuais por atividade</b> (operacional, investimento, financiamento);</li>
+        <li><b>rácios financeiros</b> (autonomia, solvabilidade, endividamento, liquidez, margens, ROE, ROA, cobertura dos juros), com alertas para o art. 35.º do CSC e para os 15 % da Linha Impulsar;</li>
+        <li><b>verificação da taxa pelo WACC</b>: dá 9,7 %, perto dos 9 % do professor.</li>
+      </ul>
+      Os resultados do modelo não mudaram.</li>
+    <li>Corridas as variantes de capital próprio para a Q6 (abaixo).</li>
+    <li>Rascunhos dos capítulos que faltavam: <b>I. Sumário Executivo</b> e <b>II. Apresentação do Negócio</b> (<code>Sumario_Executivo/</code> e <code>Apresentacao_Negocio/</code>). Têm campos a preencher pelo grupo.</li>
+  </ul>
+</div>
+
+<div class="card">
+  <h3>Estado do Milestone 02</h3>
+  <div class="wrap"><table>
+    <tr><th>Capítulo</th><th>Peso</th><th>Estado</th></tr>
+    <tr><td>I. Sumário Executivo</td><td class="n">5 %</td><td>Rascunho (26/11); fecha-se no fim</td></tr>
+    <tr><td>II. Apresentação do Negócio</td><td class="n">10 %</td><td>Rascunho (26/11); faltam nomes, perfis e motivações</td></tr>
+    <tr><td>III. Plano de Marketing</td><td class="n">20 %</td><td>Rascunho com M1–M7 em aberto</td></tr>
+    <tr><td>IV. Estudo de Mercado</td><td class="n">10 %</td><td>Análise completa (IC, testes, segmentos)</td></tr>
+    <tr><td>V. Plano Organizacional</td><td class="n">10 %</td><td>Redigido; pontos em aberto na §13.3</td></tr>
+    <tr><td>VI. Plano Operacional</td><td class="n">10 %</td><td>Redigido, alinhado com o modelo de 20/11</td></tr>
+    <tr><td>VII. Plano Financeiro</td><td class="n">30 %</td><td>Completo (VI.1–VI.6 + mapas da FAP); decisões abaixo</td></tr>
+    <tr><td>VIII. Trabalho e apresentação</td><td class="n">5 %</td><td><span class="no">Por fazer:</span> relatório final (Word) e PowerPoint</td></tr>
+  </table></div>
+  <p class="affects">Pesos do slide do Milestone 02. R2 = 50 % da nota final, com mínimo de 8/20.</p>
+</div>
+
+<div class="card">
+  <h3>Calendário até à entrega</h3>
+  <div class="wrap"><table>
+    <tr><th>Semana</th><th>Data</th><th>Aula</th><th>Para nós</th></tr>
+    <tr><td>11 (esta)</td><td>26/11</td><td>Plano financeiro: Excel</td><td>Fechar as decisões desta página; perguntas ao professor</td></tr>
+    <tr><td>12</td><td>03/12</td><td>Plano organizacional: trabalho supervisionado</td><td>Modelo e planos atualizados com as decisões; levar dúvidas</td></tr>
+    <tr><td>13</td><td>10/12</td><td>Plano de negócio: trabalho supervisionado</td><td>Relatório final completo em rascunho; PowerPoint</td></tr>
+    <tr><td>14</td><td>17–19/12</td><td>Consolidação e apresentação final</td><td>Entrega e apresentação</td></tr>
+  </table></div>
+  <p class="affects">Datas da semana 12 em diante deduzidas do calendário da UC (aulas à quinta-feira); confirmar com o professor.</p>
+</div>
+
+<div id="questions"></div>
+
+<h2 id="tarefas">Tarefas (precisam de responsável, não de decisão)</h2>
+<div class="card">
+  <p class="ctx">Trabalho que não depende de escolher entre opções, mas que ninguém pode fazer por nós: contactos, entrevistas, dados e escrita. Escolham um responsável para cada uma.</p>
+  <div class="wrap"><table id="tasks"></table></div>
+</div>
+
+<h2>Resumo das decisões</h2>
+<div class="card">
+  <p class="ctx">Gerado a partir do que foi marcado acima. Copiem e colem no Claude para aplicar as decisões ao modelo e aos planos.</p>
+  <p><button class="btn" id="copy">Copiar resumo</button> <span id="copied" class="ctx"></span></p>
+  <textarea id="summary" readonly></textarea>
+</div>
+</main>
+
+<script>
+const MEMBERS = ["Bruno Lopes","Tiago Teixeira","Francisco Peixoto","António Guerra","Luis Santos","Todos"];
+
+const BLOCKS = [
+{title:"2. Confirmar o que já foi aplicado", qs:[
+ {id:"PP", title:"Decisões de 20/11 (respostas do professor, PP1–PP9)",
+  ctx:"A 20/11 aplicaram-se ao modelo e aos planos as respostas do professor de 19/11, no ramo <code>respostas-professor-19-11</code>, ainda fora da <code>main</code>. As principais: horizonte de 10 anos; taxa de 9 %; os 5 fundadores com salário desde o mês 1; zonas 1/4/8/12/16; GrowNear Pro a 10 % desde o mês 13; conversão 1 na referência; app como ativo intangível; Empreende XXI, +Emprego e Linha Impulsar; financiamento de 155 k€ + 455 k€.",
+  opts:[
+   {l:"Confirmar todas e juntar o ramo à main", rec:1, d:"Tudo o que se fez depois (incluindo hoje) assenta nestas decisões.",
+    pro:["Desbloqueia o resto do trabalho","Segue o que o professor disse"], con:["Fica o problema de fundo: VAL a 10 anos de −326 k€"]},
+   {l:"Confirmar com alterações (anotar quais)", d:"Por exemplo, voltar a 9 zonas ou retirar o GrowNear Pro do cenário base.",
+    pro:["O grupo apropria-se das escolhas"], con:["Cada alteração obriga a refazer números em 4 documentos","Voltar às zonas 1/3/5/7/9 dá acumulado de −798 k€"]},
+   {l:"Rejeitar e voltar ao modelo de 18/11", d:"Só os 2 fundadores pagos, 5 anos, 12 %.",
+    pro:["Menos financiamento (390 k€)"], con:["Contraria as respostas do professor (PP2, PP3, PP4)","Três fundadores sem salário durante anos foi visto como pouco credível"]}],
+  affects:"Todos os planos · Ramo git"}
+]},
+{title:"3. Financiamento e estrutura de capital", qs:[
+ {id:"Q6", title:"Capital próprio negativo (art. 35.º do CSC e Linha Impulsar)",
+  ctx:"Com 5 000 € de capital social, o capital próprio é negativo no fim do ano 1 (−112 k€) e nos anos 4–7 (até −70 k€). Em 5 dos 10 anos fica abaixo de metade do capital social: pelo art. 35.º do Código das Sociedades Comerciais, a gerência tem de propor medidas aos sócios. A Linha Impulsar exige ≥ 15 % de capitais próprios, e a autonomia financeira só passa os 15 % nos anos 2 e 3. Variantes corridas a 26/11; nenhuma muda o VAL, porque o VAL não depende do financiamento.",
+  table:[["Variante","CP negativo nos anos","Art. 35.º (anos)","Autonomia ≥ 15 % (anos)","A mais a angariar"],
+         ["Atual: 5 k€ + 455 k€ no mês 15","1, 4–7","1, 4–7","2, 3","—"],
+         ["Capital social 50 k€","1, 5","1, 4–6","2, 3, 6–10","+45 k€ (sócios)"],
+         ["2.ª tranche 545 k€ no mês 15","1","1","todos menos 1 e 5","+90 k€"],
+         ["2.ª tranche 455 k€ no mês 12","4–7","4–7","1–3","0"],
+         ["2.ª tranche 555 k€ no mês 12","nenhum","nenhum","todos","+100 k€"]],
+  opts:[
+   {l:"2.ª tranche de 555 k€ no mês 12", rec:1, d:"Antecipar o marco 2 de março para dezembro do ano 1 (6 meses de app, incluindo a época alta) e pedir mais 100 k€.",
+    pro:["Capital próprio positivo e autonomia ≥ 15 % nos 10 anos","Nunca há situação do art. 35.º","Caixa mínima sobe de 17 k€ para 48 k€ (mais folga)"],
+    con:["Mais 100 k€ a angariar e mais diluição dos sócios","Marco 2 decidido com menos dados (sem a 2.ª primavera)","Não resolve a condição de 15 % no pedido do empréstimo (mês 1)"]},
+   {l:"2.ª tranche de 545 k€ no mês 15", d:"Mantém o marco 2 em março; só aumenta a tranche.",
+    pro:["Mantém o calendário dos marcos","Capital próprio positivo a partir do ano 2"],
+    con:["Ano 1 continua com CP de −112 k€ (art. 35.º no fecho do 1.º ano)","Ano 5 fica nos 14 %, abaixo dos 15 %"]},
+   {l:"Capital social de 50 k€ (10 k€ por sócio)", d:"Os sócios põem mais 9 000 € cada um no arranque.",
+    pro:["Sinal de compromisso ao banco; 25 % de capitais no arranque (50 ÷ 200 k€)","Ajuda a cumprir a condição da Linha Impulsar no pedido"],
+    con:["9 000 € por sócio podem não estar disponíveis","Ainda há CP negativo nos anos 1 e 5"]},
+   {l:"Manter e explicar no plano", d:"Assumir as medidas do art. 35.º quando acontecerem (prestações suplementares dos sócios).",
+    pro:["Sem mudanças no modelo"],
+    con:["O júri vê um balanço com CP negativo em metade dos anos","O banco pode recusar a Linha Impulsar"]}],
+  affects:"Plano Financeiro (§5, §6, §8.2) · Pressupostos (Capital_social, Fin_adicional, Fin_adicional_mes) · Marcos do Plano de Produção §9 · Apresentação do Negócio"},
+ {id:"Q25", title:"Quem põe os 455 k€ (ou mais) da 2.ª tranche",
+  ctx:"A 2.ª tranche entra como capital próprio no marco 2. É demasiado para os sócios. Os apoios a fundo perdido encontrados (≈ 75 k€) já estão no modelo e não a substituem. Um investidor precisa de 3/4 dos votos para alterar o contrato de sociedade e dilui os 20 % de cada sócio.",
+  opts:[
+   {l:"Ronda com business angels ou capital de risco, ligada ao marco 2", rec:1, d:"Apresentar a 2.ª tranche como ronda de investimento, condicionada aos resultados da zona 1.",
+    pro:["Coerente com o financiamento por fases","Os investidores trazem rede e experiência (SWOT: \"Pouca experiência no setor\")"],
+    con:["Diluição: os sócios podem ficar com bastante menos de metade da empresa","Com VAL negativo na referência, o argumento para o investidor é o cenário otimista e as alavancas"]},
+   {l:"Mistura: investidor + 2.º empréstimo com garantia mútua", d:"Por exemplo, metade em capital e metade em dívida.",
+    pro:["Menos diluição"],
+    con:["Mais dívida piora a autonomia financeira (Q6)","Os juros pioram o resultado; a Linha Impulsar já está usada"]},
+   {l:"Crowdfunding de capital ou da comunidade", d:"Campanha junto dos utilizadores das zonas abertas.",
+    pro:["Liga-se à missão local; é marketing ao mesmo tempo"],
+    con:["Valores típicos bem abaixo de 455 k€","Incerto e trabalhoso"]}],
+  affects:"Plano Financeiro (§6, Q25) · Plano Organizacional (§3, órgãos sociais) · Apresentação"},
+ {id:"Q23", title:"Pagamentos aos produtores: Stripe Connect Express ou Standard",
+  ctx:"O modelo usa contas Express: a GrowNear paga ≈ 2 € por produtor com transferências no mês, e o produtor tem menos burocracia. Com contas Standard não há esse custo, mas o produtor paga a comissão sobre o valor do produto e trata da conta com a Stripe. Diferença no modelo: acumulado a 10 anos de −109 k€ (Standard) contra −456 k€ (Express); VAL de −130 k€ contra −326 k€.",
+  opts:[
+   {l:"Standard (a confirmar pelo CTO)", rec:1, d:"O produtor tem a sua conta Stripe; a GrowNear só cobra a taxa ao comprador.",
+    pro:["Melhora o acumulado em ≈ 350 k€: é a alavanca mais forte que não mexe no preço","Menos responsabilidade da GrowNear sobre os fundos"],
+    con:["Mais atrito para produtores não profissionais, e a oferta é o que limita as vendas","O produtor paga ≈ 1,5 % + 0,25 € quando o comprador paga na app (16 % preferem)"]},
+   {l:"Express (como está)", d:"A GrowNear paga o Connect e simplifica a vida ao produtor.",
+    pro:["Onboarding mais simples para quem vende por hobby"], con:["Custa ≈ 350 k€ em 10 anos"]},
+   {l:"Express no arranque, Standard a partir de um limiar", d:"Por exemplo, produtores com mais de X reservas por mês passam a Standard.",
+    pro:["Facilita a captação inicial"], con:["Mais complexo de explicar e de construir"]}],
+  affects:"Plano Financeiro (§4, §9) · Plano de Produção (custo por reserva) · Pressupostos (Connect_conta, Connect_payout_*)"}
+]},
+{title:"4. Pressupostos do modelo", qs:[
+ {id:"Q7", title:"Valor residual no VAL a 10 anos",
+  ctx:"A FAP calcula o VAL com valor residual e com perpetuidade com crescimento <i>g</i>. No nosso modelo está desligado (<code>Incluir_VR</code> = 0). No cenário de referência não muda nada, porque o fluxo do ano 10 é negativo (−556 €). Conta no otimista e nas variantes com lucro no ano 10.",
+  opts:[
+   {l:"Não incluir (prudência)", rec:1, d:"O VAL mede só os 10 anos.", pro:["Conservador; o horizonte já é longo"], con:["Subvaloriza o otimista e as variantes com lucro"]},
+   {l:"Incluir perpetuidade sem crescimento", d:"Liga-se <code>Incluir_VR</code> = 1 (já existe).", pro:["Mostra o valor de uma empresa que continua"], con:["Muito sensível ao fluxo do ano 10"]},
+   {l:"Incluir perpetuidade com crescimento g (como a FAP)", d:"Obriga a acrescentar <i>g</i> aos Pressupostos.", pro:["Igual à ferramenta do IAPMEI"], con:["Mais um pressuposto sem base; o plano não tem crescimento depois do ano 5 (Q29)"]}],
+  affects:"Plano Financeiro (§8) · Pressupostos (Incluir_VR)"},
+ {id:"Q30", title:"Inflação de preços e salários",
+  ctx:"A FAP usa 1 % de inflação por defeito e uma taxa de crescimento das remunerações. O nosso modelo tem taxa, FSE e salários constantes durante 10 anos, mas atualiza a 9 %, que é uma taxa nominal.",
+  opts:[
+   {l:"Manter constante e escrever que é uma simplificação", rec:1, d:"Uma nota no plano: valores a preços constantes.",
+    pro:["Sem trabalho; a taxa de 0,50 € + 5 % fica igual à testada no inquérito","A parte de 5 % já acompanha os preços dos produtos"],
+    con:["Fluxos a preços constantes com taxa nominal: incoerência pequena, que um júri atento pode apontar"]},
+   {l:"Inflação igual em receitas e custos (ex.: 2 %)", d:"Uma linha nova nos Pressupostos.",
+    pro:["Coerente com a taxa nominal","Igual ao que a FAP pede"], con:["A parte fixa (0,50 €) teria de subir com a inflação"]},
+   {l:"Só nos salários (ex.: 2 % ao ano)", d:"Aumentos salariais anuais.",
+    pro:["Mais prudente; mais realista para reter pessoas"], con:["Piora o resultado (≈ 3 k€ por ano a mais em pessoal, a crescer)"]}],
+  affects:"Pressupostos · Plano Financeiro · Plano Organizacional (§5.4, salários)"},
+ {id:"Q27", title:"Empreende XXI (fechado desde 23/06/2023)",
+  ctx:"O plano presume a reabertura em 2027, como o professor sugeriu (PP8): 40 285 € a fundo perdido (65 % no mês 3). Obriga a manter os postos pelo menos 2 anos, o que pode chocar com a regra de parar se o marco 2 falhar (mês 15). Sem o apoio: acumulado de −497 k€, faltam 38 k€ de financiamento, VAL de −362 k€.",
+  opts:[
+   {l:"Manter presumido, com o risco escrito", rec:1, d:"Como o professor disse; a variante sem o apoio fica na sensibilidade.",
+    pro:["Segue a PP8"], con:["Se não reabrir, faltam 38 k€"]},
+   {l:"Retirar do cenário base", d:"Aumenta a 1.ª ou a 2.ª tranche em ≈ 40 k€.",
+    pro:["Mais prudente"], con:["Contraria a indicação do professor"]},
+   {l:"Procurar um apoio alternativo em vigor", d:"Ex.: avisos do Portugal 2030 / Startup Portugal abertos em 2027 (a pesquisar).",
+    pro:["Mais credível do que um programa fechado"], con:["Trabalho de pesquisa; pode não haver equivalente"]}],
+  affects:"Plano Financeiro (§3, §6) · Plano Organizacional (§12, §13.3)"},
+ {id:"Q28", title:"Contratações da fase 3 (D10) e reforço de operações",
+  ctx:"Pela regra 3, o programador júnior, o marketing júnior e o técnico administrativo entram no mês 76, quando a margem paga o seu custo. O lucro do ano 6 (+45 k€) passa a ≈ 0 nos anos 7–10. Sem estas contratações: acumulado de −225 k€ (contra −456 k€) e VAL de −214 k€. Ao mesmo tempo, Operações tem só 2 pessoas para ≈ 3 400 produtores e até ≈ 122 contactos de apoio por dia no pico, e o próprio modelo diz que seriam precisas ≈ 6–7 (Plano Organizacional §13.3). O custo desse reforço não está no modelo.",
+  opts:[
+   {l:"Trocar os perfis da fase 3 por reforço de operações", rec:1, d:"Assistentes de operações pela regra do volume (um por cada ≈ 500 produtores ou 20 contactos por dia), com reforço sazonal no verão.",
+    pro:["Contrata quem a operação precisa","Resolve o risco de capacidade"], con:["O custo pode ser parecido ao da fase 3; é preciso refazer as contas"]},
+   {l:"Manter a regra como está", d:"A equipa cresce quando a margem a paga.",
+    pro:["Sem mudanças"], con:["Consome o lucro dos anos 7–10","Não resolve a capacidade de operações"]},
+   {l:"Exigir uma folga de lucro antes da fase 3", d:"Ex.: só contratar se o resultado se mantiver positivo depois da contratação.",
+    pro:["Protege o resultado"], con:["Não resolve a capacidade de operações"]},
+   {l:"Contratar só se houver crescimento (zonas novas)", d:"Liga a fase 3 à Q29.",
+    pro:["Contratações com propósito"], con:["Depende da decisão Q29"]}],
+  affects:"Plano Organizacional (§5.3, §13) · Pressupostos (regras e salários) · Plano Financeiro (§9)"},
+ {id:"Q29", title:"Crescimento depois do ano 5",
+  ctx:"Sem zonas novas nos anos 6–10 e com a oferta a limitar, as reservas param em ≈ 445 mil por ano a partir do ano 7. O plano não tem crescimento na 2.ª metade do horizonte.",
+  opts:[
+   {l:"Manter sem zonas novas (prudência) e mostrar o crescimento como potencial", rec:1, d:"Uma nota no Plano de Marketing: expansão possível, não orçamentada.",
+    pro:["Conservador; não depende de mais financiamento"], con:["Plano sem crescimento durante 5 anos é pouco atrativo para um investidor (Q25)"]},
+   {l:"Abrir zonas novas nos anos 6–10 (ex.: +2 por ano)", d:"Mais freguesias na Área Metropolitana do Porto.",
+    pro:["Dá sentido às contratações da fase 3","Melhora o VAL a 10 anos"], con:["Mais custo de aquisição e de captação; mais pressupostos"]},
+   {l:"Aumentar a oferta nas zonas existentes", d:"Mais produtores por zona (de 2 % para 3 % dos agregados): acumulado de +154 k€ e VAL de −3 k€.",
+    pro:["É onde está o limite (a oferta)"], con:["Depende das entrevistas a produtores (M5)"]}],
+  affects:"Plano de Marketing (§5.3, §6.3) · Pressupostos · Plano Financeiro"}
+]},
+{title:"5. Preço e mensagem do plano", qs:[
+ {id:"PRECO", title:"Preço: manter 0,50 € + 5 % (IVA incluído) ou ajustar",
+  ctx:"É a alavanca mais forte nas mãos do grupo. 64 % dos inquiridos aceitam 1,00 € numa encomenda de 10 € (H6, p = 0,002); só 5 % veem a taxa como barreira. Mas cada reserva deixa ≈ 0,65 € de margem.",
+  table:[["Variante","Acumulado a 10 anos","VAL a 10 anos","TIR","Payback"],
+         ["0,50 € + 5 %, IVA incluído (D16, Q4)","−456 k€","−326 k€","−33 %","não recupera"],
+         ["0,75 € + 5 %, IVA incluído","+15 k€","−57 k€","5 %","8,6 anos"],
+         ["0,50 € + 5 % + IVA (comprador paga ≈ 1,81 €)","+176 k€","+35 k€","11 %","7,4 anos"]],
+  opts:[
+   {l:"Manter a D16 no cenário base e mostrar o preço como alavanca", rec:1, d:"Plano B ativado no marco 1 se a margem ficar abaixo do previsto.",
+    pro:["Fiel ao valor testado no inquérito","Mostra ao júri que o grupo conhece as alavancas"], con:["O cenário base continua com VAL negativo"]},
+   {l:"0,50 € + 5 % mais IVA", d:"O comprador paga ≈ 1,81 € numa encomenda média de 19,40 €.",
+    pro:["VAL positivo (+35 k€), payback de 7,4 anos","A taxa testada continua a ser 0,50 € + 5 % (o IVA vai por cima)"], con:["A Q4 (18/11) decidiu IVA incluído","O comprador paga ≈ 23 % mais do que o valor testado"]},
+   {l:"0,75 € + 5 %, IVA incluído", d:"Sobe a parte fixa.",
+    pro:["Acumulado positivo"], con:["Não foi testado no inquérito","Ainda com VAL negativo (−57 k€)"]}],
+  affects:"Plano de Marketing (§5.2, preço) · Pressupostos (Taxa_fixa, IVA_incluido) · Todos os números dos planos"},
+ {id:"MSG", title:"Mensagem final do plano (Sumário Executivo e apresentação)",
+  ctx:"O júri vai perguntar se o projeto é viável. No cenário de referência, o VAL a 10 anos é −326 k€ e não há payback; o otimista tem VAL de +46 k€; as alavancas (preço, oferta, Stripe Standard) tornam-no rentável.",
+  opts:[
+   {l:"\"Viável sob condições\": avançar por fases, com marcos e alavancas", rec:1, d:"Perda limitada à 1.ª tranche se os marcos falharem; alavancas testadas no arranque.",
+    pro:["Honesto e defensável com os números","Mostra gestão do risco"], con:["Exige explicar bem os marcos"]},
+   {l:"\"Viável com ajustes\": mudar o cenário base (preço e/ou Standard)", d:"Depende das decisões PRECO e Q23.",
+    pro:["VAL positivo na apresentação"], con:["Afasta-se da evidência do inquérito"]},
+   {l:"\"Não viável como está\": apresentar como conclusão do estudo", d:"Um plano de negócio pode concluir que não se deve avançar.",
+    pro:["Totalmente honesto"], con:["Pouco motivador para o júri; contradiz o resto do plano"]}],
+  affects:"Sumário Executivo · Apresentação final · Plano Financeiro (§0)"}
+]},
+{title:"6. Marketing (M1–M7)", qs:[
+ {id:"M1", title:"Zona de lançamento",
+  ctx:"Proposta de 18/11: Águas Santas (Maia), suburbana, com casas com quintal e prédios, ≈ 10 650 agregados. Com 16 zonas no ano 5, faltam as outras 15.",
+  opts:[
+   {l:"Confirmar Águas Santas", rec:1, d:"Falta confirmar os agregados no INE, a junta e 3 pontos de recolha.", pro:["Mistura de produtores (quintais) e compradores (prédios)"], con:["Números ainda com a média nacional de 2,5 pessoas por agregado"]},
+   {l:"Freguesia mais urbana (mais compradores)", d:"Ex.: uma freguesia do Porto.", pro:["Mais procura"], con:["Menos produtores, e é a oferta que limita"]},
+   {l:"Freguesia mais rural (mais produtores)", d:"Ex.: interior da Maia ou de Gondomar.", pro:["Mais oferta"], con:["Menos compradores sem acesso a produtos de horta (o segmento-alvo)"]}],
+  affects:"Plano de Marketing (§1.2) · Pressupostos (Residentes_zona, Agregados_zona)"},
+ {id:"M2", title:"Valor por encomenda: 19,40 € (inquérito) ou 2 a 5 € (texto da SWOT)",
+  ctx:"A SWOT da Entrega 1 fala em \"Valor por venda baixo (2 a 5 €)\"; o inquérito dá 19,40 € (P12). Com 10 €, o acumulado a 10 anos cai para −1 175 k€.",
+  opts:[
+   {l:"Manter 19,40 € e corrigir ou explicar o texto da SWOT", rec:1, d:"Evidência do estudo; mostrar a sensibilidade.", pro:["Coerência entre a Entrega 1 e a 2"], con:["O valor declarado pode estar sobrestimado"]},
+   {l:"Usar um valor mais prudente (ex.: 12 €)", d:"Desconto ao declarado.", pro:["Prudência"], con:["Sem base; piora muito o plano"]}],
+  affects:"Plano de Marketing · SWOT · Pressupostos (Ticket)"},
+ {id:"M3", title:"Custo de aquisição de 6 € e crédito do \"convida um vizinho\"",
+  ctx:"Pressuposto sem base no repositório. Com 12 €: acumulado de −516 k€; com 3 €: −344 k€.",
+  opts:[
+   {l:"6 €, com crédito de 2 € para cada um na 1.ª reserva", rec:1, d:"Medir o custo real nos primeiros 3 meses (indicador do marco 2).", pro:["Simples e mensurável"], con:["Continua um pressuposto"]},
+   {l:"Sem crédito, só marketing local", d:"", pro:["Mais barato"], con:["Crescimento mais lento"]}],
+  affects:"Plano de Marketing (§6.4) · Pressupostos (Custo_aquisicao)"},
+ {id:"M4", title:"Concorrentes a nomear na apresentação",
+  ctx:"Os slides pedem a quota de mercado dos 2–3 principais e a comparação com 1 ou 2.",
+  opts:[
+   {l:"Supermercado + grupos de Facebook/OLX", rec:1, d:"O concorrente real e o substituto informal.", pro:["É o que os inquiridos usam"], con:["Falta a quota dos supermercados nos frescos (fonte pública)"]},
+   {l:"Acrescentar os cabazes de produtores locais (ex.: PROVE)", d:"Comparação mais próxima do nosso modelo.", pro:["Concorrente direto de \"local e fresco\""], con:["Mais pesquisa; produtores profissionais, não excedentes"]}],
+  affects:"Plano de Marketing (§2) · Apresentação"},
+ {id:"M6", title:"GrowNear Pro: 5 €/mês e 10 % de adesão desde o mês 13",
+  ctx:"Decidido a 20/11 (PP1) para aproximar receitas e gastos. Não há base no inquérito (só se inquiriram compradores). Com a decisão anterior (5 % desde o mês 25), o acumulado era −485 k€.",
+  opts:[
+   {l:"Confirmar e validar nas entrevistas a produtores", rec:1, d:"Perguntar o preço e a adesão (M5).", pro:["Receita recorrente desde o ano 2"], con:["Sem evidência até às entrevistas"]},
+   {l:"Voltar a 5 % desde o mês 25", d:"", pro:["Mais prudente"], con:["Piora o acumulado em ≈ 29 k€"]}],
+  affects:"Plano de Marketing · Pressupostos (Pro_*)"},
+ {id:"M7", title:"Compradores que a oferta não serve",
+  ctx:"Numa zona madura, a procura é ≈ 1,8 vezes a oferta. O modelo ainda conta como compradores ativos os que a oferta não serve (27 101 no ano 7, dos quais ≈ 14 860 servidos).",
+  opts:[
+   {l:"Objetivo = compradores servidos, e passar orçamento para a captação de produtores", rec:1, d:"Ex.: mais embaixadores para subir os 2 % de produtores.", pro:["Investe onde está o limite","KPI mais honesto"], con:["Obriga a mudar o modelo (orçamento e KPI)"]},
+   {l:"Manter como está", d:"", pro:["Sem trabalho"], con:["Gasta em compradores que não se servem; KPI inflacionado"]}],
+  affects:"Plano de Marketing (§6.4) · Plano de Produção (§8) · Pressupostos"}
+]},
+{title:"7. Entrega", qs:[
+ {id:"FAP", title:"Entregar também a FAP do IAPMEI preenchida?",
+  ctx:"O professor aceitou que se entregue o nosso Excel (PP7). A FAP é anual e a 5 anos; o nosso modelo é mensal, a 10 anos e com 3 cenários, e já tem os mapas da FAP (26/11).",
+  opts:[
+   {l:"Não: entregar o nosso Excel e citar a comparação com a FAP", rec:1, d:"§8.3 do Plano Financeiro.", pro:["Sem duplicação nem risco de números diferentes","Já autorizado (PP7)"], con:["O júri pode estar habituado ao formato da FAP"]},
+   {l:"Sim: preencher a FAP a 5 anos como anexo", d:"Copiar à mão os totais anuais para os Pressupostos da FAP.", pro:["Formato que o IAPMEI e os bancos conhecem"], con:["Algumas horas de trabalho","A FAP recalcula IRC, fundo de maneio e dívida à sua maneira: os números não vão bater com os nossos"]}],
+  affects:"Entrega · Plano Financeiro"},
+ {id:"DOC", title:"Formato do relatório final",
+  ctx:"A PP9 pede um relatório final com a Entrega 1 e a Entrega 2 e a ligação entre as duas. Os capítulos estão em Markdown; o relatório da Entrega 1 está em Word.",
+  opts:[
+   {l:"Continuar o GrowNear_Relatorio.docx da Entrega 1", rec:1, d:"Acrescentar os capítulos I–VII pela ordem do Milestone 02.", pro:["Reaproveita capa, estilos e o BMC"], con:["Copiar Markdown para Word dá trabalho manual"]},
+   {l:"Documento novo gerado a partir dos .md", d:"Um .docx novo, com estilos, gerado automaticamente; o Word só para os retoques.", pro:["Rápido de atualizar quando os números mudam"], con:["Rever o resultado no Word"]}],
+  affects:"Entrega final"}
+]}
+];
+
+const TASKS = [
+ ["T1","Pedir uma simulação do empréstimo a um banco da Linha Impulsar (taxa, garantias, condição dos 15 % de capitais próprios)","Q6"],
+ ["T2","Confirmar os FSE de cada área com orçamento ou preço público (nuvem, lojas, contabilista, seguros, deslocações)","Q9"],
+ ["T3","Contabilista: taxas de IRC, limite do reporte, derrama da Maia e CAE (63120?)","Q13"],
+ ["T4","5–10 entrevistas a produtores em Águas Santas (oferta, reservas por produtor, preço do GrowNear Pro)","M5, Q17, M6"],
+ ["T5","INE: agregados de Águas Santas e lista das 15 zonas seguintes","M1"],
+ ["T6","Quota dos supermercados na venda de frescos (fonte pública)","M4"],
+ ["T7","Capítulo II: nomes, perfis, motivações e objetivos pessoais de cada fundador","Apresentação do Negócio"],
+ ["T8","Atualizar o BMC (preço) e corrigir o texto da SWOT sobre o valor por venda; pôr a imagem nova no relatório","M2"],
+ ["T9","Relatório final (Word): juntar os capítulos I–VII","DOC"],
+ ["T10","PowerPoint da apresentação final (relembrar a Entrega 1, centrar na 2)","PP9"],
+ ["T11","Perguntar ao professor: a FAP é só de apoio? como tratar o CP negativo? aceita os 9 % com o WACC de 9,7 % como verificação?","FAP, Q6"]
+];
+
+let state = {};
+try { state = JSON.parse(localStorage.getItem("grownear-sem11") || "{}"); } catch(e) {}
+const save = () => { try { localStorage.setItem("grownear-sem11", JSON.stringify(state)); } catch(e) {} };
+const li = a => a && a.length ? "<ul>" + a.map(x => `<li>${x}</li>`).join("") + "</ul>" : "<ul><li>—</li></ul>";
+
+const root = document.getElementById("questions");
+let html = "";
+for (const b of BLOCKS) {
+  html += `<h2>${b.title}</h2>`;
+  for (const q of b.qs) {
+    html += `<div class="card"><h3><span class="tag">${q.id}</span>${q.title}</h3><p class="ctx">${q.ctx}</p>`;
+    if (q.table) {
+      html += `<div class="wrap"><table>` + q.table.map((r,i) => "<tr>" + r.map(c => i ? `<td>${c}</td>` : `<th>${c}</th>`).join("") + "</tr>").join("") + `</table></div>`;
+    }
+    q.opts.forEach((o,i) => {
+      html += `<label class="opt${o.rec?' rec':''}"><input type="radio" name="${q.id}" value="${i}"><div><b>${o.l}</b>${o.d ? `<span class="d">${o.d}</span>` : ""}<div class="pc"><div class="pro"><span class="h">Prós</span>${li(o.pro)}</div><div class="con"><span class="h">Contras</span>${li(o.con)}</div></div></div></label>`;
+    });
+    html += `<textarea data-note="${q.id}" placeholder="Notas / razões da decisão / outra opção"></textarea><div class="affects">Afeta: ${q.affects}</div></div>`;
+  }
+}
+root.innerHTML = html;
+
+const tt = document.getElementById("tasks");
+tt.innerHTML = "<tr><th>#</th><th>Tarefa</th><th>Liga a</th><th>Responsável</th></tr>" +
+  TASKS.map(([id,t,l]) => `<tr><td>${id}</td><td>${t}</td><td class="ctx">${l}</td><td><select data-task="${id}"><option value="">—</option>${MEMBERS.map(m=>`<option>${m}</option>`).join("")}</select></td></tr>`).join("");
+
+document.querySelectorAll("input[name]").forEach(el => { if (state[el.name] === el.value) el.checked = true; });
+document.querySelectorAll("[data-note]").forEach(el => el.value = state["note_"+el.dataset.note] || "");
+document.querySelectorAll("[data-task]").forEach(el => el.value = state["task_"+el.dataset.task] || "");
+
+function summary() {
+  const out = ["GrowNear: decisões da semana 11 (reunião de " + new Date().toLocaleDateString("pt-PT") + ")", ""];
+  for (const b of BLOCKS) for (const q of b.qs) {
+    const v = state[q.id];
+    out.push(`${q.id} ${q.title}: ${v !== undefined ? q.opts[v].l : "por decidir"}`);
+    const n = state["note_"+q.id];
+    if (n) out.push(`   Notas: ${n}`);
+  }
+  out.push("", "Tarefas:");
+  for (const [id,t] of TASKS) out.push(`${id} ${t}: ${state["task_"+id] || "sem responsável"}`);
+  document.getElementById("summary").value = out.join("\n");
+}
+
+document.querySelector("main").addEventListener("input", e => {
+  const el = e.target;
+  if (el.name && el.type === "radio") state[el.name] = el.value;
+  else if (el.dataset.note) state["note_"+el.dataset.note] = el.value;
+  else if (el.dataset.task) state["task_"+el.dataset.task] = el.value;
+  else return;
+  save(); summary();
+});
+
+document.getElementById("copy").onclick = async () => {
+  const t = document.getElementById("summary");
+  try { await navigator.clipboard.writeText(t.value); }
+  catch(e) { t.select(); document.execCommand("copy"); }
+  document.getElementById("copied").textContent = "Copiado.";
+};
+summary();
+</script>
+</body>
+</html>

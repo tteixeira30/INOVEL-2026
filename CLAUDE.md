@@ -9,7 +9,7 @@ Língua de trabalho: **português de Portugal**, grafia do Acordo Ortográfico (
 - `Files/` — trabalho do grupo, organizado pelas duas entregas da UC. `Files/README.md` é o índice para o grupo (ao mover ou criar ficheiros, atualizá-lo).
   - `Entrega_1_Ideia_Estudo_Mercado/` — Milestone 01 "Business Idea & Market Study" (entregue a 19/10).
   - `Entrega_2_Plano_Negocio/` — Milestone 02 "Final Business Plan" (trabalho depois de 19/10).
-- `Inovel.Context/` — material da UC (slides, templates, enunciado do inquérito). Só leitura; não renomear nem editar.
+- `Inovel.Context/` — material da UC (slides, templates, enunciado do inquérito; `FAP5_anos_V8.xlsm` é a ferramenta de avaliação de projetos do IAPMEI, a 5 anos, dada na aula de 26/11, em branco). Só leitura; não renomear nem editar.
 - `Apoio_Aulas/` — material de estudo do grupo, não entregável (ex.: resolução das fichas de IC e testes de hipóteses).
 
 ### `Files/Entrega_1_Ideia_Estudo_Mercado/`
@@ -31,10 +31,13 @@ Relatório e apresentação na raiz da pasta; `Modelo_Negocio/` (missão, propos
 
 ### `Files/Entrega_2_Plano_Negocio/`
 
-Uma pasta por capítulo do plano de negócio. Os scripts Node leem o CSV em `Entrega_1_Ideia_Estudo_Mercado/Estudo_Mercado/`.
+Uma pasta por capítulo do plano de negócio. Os scripts Node leem o CSV em `Entrega_1_Ideia_Estudo_Mercado/Estudo_Mercado/`. Na raiz da pasta fica só a página de decisões da semana 11 (`GrowNear_Decisoes_Semana_11.html`, não entregável), que atravessa todos os capítulos.
 
 | Ficheiro | Conteúdo |
 |---|---|
+| `GrowNear_Decisoes_Semana_11.html` | Página de apoio à reunião de 26/11 (não entregável): decisões em aberto de todos os capítulos (PP, Q6, Q25, Q23, Q7, Q30, Q27, Q28, Q29, preço, mensagem, M1–M7, FAP, formato do relatório) com contexto, opções, prós e contras e recomendação, e tarefas T1–T11 com responsável; gera um resumo para colar no Claude |
+| `Sumario_Executivo/GrowNear_Sumario_Executivo.md` | Cap. I (rascunho de 26/11); escreve-se por último, valores marcados "[depende de decisão]" |
+| `Apresentacao_Negocio/GrowNear_Apresentacao_Negocio.md` | Cap. II (rascunho de 26/11): ideia, empreendedores, motivações, empresa, estado atual, atividades, objetivos, parcerias; campos "[a preencher pelo grupo]" |
 | `Analise_Inquerito/GrowNear_Analise_Resultados.md` | Análise das respostas: variáveis e escalas, questões de investigação (QI1–QI18), resultados por OE, inferência (IC e testes, incluindo H1–H6), segmentos (OE7) e implicações para o negócio |
 | `Analise_Inquerito/GrowNear_Analise_Estatistica.js` | Script Node que calcula a partir do CSV os IC e os testes da §11 da análise (`node GrowNear_Analise_Estatistica.js`) |
 | `Plano_Organizacional/GrowNear_Plano_Organizacional.md` | Plano Organizacional redigido a partir das decisões de 12/11: estrutura, organograma, funções, decisão, gestão de pessoas, recrutamento, pressupostos para o plano financeiro (salários de entrada de mercado por perfil). A §13 tem a história das propostas de 18/11 e o que mudou a 20/11 (PP4: os 5 fundadores pagos desde o mês 1; contratações por fases e financiamento por tranches mantêm-se), a confirmar com o grupo |
@@ -43,8 +46,8 @@ Uma pasta por capítulo do plano de negócio. Os scripts Node leem o CSV em `Ent
 | `Plano_Producao/GrowNear_Plano_Producao.md` | Plano de Produção / Operacional (Cap. VI no Milestone 02): adaptação dos conceitos a um marketplace (unidade = reserva; CMVMC = 0; sem stock), modelo operacional, cadeia de valor, programa de vendas (do modelo Excel), capacidade, processos do comprador e do produtor, custo por reserva, KPI e calendário de implementação com marcos (§9) |
 | `Fluxogramas/GrowNear_Fluxograma_Comprador.drawio` / `.svg`, `Fluxogramas/GrowNear_Fluxograma_Vendedor.drawio` / `.svg` | Fluxogramas dos processos do comprador e do produtor (19/11). Editam-se no draw.io; o `.svg` exporta-se do `.drawio`. "Vendedor" = produtor |
 | `Plano_Marketing/GrowNear_Plano_Marketing.md` | Rascunho do Plano de Marketing (18/11, atualizado a 20/11; 20 % da nota): mercado (PESTEL, dimensão da zona), concorrência, SWOT revisitada e objetivos, segmentação e posicionamento, 4P, margem, ponto crítico, previsão de vendas (3 cenários, 10 anos) e orçamento por custo de aquisição; questões M1–M7 |
-| `Plano_Financeiro/GrowNear_Plano_Financeiro.md` | Plano Financeiro (Cap. VII no Milestone 02), 3.ª versão (20/11, horizonte de 10 anos): resposta às três perguntas do P8, decisões de 20/11 (PP1–PP9) e de 18/11, VI.1–VI.6 com os números do modelo, cenários e sensibilidade (§9), compêndio Q1–Q29 (decididas e em aberto), perguntas ao professor (§11) |
-| `Plano_Financeiro/GrowNear_Plano_Financeiro.xlsx` | Modelo financeiro com fórmulas vivas (10 anos, mensal; PP2): folhas Leia_me, Perguntas_Professor (perguntas ao professor PP1–PP9 com as respostas de 19/11 e as decisões de 20/11, a confirmar com o grupo; notas a laranja nas outras folhas), Resumo, Pressupostos (só se editam as células a azul; cenário ativo 1/2/3), Mensal e Anual (DR, balanço, financiamento, tesouraria, VAL/TIR/payback, ponto crítico). Os números do `.md` do Financeiro, do Marketing e da Produção vêm daqui: ao mudar um pressuposto, atualizar os `.md` |
+| `Plano_Financeiro/GrowNear_Plano_Financeiro.md` | Plano Financeiro (Cap. VII no Milestone 02), 3.ª versão (20/11, horizonte de 10 anos): resposta às três perguntas do P8, decisões de 20/11 (PP1–PP9) e de 18/11, VI.1–VI.6 com os números do modelo, fluxos de caixa por atividade (§7), WACC, rácios e comparação com a FAP do IAPMEI (§8.1–§8.3, 26/11), cenários e sensibilidade (§9), compêndio Q1–Q30 (decididas e em aberto; a Q6 tem as variantes de capital próprio de 26/11), perguntas ao professor (§11) |
+| `Plano_Financeiro/GrowNear_Plano_Financeiro.xlsx` | Modelo financeiro com fórmulas vivas (10 anos, mensal; PP2): folhas Leia_me, Perguntas_Professor (perguntas ao professor PP1–PP9 com as respostas de 19/11 e as decisões de 20/11, a confirmar com o grupo; notas a laranja nas outras folhas), Resumo, Pressupostos (só se editam as células a azul; cenário ativo 1/2/3), Mensal e Anual (DR, balanço, financiamento, tesouraria, VAL/TIR/payback, ponto crítico; desde 26/11 também fluxos de caixa por atividade, rácios financeiros com alertas do art. 35.º do CSC e dos 15 % da Linha Impulsar, e verificação da taxa pelo WACC, com os dados na secção 10 dos Pressupostos). Os números do `.md` do Financeiro, do Marketing e da Produção vêm daqui: ao mudar um pressuposto, atualizar os `.md` |
 | `Plano_Financeiro/GrowNear_Plano_Financeiro.js` | Script Node que calcula a partir do CSV do inquérito os valores que entram nos Pressupostos do Excel (quotas e IC dos cenários, frequência, gasto médio, % que paga na app, taxa e comissão Stripe) e verifica-os (`node GrowNear_Plano_Financeiro.js`) |
 
 Página com os gráficos da análise (privada; partilhar no menu Share): https://claude.ai/artifact/RGzz4j5PXWpg6aCHwVu8jy

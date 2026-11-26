@@ -1,9 +1,9 @@
 # GrowNear — Plano Financeiro
 
 > Base: slides "The Financial Plan" (`Inovel.Context/INOVEL_P8_Financial_Plan.pptx`; capítulo VI nos slides, VII na numeração do Milestone 02). Calendário da UC: plano financeiro nas semanas 10 e 11; apresentação final a 19/12.
-> **Modelo:** `GrowNear_Plano_Financeiro.xlsx`, com fórmulas vivas. Folhas: Leia_me, Perguntas_Professor, Resumo, Pressupostos, Mensal (120 meses) e Anual (anos 1–10; VI.1 a VI.6). Mudar um pressuposto recalcula tudo. `GrowNear_Plano_Financeiro.js` calcula só os valores que vêm do inquérito. O Excel entrega-se com o relatório (PP7).
+> **Modelo:** `GrowNear_Plano_Financeiro.xlsx`, com fórmulas vivas. Folhas: Leia_me, Perguntas_Professor, Resumo, Pressupostos, Mensal (120 meses) e Anual (anos 1–10; VI.1 a VI.6, fluxos de caixa por atividade, rácios financeiros e verificação da taxa pelo WACC). Mudar um pressuposto recalcula tudo. `GrowNear_Plano_Financeiro.js` calcula só os valores que vêm do inquérito. O Excel entrega-se com o relatório (PP7).
 > Parte do Plano de Marketing (`GrowNear_Plano_Marketing.md`, previsão e orçamento), do Plano de Produção (`GrowNear_Plano_Producao.md`) e do Plano Organizacional (`GrowNear_Plano_Organizacional.md`, incluindo as propostas de 18/11 na §13).
-> **Estado:** 3.ª versão (20/11). A 1.ª versão (Bruno, 18/11) fixou a estrutura VI.1–VI.6 e o compêndio Q1–Q23; a 2.ª (18/11) completou os mapas com as decisões de 18/11. Esta versão aplica as respostas do professor de 19/11 às perguntas PP1–PP9 (§11) e as decisões de 20/11 (§1.1), **a confirmar com o grupo**. Horizonte de 10 anos. Os números são do **cenário de referência**, salvo indicação. Valores sem origem no repositório estão marcados como **pressuposto** no Excel, cada um com a fonte; os que ainda não foram calculados estão marcados como **por calcular**.
+> **Estado:** 3.ª versão (20/11). A 1.ª versão (Bruno, 18/11) fixou a estrutura VI.1–VI.6 e o compêndio Q1–Q23; a 2.ª (18/11) completou os mapas com as decisões de 18/11. Esta versão aplica as respostas do professor de 19/11 às perguntas PP1–PP9 (§11) e as decisões de 20/11 (§1.1), **a confirmar com o grupo**. A 26/11, depois da aula com a ferramenta FAP do IAPMEI, juntaram-se os fluxos de caixa por atividade (§7), a verificação da taxa pelo WACC (§8.1), os rácios financeiros (§8.2) e a comparação com a FAP (§8.3); os resultados não mudaram. Horizonte de 10 anos. Os números são do **cenário de referência**, salvo indicação. Valores sem origem no repositório estão marcados como **pressuposto** no Excel, cada um com a fonte; os que ainda não foram calculados estão marcados como **por calcular**.
 
 ## 0. Resposta às três perguntas do capítulo (slide 2)
 
@@ -229,6 +229,24 @@ Mensal, na folha **Mensal** (secção "Orçamento de tesouraria"). Pontos princi
 
 Os pontos mais apertados são o **mês 14**, antes da 2.ª tranche, o mês 62 (défice acumulado máximo) e o mês 110 (17 144 €, o mínimo dos 120 meses). A caixa nunca fica abaixo do mínimo de segurança (15 000 €) no cenário de referência.
 
+**Fluxos de caixa por atividade** (folha Anual, acrescentada a 26/11 com base na ferramenta FAP do IAPMEI; negativo = saída):
+
+| | Ano 1 | Ano 2 | Ano 3 | Ano 4 | Ano 5 | Ano 6 | Ano 10 |
+|---|---|---|---|---|---|---|---|
+| Recebimentos de clientes (com IVA) | 3 960 € | 59 775 € | 199 163 € | 357 641 € | 516 660 € | 624 399 € | 636 077 € |
+| Subsídios à exploração recebidos | 26 185 € | 17 580 € | 3 481 € | 1 740 € | 0 € | 0 € | 0 € |
+| Pagamentos de FSE (com IVA) | −25 716 € | −74 287 € | −151 341 € | −223 041 € | −292 323 € | −304 498 € | −301 475 € |
+| Pagamentos ao pessoal | −119 780 € | −135 746 € | −152 075 € | −152 233 € | −152 233 € | −152 233 € | −220 054 € |
+| Pagamentos ao Estado (IVA e IRC) | 0 € | −1 469 € | −26 607 € | −56 004 € | −85 740 € | −111 022 € | −115 105 € |
+| **Atividades operacionais** | **−115 351 €** | **−134 146 €** | **−127 379 €** | **−71 897 €** | **−13 636 €** | **+56 646 €** | **−556 €** |
+| **Atividades de investimento** | **−984 €** | **−1 107 €** | **0 €** | **0 €** | **0 €** | **0 €** | **0 €** |
+| Capital social e 2.ª tranche | 5 000 € | 455 000 € | 0 € | 0 € | 0 € | 0 € | 0 € |
+| Empréstimo (desembolso − reembolso − juros) | 141 612 € | −9 150 € | −25 901 € | −26 327 € | −25 184 € | −24 040 € | −19 465 € |
+| **Atividades de financiamento** | **146 612 €** | **445 850 €** | **−25 901 €** | **−26 327 €** | **−25 184 €** | **−24 040 €** | **−19 465 €** |
+| **Variação de caixa** | **30 278 €** | **310 597 €** | **−153 279 €** | **−98 225 €** | **−38 819 €** | **+32 607 €** | **−20 021 €** |
+
+A soma das atividades operacionais e de investimento é o *cash flow* antes de financiamento da §8; a verificação no Excel dá 0 nos 10 anos. Investimento no ano 7: 3 321 € (computadores das contratações da D10).
+
 ## 8. VI.6 Análise de rentabilidade
 
 | Indicador | Valor | Nota |
@@ -240,6 +258,58 @@ Os pontos mais apertados são o **mês 14**, antes da 2.ª tranche, o mês 62 (d
 | TIR a 10 anos | −33 % | Os fluxos mudam de sinal no ano 6, mas não recuperam o investimento |
 | *Payback* | Não recupera em 10 anos | |
 | Fundo de maneio de exploração | −24 891 € no ano 5; −29 125 € no ano 10 | Negativo: recebe na reserva e paga IVA e TSU mais tarde, por isso o fundo de maneio financia a empresa |
+
+### 8.1 Verificação da taxa de atualização (CAPM e WACC)
+
+A ferramenta FAP do IAPMEI calcula a taxa de atualização pelo WACC. Para justificar os 9 % do professor (PP3), o modelo faz o mesmo cálculo (Pressupostos, secção 10; não muda o VAL do modelo, que continua a 9 %):
+
+| Componente | Valor | Fonte |
+|---|---|---|
+| Taxa sem risco (OT de Portugal a 10 anos) | 3,80 % | Trading Economics, 20/11/2026 (3,79 %); já inclui o *spread* de incumprimento de Portugal (1,02 %) |
+| Beta desalavancado (Software (Internet), global) | 1,30 | Damodaran, *Betas by Sector*, janeiro de 2026 |
+| Prémio de risco de mercado maduro | 4,23 % | Damodaran, janeiro de 2026: prémio total de Portugal 5,78 % − prémio de país 1,55 % |
+| Prémio de país adicional | 0,53 % | 1,55 % − 1,02 % já incluído na OT |
+| Peso da dívida (150 k€ ÷ 610 k€) | 24,6 % | Plano de financiamento (§6) |
+| Beta alavancado (Hamada; t = 18,5 %) | 1,65 | Calculado |
+| Custo do capital próprio (CAPM) | 11,3 % | Rf + βl × prémio + prémio de país |
+| Custo da dívida depois de impostos | 5,0 % | 6,1 % × (1 − 18,5 %) |
+| **WACC** | **9,7 %** | Perto dos 9 % do professor |
+
+Ao WACC de 9,7 %, o VAL a 10 anos é **−322 k€** (−326 k€ a 9 %). A conclusão não muda: a taxa não decide a viabilidade, decidem os fluxos. Para uma *startup* sem histórico, a taxa podia ser mais alta (prémio de dimensão), o que só reforça o sinal negativo.
+
+### 8.2 Rácios financeiros (fim do ano)
+
+| Rácio | Ano 1 | Ano 2 | Ano 3 | Ano 4 | Ano 5 | Ano 6 | Ano 10 |
+|---|---|---|---|---|---|---|---|
+| Autonomia financeira (CP ÷ ativo) | −272 % | 55 % | 23 % | −48 % | −138 % | −29 % | 10 % |
+| Solvabilidade (CP ÷ passivo) | −73 % | 121 % | 30 % | −33 % | −58 % | −23 % | 12 % |
+| Endividamento (passivo ÷ ativo) | 372 % | 45 % | 77 % | 148 % | 238 % | 129 % | 90 % |
+| Liquidez geral (AC ÷ PC) | 9,84 | 14,38 | 5,99 | 2,38 | 1,16 | 1,67 | 1,12 |
+| Margem EBITDA | −3 320 % | −288 % | −82 % | −27 % | −5 % | 11 % | 0 % |
+| Margem líquida | −3 637 % | −314 % | −90 % | −30 % | −6 % | 9 % | 0 % |
+| ROA (EBIT ÷ ativo) | −264 % | −41 % | −72 % | −89 % | −40 % | 65 % | −2 % |
+| Cobertura dos juros (EBIT ÷ juros) | −13,0 | −15,7 | −15,7 | −10,5 | −3,1 | 10,2 | −0,9 |
+| CP < metade do capital social (art. 35.º CSC)? | Sim | Não | Não | Sim | Sim | Sim | Não |
+| Autonomia ≥ 15 % (Linha Impulsar)? | Não | Sim | Sim | Não | Não | Não | Não |
+
+O ROE só tem sentido com capital próprio positivo (no Excel aparece "n.a." nos outros anos). **Leitura:** a liquidez é sempre superior a 1 (a caixa da 2.ª tranche e o fundo de maneio negativo protegem a tesouraria), mas a estrutura de capital não cumpre: a autonomia financeira só passa os 15 % nos anos 2 e 3, e em 5 dos 10 anos a sociedade está na situação do art. 35.º do CSC (perda de metade do capital). É a questão Q6, que fica para decisão do grupo.
+
+### 8.3 Comparação com a ferramenta FAP do IAPMEI
+
+Na aula de 26/11 foi dada a ferramenta FAP do IAPMEI (`Inovel.Context/FAP5_anos_V8.xlsm`, 5 anos, anual). O professor aceitou a entrega do nosso Excel (PP7). Comparação:
+
+| Mapa da FAP | No nosso modelo |
+|---|---|
+| Demonstração de resultados, balanço, investimento, serviço da dívida, capital próprio, prejuízos fiscais | Sim (Anual e Mensal), a 10 anos e mês a mês |
+| Mapa de tesouraria por atividade | Sim, desde 26/11 (§7) |
+| Avaliação financeira (VAL, TIR, *payback*) | Sim (§8); valor residual opcional (Q7) |
+| Rácios financeiros | Sim, desde 26/11 (§8.2) |
+| WACC | Sim, como verificação dos 9 % (§8.1) |
+| Necessidade de injeção de capital (art. 35.º CSC) | Sim, como alerta nos rácios (§8.2); a solução é a Q6 |
+| Inflação de preços e salários (1 % por defeito na FAP) | Não: preços e salários constantes (simplificação; Q30) |
+| Perpetuidade com crescimento *g* | Não: só perpetuidade sem crescimento, se `Incluir_VR` = 1 (Q7) |
+
+### 8.4 Evolução desde a 2.ª versão
 
 Na 2.ª versão (5 anos, 12 %), o VAL era −158 k€ a 3 anos e −210 k€ a 5 anos. Os valores pioram: os salários dos 5 fundadores desde o mês 1 aumentam o défice dos primeiros anos; a taxa de 9 % atenua. O horizonte de 10 anos não muda o sinal no cenário de referência: os anos 6–10 têm fluxos pequenos, porque as contratações da D10 absorvem a margem. Com valor residual (`Incluir_VR` = 1), o VAL a 10 anos não muda, porque o fluxo do ano 10 não é positivo; só conta nas variantes em que o ano 10 dá lucro (§9).
 
@@ -321,14 +391,20 @@ Estado a 20/11. As questões decididas ficam com a decisão; as abertas mantêm 
 | Q7 | Horizonte de 3 ou 5 anos | **10 anos** (PP2); o modelo mostra também o VAL a 3 e a 5 anos. Falta decidir o valor residual (ver "Em aberto") |
 | Q8 | Investimento | Era "o desenvolvimento da app é gasto"; passou a **ativo intangível** (≈ 9 315 €, amortizado em 36 meses; PP6) |
 | Q12 | Taxa de atualização | **9 %** (PP3; era 12 %) |
-| Q14 | Ferramenta | Modelo Excel próprio, **entregue com o relatório** (PP7), com a estrutura do P8 e DR a 10 anos |
+| Q14 | Ferramenta | Modelo Excel próprio, **entregue com o relatório** (PP7), com a estrutura do P8 e DR a 10 anos. A 26/11 juntaram-se os mapas da FAP do IAPMEI que faltavam (§8.3) |
 | Q24 | Três fundadores sem salário | **Resolvida:** os 5 fundadores têm salário desde o mês 1 (PP4) |
 
 **Em aberto:**
 
 **Q6. Condições do empréstimo e capital social.**
 - *Contexto:* o modelo usa 150 000 € da Linha Impulsar Portugal a 6,1 % (exemplo do ABANCA), com 24 meses de carência e 96 de reembolso, e 5 000 € de capital social. O capital próprio fica negativo no ano 1 e nos anos 4–7 (§5); a Linha Impulsar exige ≥ 15 % de capitais próprios.
-- *Recomendação:* pedir uma simulação a um banco da linha. Ponderar um capital social de 10 000–20 000 € (ou parte da 2.ª tranche como capital no arranque) e ver se chega para os anos 4–7.
+- *Variantes (26/11, cenário de referência; o VAL não muda, porque não depende do financiamento):*
+  - capital social de 20 k€ e 2.ª tranche 15 k€ menor: só melhora o ano 1 (CP −97 k€) e piora o art. 35.º (metade do capital passa a 10 k€: situação em 8 dos 10 anos);
+  - capital social de 50 k€ (mais 45 k€ dos sócios): CP negativo nos anos 1 e 5; art. 35.º nos anos 1 e 4–6;
+  - 2.ª tranche de 545 k€ (+90 k€) no mês 15: CP positivo a partir do ano 2; autonomia ≥ 15 % em todos os anos menos o 1 e o 5 (14 %);
+  - 2.ª tranche no mês 12 (455 k€): resolve o ano 1, mas os anos 4–7 continuam negativos;
+  - **2.ª tranche de 555 k€ no mês 12:** CP positivo e autonomia ≥ 15 % nos 10 anos; nunca há situação do art. 35.º. Obriga a antecipar o marco 2 para o mês 12 e a pedir mais 100 k€.
+- *Recomendação:* pedir uma simulação a um banco da linha e decidir entre antecipar e aumentar a 2.ª tranche ou aceitar as medidas do art. 35.º nos anos maus (ver a página de decisões de 26/11).
 
 **Q7 (parte em aberto). Valor residual.**
 - *Contexto:* o horizonte está decidido (10 anos), mas o VAL a 10 anos não inclui valor residual (`Incluir_VR` = 0).
@@ -380,6 +456,13 @@ Estado a 20/11. As questões decididas ficam com a decisão; as abertas mantêm 
 **Q29. Crescimento depois do ano 5.**
 - *Contexto:* sem zonas novas nos anos 6–10 (PP2) e com a oferta a limitar, as reservas param em ≈ 445 mil por ano a partir do ano 7. O plano não tem crescimento nos anos 6–10.
 - *Próximo passo:* decidir se se mantém (prudência) ou se se testam zonas novas nos anos 6–10, e escrever a escolha no Plano de Marketing.
+
+**Nova (26/11):**
+
+**Q30. Inflação de preços e salários.**
+- *Contexto:* a FAP do IAPMEI usa 1 % de inflação por defeito e uma taxa de crescimento das remunerações. O nosso modelo tem a taxa de serviço, os FSE e os salários constantes durante 10 anos.
+- *Opções:* (a) manter tudo constante e escrever que é uma simplificação (preços e custos reais); (b) pôr a mesma inflação em receitas e custos (o efeito no VAL é pequeno, mas mexe na taxa de 0,50 € + 5 %, testada no inquérito); (c) só nos salários (mais prudente, piora o resultado).
+- *Próximo passo:* decidir no grupo; se for (b) ou (c), acrescenta-se uma linha aos Pressupostos.
 
 ## 11. Perguntas ao professor (PP1–PP9)
 
