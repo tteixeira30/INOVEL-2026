@@ -464,7 +464,7 @@ Estado a 20/11. As questões decididas ficam com a decisão; as abertas mantêm 
 - *Opções:* (a) manter tudo constante e escrever que é uma simplificação (preços e custos reais); (b) pôr a mesma inflação em receitas e custos (o efeito no VAL é pequeno, mas mexe na taxa de 0,50 € + 5 %, testada no inquérito); (c) só nos salários (mais prudente, piora o resultado).
 - *Próximo passo:* decidir no grupo; se for (b) ou (c), acrescenta-se uma linha aos Pressupostos.
 
-## 11. Perguntas ao professor (PP1–PP9)
+## 11. Perguntas ao professor (PP1–PP32)
 
 Feitas a partir da 2.ª versão; respondidas a 19/11; aplicadas ao modelo a 20/11 (decisões a confirmar com o grupo). Texto completo na folha **Perguntas_Professor** do Excel.
 
@@ -479,3 +479,33 @@ Feitas a partir da 2.ª versão; respondidas a 19/11; aplicadas ao modelo a 20/1
 | PP7 | Entregar o Excel em vez do modelo do IAPMEI? | Pode entregar-se em Excel | Entrega-se o Excel | Q14 |
 | PP8 | Apoios para a 2.ª tranche (310 k€)? | Verificar se há apoios e, havendo, presumir que se conseguem | Empreende XXI, +Emprego e Linha Impulsar Portugal (150 k€); 2.ª tranche de 455 k€ | Q6, Q25, Q27 |
 | PP9 | Relatório final e apresentação do Milestone 02 | Entregar tudo (P1 + P2) e verificar a ligação entre as duas (ex.: inquérito, preços); na apresentação, relembrar a P1 e explicar a P2 | Relatório com P1 + P2 e a ligação; apresentação centrada na P2 | — |
+
+### 11.1 Respostas da professora de 26/11 (PP10–PP32)
+
+Feitas na aula de 26/11. "Sem resposta" = perguntar de novo ou decidir no grupo. As alterações ao modelo (PP17, PP19, PP20, PP27) ainda não estão feitas: dependem de decisões do grupo (taxas de inflação, quantas pessoas em Operações, quantas zonas novas por ano). O mesmo quadro está na folha **Perguntas_Professor** do Excel.
+
+| PP | Pergunta | Resposta da professora (26/11) | O que muda / próximo passo | Questão do compêndio |
+|---|---|---|---|---|
+| PP10 | Formato da entrega: relatório em Word ou PowerPoint? | Um PowerPoint grande faz de relatório. | PowerPoint-relatório com os capítulos I–VIII (P1 + P2 e a ligação, PP9). Fica resolvida a decisão DOC. | DOC |
+| PP11 | O Excel do modelo vai como anexo? | Sim. | Entregar o Excel como anexo do PowerPoint-relatório. | Q14 |
+| PP12 | Como é a apresentação final? | 10 minutos; tentar tocar em tudo. | Apresentação de 10 min que passa pelos capítulos I–VII (relembrar a P1, centrar na P2). | — |
+| PP13 | Capital próprio negativo (art. 35.º do CSC; a Linha Impulsar exige ≥ 15 % de capitais próprios): basta assinalar e explicar a solução, ou é preciso mudar o financiamento? | "Sim" (lido como: basta assinalar e explicar a solução). | Assinalar nos rácios e explicar a medida (aumento de capital ou prestações suplementares). Escolher a variante da Q6. | Q6 |
+| PP14 | 2.ª tranche de 455 k€: investidor (com diluição dos sócios) ou dívida? | É uma decisão do grupo. | Decidir no grupo. | Q25 |
+| PP15 | Empreende XXI (fechado desde 23/06/2023): manter a reabertura em 2027? E a obrigação de manter os postos de trabalho 2 anos? | Sim, manter. (A obrigação dos postos não foi respondida.) | Mantém-se no modelo. Explicar o risco da obrigação dos postos se o marco 2 falhar. | Q27 |
+| PP16 | Valor residual no VAL a 10 anos? | Sem resposta. | Perguntar de novo ou decidir no grupo. | Q7 |
+| PP17 | Inflação nos preços e salários? | Sim: incluir inflação (e a TSU, que o modelo já tem: 23,75 % sobre os salários). Ver PP32. | Pôr inflação nos preços, salários e FSE (taxas a decidir; a FAP usa 1 %). | Q30 |
+| PP18 | Pagamentos aos produtores: Stripe Connect Express ou Standard? | Não é importante. | Decidir no grupo; não é ponto de avaliação. | Q23 |
+| PP19 | Contratações da fase 3 e capacidade de Operações: plano com menos pessoas e mais lucro, ou mais realista? | Mais realista. | Reforçar Operações no modelo (quantas pessoas e quando: a decidir). | Q28 |
+| PP20 | Anos 6–10 sem crescimento: é aceitável? | Devemos assumir que crescemos sempre. | Pôr crescimento nos anos 6–10 (zonas novas por ano: a decidir, com a PP27). | Q29 |
+| PP21 | Preço: manter 0,50 € + 5 % (IVA incluído) ou subir? | Sem resposta. | Decidir no grupo. | — |
+| PP22 | Valor por encomenda: 19,40 € (inquérito) ou 2 a 5 € (texto da SWOT)? | Não mexer na SWOT; justificar depois. | Manter 19,40 €. Explicar no plano a diferença face à SWOT da Entrega 1. | M2 |
+| PP23 | Custo de aquisição de 6 € por comprador (sem fonte): aceite como pressuposto, com sensibilidade? | Sim. | Manter como pressuposto e mostrar a sensibilidade. | M3 |
+| PP24 | GrowNear Pro (5 €/mês, 10 % de adesão desde o mês 13): basta justificar com entrevistas a produtores? | Sim. | Fazer as entrevistas a produtores (T4). | M6 |
+| PP25 | Concorrentes: é obrigatória a quota de mercado dos 2–3 principais? Sem dados públicos, chega a quota dos supermercados nos frescos? | Sim. | Usar a quota dos supermercados nos frescos (T6). | M4 |
+| PP26 | Procura que a oferta não serve: contar só os compradores servidos? | Sem resposta. | Decidir no grupo. | M7 |
+| PP27 | Zona de lançamento: chega justificar Águas Santas, ou é preciso nomear as 16 zonas? | Definir a estratégia de expansão. | Escrever a estratégia de expansão (critérios e ordem das zonas), ligada à PP20. | M1 |
+| PP28 | Plano Organizacional: 5 fundadores com 20 % cada e salário desde o mês 1; estrutura e organograma por anos. | Sim (está bem). | Mantém-se. | — |
+| PP29 | Plano Operacional: a reserva como unidade, CMVMC = 0 (marketplace sem stock) e os fluxogramas. | Sim (está bem). | Mantém-se. | — |
+| PP30 | A ferramenta FAP do IAPMEI também se entrega preenchida? | Não é preciso. | Não se preenche a FAP; fica só a comparação da §8.3. | FAP |
+| PP31 | Entregamos o PowerPoint grande e também o da apresentação de 10 minutos? | Só o grande. | Um só PowerPoint: o relatório completo, que também serve para apresentar em 10 min. Mais o Excel em anexo (PP11). | — |
+| PP32 | Viabilidade: um VAL negativo no cenário de referência é aceitável, se mostrarmos o que o torna positivo? | Temos de atingir o breakeven antes dos 10 anos, mas não é preciso cobrir a dívida total. Incluir inflação e TSU. | Hoje o breakeven chega no ano 6 (referência): cumpre. Verificar que se mantém depois da inflação (PP17), do crescimento (PP20) e do reforço de Operações (PP19). | Q28, Q29, Q30 |
