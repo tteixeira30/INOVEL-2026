@@ -15,7 +15,7 @@ A **GrowNear** é uma app *marketplace* local que liga estes produtores não pro
 - **Vender é grátis.** O comprador paga uma **taxa de serviço de 0,50 € + 5 % do valor reservado** (IVA incluído; 1,00 € numa encomenda de 10 €), sempre na app, no momento da reserva.
 - O produto paga-se na app ou ao produtor na recolha, à escolha do comprador.
 - A partir do mês 13, os produtores podem aderir ao **GrowNear Pro** (5 €/mês; 10 % de adesão prevista).
-- Crescimento **"oferta primeiro, zona a zona"**: lançamento em Águas Santas (Maia; ≈ 10 650 agregados) em julho de 2027 e 16 zonas no ano 5.
+- Crescimento **"oferta primeiro, zona a zona"**: lançamento em Águas Santas (Maia; 10 517 agregados) em julho de 2027 e 16 zonas no ano 5.
 
 ## Mercado e marketing
 

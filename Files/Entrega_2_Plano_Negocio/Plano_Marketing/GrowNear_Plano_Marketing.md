@@ -10,7 +10,7 @@
 |---|---|---|
 | Mercado-alvo (compradores) | Agregados **sem acesso regular a produtos de horta**, abertos ao pagamento digital, num raio de 10 minutos | Análise §12 e §15 |
 | Mercado-alvo (oferta) | Produtores por hobby com excedentes (horta, pomar, galinheiro, colmeia) na mesma zona | BMC, segmentos |
-| Zona de lançamento | **Águas Santas (Maia)**: 26 632 residentes, ≈ 10 650 agregados | Proposta de 18/11; INE, Censos 2021 |
+| Zona de lançamento | **Águas Santas (Maia)**: 26 632 residentes, 10 517 agregados | Proposta de 18/11; INE, Censos 2021 |
 | Expansão | 1 / 4 / 8 / 12 / 16 zonas nos anos 1–5; sem zonas novas nos anos 6–10 | Decidido a 20/11 (PP1), a confirmar com o grupo |
 | Posicionamento | **Frescura, perto de casa**: "colhido no quintal do vizinho", com a confiança de uma app (avaliações e reembolso) | Análise §6 e §10 |
 | Preço | Taxa de 0,50 € + 5 % do valor reservado, IVA incluído, paga pelo comprador. Vender é grátis. GrowNear Pro a 5 €/mês para produtores, desde o mês 13 | D16; decisão de 18/11 (Q4); PP1 (20/11) |
@@ -36,18 +36,18 @@
 
 | Indicador | Valor | Origem |
 |---|---|---|
-| Agregados na zona de lançamento | ≈ 10 650 | 26 632 residentes (INE, Censos 2021) ÷ 2,5 pessoas por agregado (média nacional; confirmar a da freguesia) |
+| Agregados na zona de lançamento | 10 517 | INE, Censos 2021 (agregados domésticos privados, indicador 0012457); 2,53 pessoas por agregado (26 632 residentes ÷ 10 517). O modelo ainda usa ≈ 10 653 (26 632 ÷ 2,5, média nacional): a atualizar, baixa as reservas ≈ 1,3 % **[Por confirmar]** |
 | Gasto semanal de um agregado em frutas e legumes | 28,43 € (IC: 25,25 € a 31,61 €) | P3, Análise §11.1 |
-| **Mercado potencial da zona** (frutas e legumes) | **≈ 15,7 M€ por ano** | 10 650 × 28,43 € × 52 |
-| Mercado potencial das 16 zonas do plano (ano 5) | ≈ 252 M€ por ano | 16 × 15,7 M€; as zonas seguintes assumem a dimensão de Águas Santas **[Pressuposto]** |
+| **Mercado potencial da zona** (frutas e legumes) | **≈ 15,5 M€ por ano** | 10 517 × 28,43 € × 52 |
+| Mercado potencial das 16 zonas do plano (ano 5) | ≈ 249 M€ por ano | 16 × 15,5 M€; as zonas seguintes assumem a dimensão de Águas Santas **[Pressuposto]**. Os 4 concelhos do plano têm 222 816 agregados, ≈ 21 zonas (§5.3) |
 | Reservas numa zona madura | ≈ 27 800 por ano | Modelo: 444 861 reservas ÷ 16 zonas (anos 7–10). Limitadas pela oferta (ver abaixo) |
-| Valor reservado na GrowNear numa zona madura | ≈ 0,54 M€ por ano (≈ 3,4 % do mercado da zona) | 27 800 reservas × 19,40 € |
+| Valor reservado na GrowNear numa zona madura | ≈ 0,54 M€ por ano (≈ 3,5 % do mercado da zona) | 27 800 reservas × 19,40 € |
 | Receita da GrowNear numa zona madura | ≈ 32 k€ por ano (31,6 k€ de taxas + 0,75 k€ do GrowNear Pro, sem IVA) | Modelo, anos 7–10 ÷ 16 |
 | Receita das 16 zonas maduras | ≈ 517 k€ por ano | Modelo, anos 7–10 |
 
 A quota de ≈ 3 % do gasto em frutas e legumes da zona é plausível para um canal de complemento. A análise mostra que a GrowNear não substitui o supermercado (Análise §9 e §15).
 
-**A oferta é o limite numa zona madura.** Com a conversão da intenção a 1 (PP5, decidido a 20/11), a procura no pico de uma zona madura é ≈ 5 830 reservas por mês (10 650 × 15,9 % × 3,44). Os produtores servem ≈ 3 200 (2 % dos agregados × 15 reservas no pico): cerca de 55 % da procura, ou ≈ 930 compradores por zona. No cenário de referência, a oferta limita as reservas em 6 meses do ano 3 e em todos os meses a partir do ano 4. A captação de produtores pesa, por isso, mais do que a de compradores (§5.4 e M5).
+**A oferta é o limite numa zona madura.** Com a conversão da intenção a 1 (PP5, decidido a 20/11), a procura no pico de uma zona madura é ≈ 5 830 reservas por mês (10 653 agregados do modelo × 15,9 % × 3,44). Os produtores servem ≈ 3 200 (2 % dos agregados × 15 reservas no pico): cerca de 55 % da procura, ou ≈ 930 compradores por zona. No cenário de referência, a oferta limita as reservas em 6 meses do ano 3 e em todos os meses a partir do ano 4. A captação de produtores pesa, por isso, mais do que a de compradores (§5.4 e M5).
 
 **Sazonalidade.** A oferta segue a época: o pico vai de junho a setembro e o inverno tem cerca de 40 % do volume do pico **[Pressuposto]**. Por isso o lançamento é em **julho**, em plena época, e as zonas novas abrem em **abril**.
 
@@ -166,8 +166,22 @@ Prioridades do produto mínimo viável, a partir do estudo: mapa e reserva; aval
 
 - **Canal direto** produtor → comprador. A GrowNear é a plataforma, não um intermediário que compra e revende (CMVMC = 0; Plano de Produção §0).
 - **Pontos de recolha** (cafés, mercearias, mercados municipais): forma preferida por 44 % (contra 7 % para a casa do produtor). São **3 por zona** **[Pressuposto]**: 48 nas 16 zonas do ano 5. Escolhem-se pela localização (a menos de 10 minutos da maioria dos agregados da zona) e pelo horário. O ponto ganha visitas; não se prevê comissão **[Pressuposto]**; recebe material (expositor, sinalética).
-- **Intensidade seletiva:** uma zona de cada vez ("oferta primeiro, zona a zona"). As zonas seguintes são freguesias vizinhas de dimensão semelhante (Maia, Gondomar, Valongo, Matosinhos): 3 no ano 2 e 4 em cada um dos anos 3–5, 16 no total (decidido a 20/11, PP1, a confirmar com o grupo; eram 9). Falta confirmar no INE que há 15 freguesias com ≈ 10 650 agregados nesses concelhos **[Por confirmar]** (M1).
+- **Intensidade seletiva:** uma zona de cada vez ("oferta primeiro, zona a zona"). As zonas seguintes são freguesias vizinhas de dimensão semelhante (Maia, Gondomar, Valongo, Matosinhos): 3 no ano 2 e 4 em cada um dos anos 3–5, 16 no total (decidido a 20/11, PP1, a confirmar com o grupo; eram 9). Os quatro concelhos têm agregados para ≈ 21 zonas (tabela abaixo).
 - **Sem entrega ao domicílio:** exclui de propósito 12 % que só comprariam com entrega (Análise §7).
+
+**Zonas disponíveis para a expansão** (INE, Censos 2021, agregados domésticos privados, indicador 0012457; uma zona ≈ 10 517 agregados, a dimensão de Águas Santas):
+
+| Concelho | Agregados | Zonas possíveis | Freguesias com ≥ 10 000 agregados |
+|---|---|---|---|
+| Matosinhos | 69 997 | ≈ 7 | S. Mamede de Infesta e Senhora da Hora (21 228); Matosinhos e Leça da Palmeira (20 510); Custóias, Leça do Balio e Guifões (17 071); Perafita, Lavra e Santa Cruz do Bispo (11 188) |
+| Gondomar | 64 064 | ≈ 6 | Rio Tinto (20 874); Gondomar (S. Cosme), Valbom e Jovim (18 456); Fânzeres e S. Pedro da Cova (14 388) |
+| Maia | 52 132 | ≈ 5 | Cidade da Maia (15 963); **Águas Santas (10 517)** |
+| Valongo | 36 623 | ≈ 3 | Ermesinde (15 794); Valongo (10 014) |
+| **Total** | **222 816** | **≈ 21** | 11 freguesias |
+| *Para os anos 6–10 (PP20):* Porto | 102 214 | ≈ 10 | — |
+| *Para os anos 6–10 (PP20):* Vila Nova de Gaia | 121 298 | ≈ 11 | — |
+
+As 16 zonas do ano 5 (≈ 168 000 agregados) cabem nos quatro concelhos, mas **uma zona não é sempre uma freguesia**: as uniões de freguesias grandes dividem-se em duas zonas e as freguesias pequenas da Maia, de Gondomar e de Valongo juntam-se. A Área Metropolitana do Porto tem 681 973 agregados (≈ 65 zonas). **Ordem proposta** (a decidir pelo grupo, PP27): Águas Santas → freguesias contíguas (Ermesinde, Rio Tinto, Cidade da Maia, Pedrouços) → resto da Maia, Valongo, Gondomar e Matosinhos → Porto e Vila Nova de Gaia nos anos 6–10.
 
 ### 5.4 Comunicação
 
@@ -267,8 +281,9 @@ Compradores novos pagos: 364 / 2 619 / 4 968 / 6 559 / 7 897 nos anos 1–5; ≈
 Estado a 20/11: M1–M5 continuam em aberto; M6 e M7 são novas.
 
 **M1. Zona de lançamento: Águas Santas? (em aberto)**
-- *Contexto:* proposta de 18/11. Suburbana, junto ao Porto, com casas com quintal e prédios; ≈ 10 650 agregados. Com 16 zonas no ano 5 (PP1, 20/11), é preciso também a lista das 15 zonas seguintes.
-- *A confirmar:* agregados da freguesia no INE (usou-se a média nacional de 2,5 pessoas); interesse da junta de freguesia; 3 cafés ou mercearias para pontos de recolha; 15 freguesias de dimensão semelhante na Maia, Gondomar, Valongo e Matosinhos.
+- *Contexto:* proposta de 18/11. Suburbana, junto ao Porto, com casas com quintal e prédios; 10 517 agregados (INE, Censos 2021; confirmado a 13/12). Com 16 zonas no ano 5 (PP1, 20/11), é preciso também a lista das 15 zonas seguintes.
+- *Confirmado a 13/12:* os agregados da freguesia (10 517, não ≈ 10 650) e que a Maia, Gondomar, Valongo e Matosinhos têm agregados para ≈ 21 zonas do mesmo tamanho (§5.3).
+- *A confirmar:* interesse da junta de freguesia; 3 cafés ou mercearias para pontos de recolha; a ordem das zonas seguintes (PP27).
 
 **M2. Valor por encomenda: 19,40 € (inquérito) ou 2 a 5 € (SWOT)? (em aberto)**
 - *Contexto:* a margem por reserva depende disto: com 10 €, a taxa é 1,00 €. O modelo usa 19,40 €, mas o texto da SWOT da Entrega 1 não foi corrigido.

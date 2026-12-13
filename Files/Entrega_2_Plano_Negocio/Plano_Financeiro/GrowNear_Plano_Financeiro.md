@@ -47,7 +47,7 @@ Correção ao modelo (20/11): os compradores novos a adquirir (custo de aquisiç
 | Salários | A proposta de 18/11 era só o CTO e o responsável de Operações com salário, desde o lançamento, e os outros 3 fundadores pela margem (fase 2). **A 20/11 passou a: os 5 fundadores desde o mês 1 (PP4).** As contratações da D10 continuam a entrar pela margem (regra 3) e o assistente de apoio pelo volume (Q18) | Plano Organizacional §13 |
 | Financiamento | Por fases, com marcos de validação. A proposta de 18/11 era 80 k€ no arranque (empréstimo de 75 k€) + 310 k€ no mês 15; **a 20/11 passou a 155 k€ + 455 k€** (PP8) | §6 |
 | Previsão de vendas | Três cenários, com sazonalidade e teto pela oferta de produtores. O desconto da intenção declarada (0,75 na quota e 0,75 na frequência) era aplicado aos três cenários; **a 20/11 ficou só no pessimista** (PP5) | Plano de Marketing §6.3 |
-| Zona de lançamento | **Proposta:** Águas Santas (Maia), ≈ 10 650 agregados (INE, Censos 2021) | Plano de Marketing, M1 |
+| Zona de lançamento | **Proposta:** Águas Santas (Maia), 10 517 agregados (INE, Censos 2021; o modelo ainda usa ≈ 10 653 = 26 632 ÷ 2,5, a atualizar) | Plano de Marketing, M1 |
 | IVA (Q4) | Os 0,50 € + 5 % **incluem IVA**: o comprador paga o valor testado; a GrowNear recebe 1,20 € por reserva | — |
 | Pagamento do produto na app | Mantém-se, apesar do custo (Stripe Connect), por ser a alavanca da confiança | §4 |
 | Q8, Q10, Q11, Q15, Q16, Q19 | Aceites as recomendações do Bruno (ver §10). A Q8 foi alterada a 20/11 (PP6) | §10 |
@@ -71,8 +71,8 @@ Todos os pressupostos, com fonte, estão na folha **Pressupostos** do Excel. Os 
 | Custo de aquisição | 6 € por comprador novo (só os que a oferta consegue servir); 1 500 € por zona lançada | Plano de Marketing §6.4; correção de 20/11 | Pressuposto |
 | Salários | **5 fundadores desde o mês 1** (7 050 €/mês brutos no total). Bruto do Plano Organizacional §5.4 × 14 + TSU 23,75 %; benefícios de 120 €/pessoa/mês e formação de 500 €/pessoa/ano a partir do ano 2. Contratações da D10 pela margem (regra 3); assistente pelo volume (regra 4) | Plano Organizacional §5.4, §9; PP4 | Decidido a 20/11 (valores dos benefícios: pressuposto) |
 | Ativo intangível (app) | Custo do CTO nos meses 1–4 (≈ 9 315 €), amortizado em 36 meses desde o mês 7 | PP6; SNC, NCRF 6 | Decidido a 20/11 |
-| Apoios | Empreende XXI: 15 × IAS × 5 promotores = 40 285 € (65 % no mês 3, 35 % no mês 13). +Emprego: 8 702 € por colaborador contratado ≤ 35 anos, não sócio (40 / 40 / 20 % em 24 meses) | IEFP; PP8 | Decidido a 20/11; **Empreende XXI fechado desde 23/06/2023, presume-se a reabertura em 2027** |
-| Empréstimo | **150 000 €** no mês 1, Linha Impulsar Portugal (BPF + garantia mútua até 80 %), TAN 6,1 %, 24 meses de carência + 96 de reembolso | Exemplo representativo do ABANCA (Euribor 12m + 3,13 %); PP8 | Decidido a 20/11 (confirmar com o banco) |
+| Apoios | Empreende XXI: 15 × IAS × 5 promotores = 40 285 € (65 % no mês 3, 35 % no mês 13). +Emprego: 8 702 € por colaborador contratado ≤ 35 anos, não sócio (40 / 40 / 20 % em 24 meses); contrato sem termo com desempregado inscrito no IEFP; base de 12 × IAS = 6 445,56 € (IAS de 2026: 537,13 €) com a **majoração máxima de 35 %** | IEFP ([+Emprego, aviso de 14/07/2026](https://www.iefp.pt/documents/10181/12835341/Medida+Mais+Emprego_Aviso+de+abertura_14.07.2026.pdf/7b5eb098-66c1-41bd-9a2e-79be84797a32); [apoios à contratação](https://www.iefp.pt/pt/apoios-a-contratacao); [Empreende XXI](https://www.iefp.pt/en_GB/estruturas-de-servicos-apoio)); PP8 | Decidido a 20/11; **Empreende XXI fechado desde 23/06/2023, presume-se a reabertura em 2027** |
+| Empréstimo | **150 000 €** no mês 1, Linha Impulsar Portugal, sublinha Novos Negócios (BPF + garantia mútua até 80 %; até 1 M€ e 120 meses, carência até 24 meses), TAN 6,1 %, 24 meses de carência + 96 de reembolso | Exemplo representativo do [ABANCA](https://www.abanca.pt/pt/empresas/protocolos/linha-fomento-impulsar-portugal/) (Euribor 12m + 3,13 %); também no [Santander](https://www.santander.pt/empresas/financiamento/linhas-especiais-credito/linha-impulsar-portugal) e na [CGD](https://www.cgd.pt/Empresas/Investimento-Capitalizacao/Pages/Linha-Caixa-BPF-Impulsar-Portugal.aspx); PP8 | Decidido a 20/11 (confirmar com o banco) |
 | 2.ª tranche | **455 000 €** no mês 15, capital próprio (sócios ou investidor), se o marco 2 for cumprido | PP8 | Valor decidido a 20/11; fonte por decidir (Q25) |
 | IRC | 15 % nos primeiros 50 000 € (PME), 17 % no resto; derrama de 1,5 %; reporte de prejuízos até 65 % do lucro | OE 2026; Lei 64/2025 | Lei (confirmar) |
 | Taxa de atualização | **9 %** (era 12 %) | Professor (19/11), PP3 | Decidido a 20/11 |
@@ -371,7 +371,7 @@ Estado a 20/11. As questões decididas ficam com a decisão; as abertas mantêm 
 | # | Questão | Decisão |
 |---|---|---|
 | Q1 | Previsão mínima ou plano de marketing primeiro? | Previsão com 3 cenários e ajustes, feita no rascunho do Plano de Marketing (`GrowNear_Plano_Marketing.md`) |
-| Q2 | Zona de lançamento | Proposta: Águas Santas (Maia), ≈ 10 650 agregados (confirmar no INE; Plano de Marketing, M1) |
+| Q2 | Zona de lançamento | Proposta: Águas Santas (Maia), 10 517 agregados (INE, Censos 2021, confirmado a 13/12; Plano de Marketing, M1 e §5.3) |
 | Q4 | A taxa inclui IVA? | Sim: o comprador paga 1,47 €; a GrowNear recebe 1,20 € |
 | Q10 | Custo dos pagamentos | Fica com a GrowNear. Tarifa Stripe confirmada (1,5 % + 0,25 €); falta confirmar o MB WAY. O Connect acrescenta ≈ 0,14–0,19 € por reserva |
 | Q11 | Tesouraria | Perfil sazonal no modelo; transferência ao produtor depois da recolha confirmada, quinzenal |

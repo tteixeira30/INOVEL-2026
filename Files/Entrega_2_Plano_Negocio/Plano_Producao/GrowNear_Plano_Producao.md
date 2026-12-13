@@ -74,7 +74,7 @@ Atividades primárias (P7, slides 4 e 6) adaptadas a um marketplace, com o respo
 |---|---|---|
 | Lançamento aos compradores | Mês 7 (julho do ano 1); captação de produtores nos meses 5–6 | Decisão de 18/11 (§9) |
 | Horizonte | 10 anos (120 meses); anos 6–10 sem zonas novas, só maturação das existentes | PP2; decidido a 20/11 (a confirmar com o grupo) |
-| Agregados por zona | ≈ 10 650 (Águas Santas, Maia: 26 632 residentes ÷ 2,5) | INE, Censos 2021; proposta de 18/11 (Q2) |
+| Agregados por zona | 10 517 (Águas Santas, Maia; 2,53 pessoas por agregado). O modelo ainda usa ≈ 10 653 (26 632 residentes ÷ 2,5), a atualizar | INE, Censos 2021 (indicador 0012457), confirmado a 13/12; proposta de 18/11 (Q2) |
 | Zonas abertas | **1 / 4 / 8 / 12 / 16** nos anos 1–5; as novas abrem em abril (meses 16, 28, 40 e 52), com captação de produtores 2 meses antes | PP1; decidido a 20/11 (a confirmar com o grupo). A proposta de 18/11 era 1 / 3 / 5 / 7 / 9; a 20/11 passou a 1 / 4 / 8 / 12 / 16 para aproximar a receita dos gastos |
 | Quota na maturidade | 9,2 % / **15,9 %** / 45,1 % (pessimista / referência / otimista) | Análise §11.1 |
 | Conversão da intenção e desconto da frequência | **1 e 1** na referência e no otimista; 0,75 e 0,75 no pessimista | PP5; decidido a 20/11 (a confirmar com o grupo). Até 20/11 eram 0,75 e 0,75 em todos os cenários (a intenção declarada sobrestima o uso; Análise §14) |
