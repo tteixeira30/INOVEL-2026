@@ -2,7 +2,7 @@
 
 > Base: slides "The Production Plan" (Capítulo V; `Inovel.Context/Production_Plan (1).pptx`) e "The Organisational Operating Model" (P7; `Inovel.Context/INOVEL_P7_Organizational_Operating_Model_EN.pptx`). As notas do orador das duas apresentações estão vazias.
 > Liga-se ao BMC (atividades, recursos, custos), ao Plano Organizacional (`GrowNear_Plano_Organizacional.md`: funções, decisões D1–D16), à análise do inquérito (`Analise_Inquerito/GrowNear_Analise_Resultados.md`) e alimenta o Plano Financeiro (`GrowNear_Plano_Financeiro.md`).
-> Os números da §3, §4.1, §7, §8 e §9 vêm do modelo `GrowNear_Plano_Financeiro.xlsx` (cenário de referência, 10 anos), com as decisões de 18/11 e as de 20/11, tomadas depois das respostas do professor de 19/11 (PP1–PP9, folha Perguntas_Professor do Excel). **As decisões de 20/11 estão por confirmar com o grupo.** Os valores marcados **[Pressuposto — validar com o grupo]** não vêm do repositório; as questões **Q1, Q2, …** estão no compêndio (`GrowNear_Plano_Financeiro.md`, §10).
+> Os números da §3, §4.1, §7, §8 e §9 vêm do modelo `GrowNear_Plano_Financeiro.xlsx` (cenário de referência, 10 anos), com as decisões de 18/11 e as de 20/11, tomadas depois das respostas do professor de 19/11 (PP1–PP9, folha Perguntas_Professor do Excel). **A 26/11 a professora validou este plano** (PP29: a reserva como unidade, CMVMC = 0 e os fluxogramas) e pediu Operações mais realista (PP19), crescimento nos anos 6–10 (PP20), uma estratégia de expansão (PP27) e inflação (PP17). As regras de reforço de Operações (§4.1) e de abertura de zonas (§6.1) já estão descritas; **os números da §3, §4.1, §7, §8 e §9 ainda são os do modelo de 20/11** e mudam quando o Excel tiver estas alterações (issue #4). Os valores marcados **[Pressuposto — validar com o grupo]** não vêm do repositório; as questões **Q1, Q2, …** estão no compêndio (`GrowNear_Plano_Financeiro.md`, §10).
 > Numeração do capítulo: decidida a 18/11 (Q21). No plano de negócio é o capítulo VI, "Plano Operacional (Plano de Produção)", pela numeração do Milestone 02.
 
 ## 0. O que o material pede e como se adapta à GrowNear
@@ -29,7 +29,7 @@ O P7 define o modelo operacional como a ligação entre a estratégia e a execu�
 | Componente | Pergunta | GrowNear |
 |---|---|---|
 | Processos | Que trabalho se faz? | Anunciar, descobrir, reservar, cobrar a taxa, recolher, avaliar; captar produtores e pontos de recolha; apoio e reembolsos (§5, §6) |
-| Pessoas | Quem responde? | 5 funções do Plano Organizacional (§5.1): CEO / Gerente; CTO / Tecnologia; Marketing e Crescimento; Operações e Comunidade; Finanças e Administração. Os 5 fundadores são pagos desde o mês 1 (PP4; decidido a 20/11, a confirmar com o grupo) |
+| Pessoas | Quem responde? | 5 funções do Plano Organizacional (§5.1): CEO / Gerente; CTO / Tecnologia; Marketing e Crescimento; Operações e Comunidade; Finanças e Administração. Os 5 fundadores são pagos desde o mês 1 (PP4, decidido a 20/11; validado a 26/11, PP28) |
 | Tecnologia | Que ferramentas e dados? | App iOS e Android desenvolvida dentro de casa (D6), nuvem (AWS / Azure), mapas (Google Maps / OpenStreetMap), pagamentos (Stripe / MB Way), FAQ e *chatbot* (D8) — BMC, parceiros e recursos-chave |
 | Governação | Como se decide? | Responsável de cada área no dia a dia; CEO entre áreas; sócios por maioria no orçamento e na abertura de zonas; reunião semanal de indicadores e mensal de sócios (Plano Organizacional §6) |
 
@@ -73,11 +73,11 @@ Atividades primárias (P7, slides 4 e 6) adaptadas a um marketplace, com o respo
 | Parâmetro | Valor | Origem |
 |---|---|---|
 | Lançamento aos compradores | Mês 7 (julho do ano 1); captação de produtores nos meses 5–6 | Decisão de 18/11 (§9) |
-| Horizonte | 10 anos (120 meses); anos 6–10 sem zonas novas, só maturação das existentes | PP2; decidido a 20/11 (a confirmar com o grupo) |
+| Horizonte | 10 anos (120 meses). No modelo de 20/11 os anos 6–10 não têm zonas novas, só maturação das existentes; a 26/11 a professora pediu crescimento também nesses anos (PP20): zonas novas por ano a decidir (§6.1) | PP2 (20/11); PP20 (26/11) |
 | Agregados por zona | 10 517 (Águas Santas, Maia; 2,53 pessoas por agregado). O modelo ainda usa ≈ 10 653 (26 632 residentes ÷ 2,5), a atualizar | INE, Censos 2021 (indicador 0012457), confirmado a 13/12; proposta de 18/11 (Q2) |
-| Zonas abertas | **1 / 4 / 8 / 12 / 16** nos anos 1–5; as novas abrem em abril (meses 16, 28, 40 e 52), com captação de produtores 2 meses antes | PP1; decidido a 20/11 (a confirmar com o grupo). A proposta de 18/11 era 1 / 3 / 5 / 7 / 9; a 20/11 passou a 1 / 4 / 8 / 12 / 16 para aproximar a receita dos gastos |
+| Zonas abertas | **1 / 4 / 8 / 12 / 16** nos anos 1–5; as novas abrem em abril (meses 16, 28, 40 e 52), com captação de produtores 2 meses antes | PP1; decidido a 20/11. A proposta de 18/11 era 1 / 3 / 5 / 7 / 9; a 20/11 passou a 1 / 4 / 8 / 12 / 16 para aproximar a receita dos gastos |
 | Quota na maturidade | 9,2 % / **15,9 %** / 45,1 % (pessimista / referência / otimista) | Análise §11.1 |
-| Conversão da intenção e desconto da frequência | **1 e 1** na referência e no otimista; 0,75 e 0,75 no pessimista | PP5; decidido a 20/11 (a confirmar com o grupo). Até 20/11 eram 0,75 e 0,75 em todos os cenários (a intenção declarada sobrestima o uso; Análise §14) |
+| Conversão da intenção e desconto da frequência | **1 e 1** na referência e no otimista; 0,75 e 0,75 no pessimista | PP5; decidido a 20/11. Até 20/11 eram 0,75 e 0,75 em todos os cenários (a intenção declarada sobrestima o uso; Análise §14) |
 | Reservas declaradas por comprador e por mês | 3,44 (entusiastas) / 3,10 (núcleo) | P21; `GrowNear_Plano_Financeiro.js` |
 | Adoção da zona | Linear até à maturidade aos 30 meses (≈ 22 % / 62 % / 96 % da quota nos anos 1–3 da zona) | **[Pressuposto]** (Q3) |
 | Sazonalidade | Pico de junho a setembro; inverno a 0,4 do pico; média anual de 0,725 (soma dos 12 meses: 8,7) | **[Pressuposto]** (SWOT: "Oferta irregular e sazonal") |
@@ -85,7 +85,7 @@ Atividades primárias (P7, slides 4 e 6) adaptadas a um marketplace, com o respo
 | Reservas por produtor ativo no pico | 15 por mês | **[Pressuposto sem dados]** (Q17). Ver §3.1 |
 | Cancelamentos pelo produtor | 5 % (taxa devolvida) | Q15, decidida a 18/11 |
 | Gasto por encomenda / taxa por reserva | 19,40 € / 1,47 € com IVA (1,20 € sem IVA) | Análise §11.1; D16; Q4 |
-| GrowNear Pro | 5 € por mês (com IVA); 10 % dos produtores ativos; desde o mês 13 | PP1; decidido a 20/11 (a confirmar com o grupo). Era 5 % desde o mês 25. Preço sem base **[Pressuposto]** |
+| GrowNear Pro | 5 € por mês (com IVA); 10 % dos produtores ativos; desde o mês 13 | PP1; decidido a 20/11. Era 5 % desde o mês 25. Preço sem base **[Pressuposto]** |
 
 **Resultado (cenário de referência):**
 
@@ -135,7 +135,7 @@ A app processa reservas sem limite prático. O que tem de crescer com as reserva
 | Pessoas pagas pela empresa (fim do ano) | Regras de entrada (Plano Organizacional §13; PP4) | 5 | 6 | 6 | 6 | 9 | 5 fundadores desde o mês 1; assistente de apoio desde o mês 23; contratações da D10 no mês 76 |
 | Pessoas no apoio e na comunidade | Responsável de Operações + assistente | 1 | 2 | 2 | 2 | 2 | As contratações da D10 (programador, marketing, administrativo) não são de apoio |
 
-**Ligação ao Plano Organizacional.** A proposta de 18/11 era uma equipa mínima de 2 pessoas pagas (CTO e Operações) desde o lançamento; a 20/11 passou a 5 fundadores pagos desde o mês 1 (PP4; a confirmar com o grupo). Para a operação muda pouco: o apoio e a captação continuam com o responsável de Operações, ajudado a tempo parcial pelos outros fundadores e, a partir do ano 2, pelos embaixadores. O assistente de apoio e comunidade entra quando passar um destes limites: mais de 20 contactos humanos por dia útil, ou mais de 500 produtores captados (Q18, decidida a 18/11). No cenário de referência entra no **mês 23** (novembro do ano 2), pelos produtores (mais de 500 desde o mês 22; os contactos só passam 20 no mês 28). Na versão de 18/11 entrava no mês 27; com mais zonas (PP1), entra mais cedo. Pessimista: mês 27; otimista: mês 19.
+**Ligação ao Plano Organizacional.** A proposta de 18/11 era uma equipa mínima de 2 pessoas pagas (CTO e Operações) desde o lançamento; a 20/11 passou a 5 fundadores pagos desde o mês 1 (PP4; validado a 26/11, PP28). Para a operação muda pouco: o apoio e a captação continuam com o responsável de Operações, ajudado a tempo parcial pelos outros fundadores e, a partir do ano 2, pelos embaixadores. O assistente de apoio e comunidade entra quando passar um destes limites: mais de 20 contactos humanos por dia útil, ou mais de 500 produtores captados (Q18, decidida a 18/11). No cenário de referência entra no **mês 23** (novembro do ano 2), pelos produtores (mais de 500 desde o mês 22; os contactos só passam 20 no mês 28). Na versão de 18/11 entrava no mês 27; com mais zonas (PP1), entra mais cedo. Pessimista: mês 27; otimista: mês 19.
 
 **A equipa de apoio não é credível face aos limites do próprio plano.** No modelo, a regra do assistente contrata **uma** pessoa e não volta a contratar, por mais que o volume cresça. Lendo os limites da Q18 como a capacidade de uma pessoa (20 contactos por dia útil; 500 produtores acompanhados):
 
@@ -149,9 +149,11 @@ A app processa reservas sem limite prático. O que tem de crescer com as reserva
 
 - Nos anos 6–10 cada uma das 2 pessoas teria ≈ 61 contactos por dia útil no pico e ≈ 1 700 produtores, 3 vezes o limite que o próprio plano fixou. Nos meses de inverno os contactos descem para ≈ 49 por dia (3 pessoas pela regra), mas no pico precisam-se de ≈ 7.
 - **Custo** (cálculo à parte, com os salários e encargos dos Pressupostos; não corrido no modelo): cada assistente custa ≈ 19 400 € por ano (1 000 € × 14 × (1 + 23,75 % TSU + 1 % seguro) + 1 440 € de benefícios + 500 € de formação), sem *coworking* nem computador. Mais 4 a 5 assistentes a partir do ano 5 são ≈ 78 000 a 97 000 € por ano: o resultado positivo do ano 6 (+45 000 €) e o resultado ≈ 0 dos anos 7–10 passariam a negativos.
-- **Como reduzir a necessidade** (por decidir): baixar a taxa de 5 % de reservas com contacto humano (FAQ, *chatbot* e regras claras na app; meta no §8); contratos sazonais de junho a setembro; dar aos embaixadores o acompanhamento dos produtores da sua zona; aplicar a regra do assistente como rácio (1 pessoa por cada 20 contactos ou 500 produtores) e não como contratação única.
+- **Como reduzir a necessidade:** baixar a taxa de 5 % de reservas com contacto humano (FAQ, *chatbot* e regras claras na app; meta no §8); contratos sazonais de junho a setembro; dar aos embaixadores o acompanhamento dos produtores da sua zona.
 
-**Estrangulamento.** A capacidade de apoio é o primeiro limite operacional e deve rever-se no marco 3 (mês 27; Plano Financeiro, §6), antes de abrir as zonas do ano 3. No ano 3 já são precisas ≈ 3 pessoas no apoio, contra 2 no modelo.
+**Reforço de Operações (PP19, 26/11).** A professora pediu um plano **mais realista**, em vez de menos pessoas e mais lucro. Proposta para a decisão do grupo (issue #2): aplicar a regra do assistente como **rácio**, verificado todos os meses no modelo. Entra mais um assistente de apoio e comunidade por cada 500 produtores captados ou por cada 20 contactos humanos por dia útil, o que for maior, até ao número da tabela acima. Os assistentes a mais nos meses de pico podem ser contratos sazonais (junho a setembro). Com zonas novas nos anos 6–10 (PP20), a necessidade sobe além das 7 pessoas. O número de pessoas e o custo entram quando o modelo for alterado (issue #4); o organograma e o custo com pessoal mudam no Plano Organizacional (§4, §5.3, §5.4).
+
+**Estrangulamento.** A capacidade de apoio é o primeiro limite operacional. Revê-se em cada abertura de zonas (§6.1), a começar no marco 3 (mês 27; Plano Financeiro, §6), antes de abrir as zonas do ano 3. No ano 3 já são precisas ≈ 3 pessoas no apoio, contra 2 no modelo de 20/11.
 
 ### 4.2 Stocks
 
@@ -233,6 +235,22 @@ O P7 (slide 16) define um processo pelas entradas, saídas, clientes, responsáv
 | Finanças e conformidade | Faturação da taxa; pagamentos aos produtores; tesouraria e empréstimo; obrigações fiscais e de Segurança Social; RGPD e termos | Cobranças, gastos, legislação | Contas, relatórios, obrigações cumpridas (sócios, Estado) | Finanças e Administração | Contabilista; CTO (dados) |
 | Planeamento e controlo | Orçamento anual; indicadores semanais e mensais; decisão de abrir zonas e de contratar | Indicadores (§8), orçamento | Decisões (sócios) | CEO / Gerente | Todas as áreas |
 
+### 6.1 Abertura de uma zona (expansão, PP27)
+
+A 26/11 a professora pediu uma estratégia de expansão (PP27) e crescimento em todos os anos (PP20). Os critérios de escolha e a ordem das zonas estão no Plano de Marketing (issue #6). Do lado operacional, cada zona nova abre-se sempre pelo mesmo processo, que repete o que se faz em Águas Santas (§9, meses 5–7):
+
+| # | Passo | Quando (antes da abertura) | Saída | Responsável |
+|---|---|---|---|---|
+| Z1 | Verificar as condições: marco da vaga anterior cumprido (≥ 70 % do previsto), capacidade de apoio para a zona nova (§4.1) e caixa no orçamento | 3 meses | Decisão de abrir, por maioria dos sócios | Sócios; Finanças e Administração; Operações e Comunidade |
+| Z2 | Escolher a zona pelos critérios do Plano de Marketing; acordo com a junta de freguesia e as cooperativas | 3 meses | Zona escolhida e parceiros locais | CEO; Operações e Comunidade |
+| Z3 | Recrutar o embaixador local (comissão por produtor novo) | 2–3 meses | Embaixador ativo | Operações e Comunidade |
+| Z4 | **Oferta primeiro:** sessões com produtores e registo assistido; acordo com 3 pontos de recolha | 2 meses | Produtores e pontos de recolha ativos | Operações e Comunidade; embaixador |
+| Z5 | Contratar os assistentes de apoio que o rácio pedir (§4.1) | 1–2 meses | Equipa de apoio dimensionada | CEO; Operações e Comunidade |
+| Z6 | Lançamento aos compradores na zona; campanha local; "convida um vizinho" | Mês de abertura (abril) | Zona aberta | Marketing e Crescimento |
+| Z7 | Acompanhar os KPI da zona (§8) durante 12 meses; o resultado serve de marco à vaga seguinte | Depois da abertura | Marco da vaga | CEO; Operações e Comunidade |
+
+As zonas abrem em abril, para a oferta estar madura no pico de junho a setembro. O processo é o mesmo nos anos 6–10; o número de zonas por ano é decisão do grupo (issue #2).
+
 ## 7. Custo por reserva
 
 Valores do modelo (`GrowNear_Plano_Financeiro.xlsx`), com a taxa a incluir IVA (Q4, decidida a 18/11).
@@ -311,16 +329,19 @@ O modelo assume a Lda. constituída em janeiro do ano 1 (2027) **[Pressuposto]**
 | 5–6 | Maio e junho | **Oferta primeiro:** sessões com a junta de freguesia de Águas Santas e cooperativas; registo assistido dos primeiros produtores; acordo com 3 pontos de recolha | Operações e Comunidade |
 | 7 | Julho | **Lançamento aos compradores** em Águas Santas; campanha de lançamento. (Na proposta de 18/11 era também o início dos salários do CTO e do responsável de Operações; a 20/11 os salários passaram ao mês 1, PP4) | Marketing e Crescimento |
 | 9 | Setembro | **Marco 1:** reservas no mês (previsto 583; mínimo 408). Se falhar: rever produto e captação antes do inverno | CEO |
-| 13 | Janeiro do ano 2 | GrowNear Pro (10 % dos produtores ativos; PP1, a confirmar com o grupo; era no mês 25); Empreende XXI: saldo de 35 % (≈ 14 100 €) | CTO; Marketing e Crescimento; Finanças e Administração |
+| 13 | Janeiro do ano 2 | GrowNear Pro (10 % dos produtores ativos; PP1; era no mês 25); Empreende XXI: saldo de 35 % (≈ 14 100 €) | CTO; Marketing e Crescimento; Finanças e Administração |
 | 14 | Fevereiro do ano 2 | Captação de produtores nas 3 zonas do ano 2 (2 meses antes da abertura) | Operações e Comunidade |
 | 15 | Março do ano 2 | **Marco 2:** compradores ativos na zona 1 (previsto 508; mínimo 356) e produtores captados na zona 1 (previsto 201; mínimo 141) → 2.ª tranche de **455 000 €** (capital próprio: sócios ou investidor; PP8) e abertura das zonas do ano 2 | Sócios |
 | 16 | Abril do ano 2 | Abertura das zonas 2 a 4 (embaixadores a partir daqui) | Operações e Comunidade |
 | 23 | Novembro do ano 2 | Assistente de apoio e comunidade (mais de 500 produtores; §4.1) | CEO; Operações e Comunidade |
-| 27 | Março do ano 3 | **Marco 3:** reservas no mês antes de abrir as zonas do ano 3 (previsto 6 642; mínimo 4 650) → abertura das zonas 5 a 8 no mês 28. Rever aqui a capacidade de apoio (§4.1) | Sócios |
+| 27 | Março do ano 3 | **Marco 3:** reservas no mês antes de abrir as zonas do ano 3 (previsto 6 642; mínimo 4 650) → abertura das zonas 5 a 8 no mês 28. Rever aqui a capacidade de apoio (§4.1) e contratar pelo rácio (PP19) | Sócios |
 | 31 | Julho do ano 3 | Primeiro mês em que a oferta limita as reservas (§3.1) | Operações e Comunidade |
-| 40 e 52 | Abril dos anos 4 e 5 | Abertura das zonas 9 a 12 e 13 a 16 (sem marco definido no modelo) | Sócios; Operações e Comunidade |
+| 40 e 52 | Abril dos anos 4 e 5 | Abertura das zonas 9 a 12 e 13 a 16. O modelo não tem marco definido; proposta: aplicar o processo da §6.1 (passo Z1, ≥ 70 % do previsto na vaga anterior) | Sócios; Operações e Comunidade |
 | 65 | Maio do ano 6 | Fase 2: a margem de contribuição dos últimos 12 meses cobre os custos fixos | Finanças e Administração |
 | 76 | Abril do ano 7 | Fase 3: contratações da D10 (programador júnior, marketing júnior, técnico administrativo e financeiro); a equipa passa a 9 pessoas | CEO; sócios |
+| 64, 76, 88, 100, 112 | Abril dos anos 6–10 | **Zonas novas** (PP20, 26/11), pelo processo da §6.1; número por ano a decidir (issue #2) e a pôr no modelo (issue #4) | Sócios; Operações e Comunidade |
+
+Os meses e valores desta tabela são os do modelo de 20/11. O reforço de Operações (PP19), as zonas dos anos 6–10 (PP20) e a inflação (PP17) vão mudar os marcos, a fase 2, a fase 3 e o número de pessoas: atualizam-se quando o Excel fechar (issue #4).
 
 Na versão de 18/11 os marcos eram: marco 1 com 328 reservas (mínimo 229); marco 2 com 267 compradores e 124 produtores; marco 3 com 2 950 reservas (mínimo 2 065), seguido das zonas 4 e 5. Subiram com a retirada dos descontos (PP5) e com as zonas a mais (PP1).
 
