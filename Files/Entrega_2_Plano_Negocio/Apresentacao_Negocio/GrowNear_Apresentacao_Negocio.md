@@ -120,7 +120,7 @@ Pontos fortes da equipa: competência técnica para fazer a app dentro de casa (
 5. **Mês 15 (marco 2):** pelo menos 356 compradores ativos e 141 produtores **[#4]**; decidir a 2.ª tranche e abrir as zonas 2–4.
 6. **Mês 13 em diante:** GrowNear Pro para produtores.
 7. **Anos 3–5:** expansão a 16 zonas nos concelhos vizinhos (Maia, Gondomar, Valongo, Matosinhos).
-8. **Anos 6–10:** continuar a abrir zonas, incluindo o Porto e Vila Nova de Gaia (PP20; número por ano **[depende de decisão: issue #2]**).
+8. **Anos 6–10:** continuar a abrir zonas, incluindo o Porto e Vila Nova de Gaia (PP20; 2 por ano, de 16 para 26; decidido a 16/12).
 
 Calendário detalhado: Plano de Produção §9.
 
