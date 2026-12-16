@@ -9,8 +9,8 @@ Muitas famílias com horta, pomar, galinheiro ou colmeia têm excedentes que aca
 O inquérito da Entrega 1 (114 respostas, outubro de 2026) confirma o interesse e orienta o plano:
 - 53 % dão 4 ou 5 ao interesse na app, numa escala de 1 a 5;
 - a **frescura** é o critério que mais pesa, por isso é a mensagem principal ("Colhido hoje, a 10 minutos de casa");
-- 64 % aceitam a taxa proposta (0,50 € + 5 %), que passou a ser o preço;
-- 54 % não se sentem seguros a pagar antecipadamente a um desconhecido, por isso o produto pode pagar-se na recolha e há reembolso garantido;
+- 64 % aceitam a taxa proposta no inquérito (0,50 € + 5 %, com reembolso garantido), que passou a ser o preço;
+- 54 % não se sentem seguros a pagar antecipadamente a um desconhecido, por isso o produto pode pagar-se na recolha e as compras pagas na app têm reembolso garantido;
 - 44 % preferem um ponto de recolha, daí a rede de pontos em cafés e mercearias;
 - o gasto previsto é de 19,40 € por encomenda, a base da receita.
 
@@ -27,7 +27,7 @@ A **GrowNear** é uma app *marketplace* local que liga estes produtores não pro
 ## Mercado, marketing e expansão
 
 - **Cliente-alvo:** agregados sem acesso regular a produtos de horta, abertos ao pagamento digital, a 10 minutos de casa.
-- **Posicionamento:** frescura e proximidade, com a confiança de uma app (avaliações, reembolso garantido, pagamento seguro).
+- **Posicionamento:** frescura e proximidade, com a confiança de uma app (avaliações, pagamento seguro e reembolso garantido nas compras pagas na app).
 - **Concorrência:** o supermercado (o concorrente real), feiras e mercados, lojas de produtos biológicos e anúncios genéricos (OLX, grupos de Facebook).
 - **Expansão "oferta primeiro, zona a zona":** lançamento em Águas Santas (Maia; 10 517 agregados) em julho de 2027. Depois vêm as freguesias contíguas, o resto da Maia, Valongo, Gondomar e Matosinhos (16 zonas no ano 5) e, nos anos 6–10, o Porto e Vila Nova de Gaia **[#4: zonas por ano]**. Cada zona abre pelo mesmo processo: verificar o marco da zona anterior, fazer acordo com a junta, captar produtores e pontos de recolha antes dos compradores, e lançar em abril.
 - **Previsão:** 2 836 reservas no ano 1 (app lançada em julho), 139 252 no ano 3 e ≈ 445 mil por ano a partir do ano 7 **[#4]**. O que limita o volume é o número de produtores, não a procura.
@@ -44,6 +44,7 @@ A **GrowNear** é uma app *marketplace* local que liga estes produtores não pro
 |---|---|
 | Vendas (taxas + GrowNear Pro) | 3 k€ no ano 1; 162 k€ no ano 3; 420 k€ no ano 5; 517 k€ a partir do ano 7 |
 | Resultado líquido | −117 k€ no ano 1; −26 k€ no ano 5; **+45 k€ no ano 6** (*breakeven*, antes do fim do horizonte de 10 anos) |
+| Investimento | ≈ 14 k€ em 10 anos (10 k€ no ano 1, quase todo no desenvolvimento da app) |
 | Margem por reserva | ≈ 0,61–0,68 € |
 | Ponto crítico | ≈ 30 a 37 mil reservas por mês; as reservas previstas passam-no no ano 6 (122 %) e ficam ao seu nível nos anos 8–10 (100 %) |
 | Necessidade de financiamento | ≈ 506 k€ até ao mês 120 |
@@ -57,8 +58,8 @@ A **GrowNear** é uma app *marketplace* local que liga estes produtores não pro
 - **Oferta de produtores.** É o pressuposto com menos base (2 % dos agregados; 15 reservas por produtor no pico) e o que fixa o volume a partir do ano 3. Valida-se no arranque, com os marcos.
 - **Margem por reserva baixa.** Cada reserva deixa ≈ 0,65 €; o resultado depende de escala.
 - **Valor da encomenda.** Com 10 € em vez de 19,40 €, o plano deixa de ser financiável. Mede-se no marco 1 e há um valor mínimo de 5 € por reserva.
-- **Confiança.** É a barreira principal no inquérito; responde-se com o reembolso garantido, as avaliações e o pagamento na recolha.
-- **Financiamento.** A 2.ª tranche (455 k€ **[#4]**) exige um investidor, e o Empreende XXI presume a reabertura em 2027.
+- **Confiança.** É a barreira principal no inquérito; responde-se com o pagamento na recolha, as avaliações e o reembolso garantido nas compras pagas na app.
+- **Financiamento.** A 2.ª tranche (455 k€ **[#4]**) exige um investidor, e o Empreende XXI presume a reabertura em 2027, com os 5 sócios inscritos no IEFP e a manter a maioria do capital durante 2 anos.
 
 ## Conclusão
 
@@ -68,6 +69,8 @@ Por isso, o plano avança por fases, com **marcos de validação** **[#4]**:
 - 408 reservas em setembro do ano 1;
 - 356 compradores e 141 produtores na zona 1 em março do ano 2, condição da 2.ª tranche.
 
-Se os marcos falharem, a perda fica limitada à 1.ª tranche.
+Se o marco 2 falhar, a perda fica limitada à 1.ª tranche (155 k€) e à devolução do Empreende XXI (até 40 k€).
+
+**Próximos passos:** constituir a empresa e contratar o empréstimo (janeiro de 2027), desenvolver a app (janeiro a abril), captar os primeiros produtores e 3 pontos de recolha em Águas Santas (maio e junho) e abrir aos compradores em julho.
 
 As alavancas que tornam o projeto rentável estão identificadas e podem testar-se no arranque: o preço (0,75 € + 5 % dá um acumulado positivo **[#4]**), a captação de produtores (3 % dos agregados em vez de 2 %) e o custo do pagamento na app. **[decisão: mensagem final, "viável sob condições" ou "viável com o ajuste X"]**
