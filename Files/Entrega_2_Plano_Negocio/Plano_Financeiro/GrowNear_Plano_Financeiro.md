@@ -148,7 +148,7 @@ Vendas: taxas de serviço (3 219 € → 410 256 € no ano 5 → 505 080 € po
 - **Desde o mês 1:** os 5 fundadores (7 050 €/mês brutos). No ano 1, o custo do CTO nos meses 1–4 (≈ 9 315 €) está nos gastos com pessoal e volta como trabalhos para a própria entidade (§2).
 - **A partir do mês 23:** entra o assistente de apoio e comunidade, porque os produtores captados passam de 500 (regra 4).
 - **A partir do mês 76:** entram as contratações da D10 (programador júnior, marketing júnior e técnico administrativo e financeiro; regra 3), quando a margem dos últimos 12 meses cobre os custos fixos mais o seu custo. A equipa passa de 6 para 9 pessoas e os gastos com pessoal de ≈ 152 k€ para ≈ 220 k€ por ano.
-- A parte variável do CEO não está no modelo (só com metas cumpridas).
+- O CEO não tem parte variável (retirada a 14/12; Plano Organizacional §5.4).
 
 **Subsídios à exploração:** Empreende XXI de 26 185 € (mês 3) e 14 100 € (mês 13); +Emprego pelo assistente (meses 24, 36 e 48) e pelas 3 contratações da D10 (meses 77, 89 e 101). ≈ 75 k€ em 10 anos.
 

@@ -3,7 +3,7 @@
 > Base: decisões do grupo na reunião de 12/11/2026 (D1–D16, em `GrowNear_Decisoes_Plano_Organizacional.html`) e slides "As pessoas no contexto das organizações" (`Inovel.Context/Plano organizacional.pdf`).
 > Liga-se ao BMC (atividades, recursos e custos), à análise do inquérito (`Analise_Inquerito/GrowNear_Analise_Resultados.md`) e alimenta o plano financeiro (`Plano_Financeiro/GrowNear_Plano_Financeiro.md` e o modelo `Plano_Financeiro/GrowNear_Plano_Financeiro.xlsx`). Os caminhos são relativos a `Files/Entrega_2_Plano_Negocio/`.
 > Numeração: no plano de negócio é o capítulo V, pela numeração do Milestone 02 (Q21, decidida a 18/11).
-> **Decisões de 20/11 (a confirmar com o grupo; §13).** A 19/11 o professor respondeu às perguntas PP1–PP9 e a 20/11 as respostas foram aplicadas ao modelo financeiro. Este plano passa a descrever a versão do modelo: os 5 fundadores com salário desde o mês 1 (PP4, que substitui as propostas P1 e P2 de 18/11), as contratações da D10 por fases (P3), o assistente de apoio pelo volume (P4) e o financiamento por tranches com apoios públicos (P5, PP8). As decisões de 12/11 e as propostas de 18/11 ficam registadas como histórico em cada secção. Os números são do cenário de referência, salvo indicação.
+> **Estado (14/12).** Este plano descreve a versão do modelo financeiro de 20/11, que aplicou as respostas do professor de 19/11 (PP1–PP9): os 5 fundadores com salário desde o mês 1 (PP4, que substitui as propostas P1 e P2 de 18/11), as contratações da D10 por fases (P3), o assistente de apoio pelo volume (P4) e o financiamento por tranches com apoios públicos (P5, PP8). **A 26/11 a professora validou o plano** (PP28: 5 fundadores com 20 % cada, salário desde o mês 1, estrutura e organograma) e pediu uma equipa de Operações mais realista (PP19) e crescimento nos anos 6–10 (PP20). Estas duas alterações ainda não estão no modelo e mudam o organograma, as contratações e o custo com pessoal (§13.3). As decisões de 12/11 e as propostas de 18/11 ficam registadas como histórico em cada secção (§13). Os números são do cenário de referência, salvo indicação.
 
 ## 0. Decisões de base
 
@@ -11,7 +11,7 @@
 |---|---|---|
 | D1 | Forma jurídica | Sociedade por quotas (Lda.) com os 5 sócios |
 | D2 | Quotas | Partes iguais (20 % cada) |
-| D3 | Dedicação e salário dos fundadores | Os 5 a tempo inteiro, com o salário base de entrada do mercado para o seu perfil (§5.4). O CEO tem o salário mais alto e uma parte variável ligada aos resultados. Aumentos quando a receita cobrir os custos fixos durante um trimestre. Como sócios, recebem dividendos. A 12/11 os salários do ano 1 seriam financiados por um empréstimo de ≈ 125 000 €; a 18/11 propôs-se pagar só o CTO e o responsável de Operações (P1, P2); a 20/11 (PP4, a confirmar com o grupo) os 5 têm salário desde o mês 1, com o financiamento da §12 |
+| D3 | Dedicação e salário dos fundadores | Os 5 a tempo inteiro, com o salário base de entrada do mercado para o seu perfil (§5.4). O CEO tem o salário mais alto, sem parte variável (retirada a 14/12, para o plano coincidir com o modelo financeiro). Aumentos quando a receita cobrir os custos fixos durante um trimestre. Como sócios, recebem dividendos. A 12/11 os salários do ano 1 seriam financiados por um empréstimo de ≈ 125 000 €; a 18/11 propôs-se pagar só o CTO e o responsável de Operações (P1, P2); a 20/11 (PP4) os 5 passaram a ter salário desde o mês 1, com o financiamento da §12, o que a professora validou a 26/11 (PP28) |
 | D4 | Estrutura | Funcional simples |
 | D5 | Funções | 5 funções conceptuais; o plano não atribui nomes |
 | D6 | Desenvolvimento da app | Equipa interna (fundadores) |
@@ -23,7 +23,7 @@
 | D12 | Recrutamento e seleção | Interno primeiro; ISEP / P.Porto; IEFP; rede local; entrevista + prova prática + período experimental |
 | D13 | Retenção | Prémio ligado aos resultados (sem cedência de quotas); horário flexível e remoto; formação; benefícios; cultura e missão |
 | D14 | Local de trabalho | Remoto + *coworking* quando for preciso |
-| D15 | Horizonte | 3 anos. A 20/11 (PP2, a confirmar com o grupo) o modelo financeiro passou a 10 anos, com VAL a 3, 5 e 10 anos |
+| D15 | Horizonte | 3 anos. A 20/11 (PP2) o modelo financeiro passou a 10 anos, com VAL a 3, 5 e 10 anos |
 | D16 | Taxa de serviço | 0,50 € + 5 % do valor reservado (a proposta testada no inquérito) |
 
 ## 1. Da missão às iniciativas
@@ -37,7 +37,7 @@ O slide "Plano organizacional" pede uma cadeia que vai da missão até à avalia
 | Valores | Que padrões de conduta nos guiam? | **Proximidade** (a comunidade antes da escala); **Confiança** (pagamento seguro, avaliações reais, reembolso garantido); **Desperdício zero**; **Simplicidade** (vender é grátis e rápido) |
 | Competências críticas | O que garante a vantagem competitiva? | (1) Tecnologia feita dentro de casa (app com mapa, reservas e pagamentos); (2) Construção de comunidade local (captar produtores zona a zona); (3) Gestão da confiança (moderação, reembolsos, avaliações) |
 | Diretrizes estratégicas | Que grandes temas nos guiam? | "Oferta primeiro, zona a zona"; operação leve e automatizada; confiança como prioridade (é a barreira principal no inquérito) |
-| Objetivos estratégicos | Em que se concretizam? | Ano 1: lançar a app e validar o modelo numa zona. Ano 2: abrir novas zonas e lançar o GrowNear Pro (mês 13; era o ano 3 até à PP1 de 20/11). Anos 3–5: chegar às 16 zonas |
+| Objetivos estratégicos | Em que se concretizam? | Ano 1: lançar a app e validar o modelo numa zona. Ano 2: abrir novas zonas e lançar o GrowNear Pro (mês 13; era o ano 3 até à PP1 de 20/11). Anos 3–5: chegar às 16 zonas. Anos 6–10: continuar a abrir zonas (PP20, 26/11; número por ano a decidir) |
 | Indicadores | Como medimos? | Produtores ativos por zona; reservas por mês; % de reservas pagas na app; nota média das avaliações; tempo de resposta ao apoio; reembolsos por 100 reservas |
 | Metas | Que valores e em que prazo? | Marcos de validação do plano financeiro (Plano Financeiro, §6): reservas no mês 9, compradores e produtores na zona 1 no mês 15 (marco 2, condição da 2.ª tranche), reservas no mês 27. Referência do inquérito: cenário prudente de 16 % da população-alvo da zona |
 | Iniciativas | Que ações? | Sessões com produtores e juntas; programa "convida um vizinho"; reembolso garantido; pontos de recolha em cafés e mercearias |
@@ -59,7 +59,7 @@ Os slides indicam cinco fatores: objetivos, estratégia, tecnologia, dimensão e
 
 - **Sociedade por quotas (Lda.)** com 5 sócios, cada um com 20 %. A responsabilidade fica limitada ao capital. Constitui-se online (Empresa Online, cerca de 360 €). O capital social no modelo financeiro é de 5 000 € (1 000 € por sócio, realizado no mês 1).
 - **Assembleia geral de sócios:** aprova o orçamento (incluindo o de cada contratação), as contas e a abertura de novas zonas por **maioria** (3 dos 5 sócios). As alterações ao contrato de sociedade exigem 3/4 dos votos, por lei.
-- **Gerência:** um gerente, que é o CEO. Representa a empresa e coordena as áreas. O gerente é o fundador com o salário mais alto e tem uma parte variável ligada aos resultados (§5.4). O contrato de sociedade tem de nomear o gerente.
+- **Gerência:** um gerente, que é o CEO. Representa a empresa e coordena as áreas. O gerente é o fundador com o salário mais alto (§5.4). O contrato de sociedade tem de nomear o gerente.
 
 ## 4. Estrutura e organograma
 
@@ -140,7 +140,7 @@ Os salários base são os valores de entrada do mercado para cada perfil, no Por
 
 | Perfil | Bruto/mês | Custo anual (× 14 + TSU) | Referência de mercado (entrada) | No modelo financeiro |
 |---|---|---|---|---|
-| CEO / Gerente (fundador) | 1 700 € + variável | ≈ 29 450 € | Licenciado em gestão: ≈ 1 215–1 600 €. O CEO fica acima por decisão do grupo: é a função com mais responsabilidade | Desde o mês 1 (sem a parte variável) |
+| CEO / Gerente (fundador) | 1 700 € | ≈ 29 450 € | Licenciado em gestão: ≈ 1 215–1 600 €. O CEO fica acima por decisão do grupo: é a função com mais responsabilidade | Desde o mês 1 |
 | CTO / Tecnologia (fundador) | 1 600 € | ≈ 27 700 € | Programador júnior: 1 500–1 600 € em ofertas no Porto; ≈ 1 820 € de média nacional júnior em TI | Desde o mês 1 |
 | Responsável de marketing (fundador) | 1 300 € | ≈ 22 500 € | Marketing júnior: 1 100–1 600 €; ofertas no Porto entre 1 200 e 1 500 € | Desde o mês 1 |
 | Responsável de operações e comunidade (fundador) | 1 200 € | ≈ 20 800 € | Sem referência direta: fica entre o apoio ao cliente (≈ 1 000 €) e o marketing júnior | Desde o mês 1 |
@@ -158,12 +158,12 @@ Os salários base são os valores de entrada do mercado para cada perfil, no Por
 | Pessoas pagas (fim do ano) | 5 | 6 | 6 | 9 | 9 |
 | Gastos com pessoal | **123 128 €** | **136 062 €** | **152 233 €**/ano | **203 099 €** | **220 054 €**/ano |
 
-Os valores incluem salários (× 14), TSU, seguro de acidentes de trabalho (1 % das remunerações), benefícios (120 € por pessoa e por mês desde o mês 13) e formação (500 € por pessoa e por ano desde o mês 13). Não incluem a parte variável do CEO. O custo do CTO nos meses 1–4 (≈ 9 315 €) é capitalizado como ativo intangível (desenvolvimento da app; PP6). Os apoios à contratação (+Emprego) e ao emprego dos promotores (Empreende XXI) entram como subsídios à exploração, não reduzem esta linha (§12).
+Os valores incluem salários (× 14), TSU, seguro de acidentes de trabalho (1 % das remunerações), benefícios (120 € por pessoa e por mês desde o mês 13) e formação (500 € por pessoa e por ano desde o mês 13). O custo do CTO nos meses 1–4 (≈ 9 315 €) é capitalizado como ativo intangível (desenvolvimento da app; PP6). Os apoios à contratação (+Emprego) e ao emprego dos promotores (Empreende XXI) entram como subsídios à exploração, não reduzem esta linha (§12).
 
 Histórico: a 12/11 o custo orçamentado era de ≈ 122 100 € no ano 1, ≈ 163 700 € no ano 2 e ≈ 183 600 € no ano 3 (D3 e D10, sem benefícios nem formação). A 18/11, com as propostas P1–P4, passou a 24 451 €, 52 782 € e 68 953 € (só CTO e Operações pagos, desde o mês 7). A 20/11 a PP4 substituiu as propostas P1 e P2.
 
 **Regras de remuneração:**
-- **O CEO tem o salário base mais alto** e uma **parte variável ligada aos resultados**. Proposta, a confirmar: um prémio anual de até 2 salários base (até 3 400 €), pago só se as metas anuais forem cumpridas. Não está no modelo financeiro.
+- **O CEO tem o salário base mais alto**, sem parte variável. A D3 previa um prémio ligado aos resultados (proposta: até 2 salários base por ano), que nunca entrou no modelo financeiro; foi retirado a 14/12 para o plano e o modelo coincidirem. O prémio ligado aos resultados mantém-se para os colaboradores (§9).
 - **Aumentos:** quando a receita cobrir os custos fixos durante um trimestre, com aprovação dos sócios no orçamento anual (§6). O modelo não inclui aumentos.
 - **Dividendos:** como sócios, os 5 fundadores recebem dividendos na proporção das quotas (20 % cada) quando houver lucros, depois de constituída a reserva legal e de cobertos os prejuízos acumulados. A distribuição é aprovada pelos sócios.
 
@@ -206,7 +206,7 @@ Os seis processos de gestão de pessoas dos slides, na GrowNear:
 | Agregar (recrutamento e seleção) | Interno primeiro; ISEP, IEFP e rede local; entrevista + prova prática + período experimental (§8) |
 | Orientar | Descrição de funções e indicadores por área (§5.1); acolhimento com um "padrinho" |
 | Desenvolver | Orçamento de formação por pessoa (500 € por ano); 40 horas anuais de formação, obrigatórias por lei para trabalhadores |
-| Recompensar | Salário base de entrada por perfil; parte variável do CEO ligada aos resultados; aumentos quando a receita cobrir os custos fixos durante um trimestre; prémio ligado aos resultados para os colaboradores; dividendos para os sócios (§5.4) |
+| Recompensar | Salário base de entrada por perfil; aumentos quando a receita cobrir os custos fixos durante um trimestre; prémio ligado aos resultados para os colaboradores; dividendos para os sócios (§5.4) |
 | Reter | Horário flexível e trabalho remoto; missão e cultura; progressão de júnior para responsável de área ou de zona |
 | Acompanhar | Indicadores na reunião semanal; conversa de objetivos no fim do período experimental e depois anual |
 
@@ -216,7 +216,7 @@ Obrigações legais desde o mês 1, porque os fundadores têm salário. Ficam a 
 - Seguro de acidentes de trabalho.
 - Serviços de saúde e segurança no trabalho (HSST).
 
-Obrigações dos apoios ao emprego (PP8, decidido a 20/11, a confirmar com o grupo; §12):
+Obrigações dos apoios ao emprego (PP8, decidido a 20/11; a professora mandou manter o Empreende XXI a 26/11, PP15; §12):
 - **Empreende XXI (5 promotores):** a empresa tem de **manter os 5 postos de trabalho dos fundadores durante pelo menos 2 anos**. Na prática, nenhum fundador pode sair nem passar a tempo parcial nesse período sem pôr o apoio em risco (≈ 40 285 €, a fundo perdido). As condições de elegibilidade dos promotores e a forma de contagem do prazo estão por confirmar no regulamento, quando o programa reabrir.
 - **+Emprego (colaboradores):** o apoio só existe se a pessoa contratada for **desempregada inscrita no IEFP**, não for sócia e tiver contrato sem termo; o valor do modelo (8 702 €) é o de contratados com até 35 anos. Isto condiciona o recrutamento (§8).
 
@@ -257,12 +257,11 @@ O trabalho é **remoto**. Usa-se um ***coworking*** nos dias presenciais (refer�
 
 ## 11. Pressupostos para o plano financeiro
 
-Valores usados no modelo (`Plano_Financeiro/GrowNear_Plano_Financeiro.xlsx`, folha Pressupostos), com as decisões de 20/11 (a confirmar com o grupo):
+Valores usados no modelo (`Plano_Financeiro/GrowNear_Plano_Financeiro.xlsx`, folha Pressupostos), com as decisões de 20/11. A inflação (PP17), o reforço de Operações (PP19) e as zonas dos anos 6–10 (PP20), pedidos a 26/11, ainda não estão no modelo (§13.3):
 
 | Rubrica | No modelo | Origem |
 |---|---|---|
 | Salários dos fundadores | 5 desde o mês 1: 7 050 €/mês × 14 + 23,75 % TSU ≈ 122 100 €/ano (§5.4) | PP4 (20/11); D3 |
-| Parte variável do CEO | Não incluída (até ≈ 4 200 €/ano com TSU, só se as metas forem cumpridas) | D3 |
 | Assistente de apoio e comunidade | Regra do volume (> 20 contactos por dia útil ou > 500 produtores): mês 23 | P4 (18/11) |
 | Programador júnior, marketing júnior, técnico adm. e financeiro | Fase 3 (≈ 61 500 €/ano com TSU): mês 76 | P3 (18/11) |
 | Gastos com pessoal | 123 128 € (ano 1); 136 062 € (ano 2); 152 233 € (anos 3–6); 203 099 € (ano 7); 220 054 € (anos 8–10) | §5.4 |
@@ -280,7 +279,7 @@ Histórico: a 12/11 os salários do ano 1 seriam pagos com um empréstimo de ≈
 
 ## 12. Financiamento dos salários e aumentos
 
-Plano de financiamento por tranches (P5 de 18/11, com os valores de 20/11; PP8, a confirmar com o grupo):
+Plano de financiamento por tranches (P5 de 18/11, com os valores de 20/11; PP8). A forma da 2.ª tranche (investidor ou dívida) é decisão do grupo (PP14, 26/11):
 
 | Fonte | Valor | Quando | Condições |
 |---|---|---|---|
@@ -297,7 +296,7 @@ Plano de financiamento por tranches (P5 de 18/11, com os valores de 20/11; PP8, 
 
 Histórico: a 12/11 previa-se um empréstimo de ≈ 125 000 € para os salários do ano 1; a 18/11 (P5), 75 000 € no arranque e uma 2.ª tranche de 310 000 € no mês 15 (390 000 € no total). A 20/11 a 1.ª tranche passou a 150 000 € (para manter a caixa mínima até ao marco 2, com os 5 salários desde o mês 1) e a 2.ª a 455 000 € (para manter a caixa mínima até ao mês 120).
 
-## 13. Propostas de 18/11 e decisões de 20/11
+## 13. Histórico das decisões: propostas de 18/11, decisões de 20/11 e validação de 26/11
 
 ### 13.1 Porque houve propostas a 18/11
 
@@ -305,7 +304,7 @@ A 18/11 o modelo financeiro de então (5 anos; zonas 1 / 3 / 5 / 7 / 9) mostrava
 
 ### 13.2 O que mudou a 19/11 e a 20/11
 
-A 19/11 o professor respondeu à PP4 que se deve pôr salário aos fundadores, presumindo que não têm outra fonte de rendimento. A 20/11 (decisão a confirmar com o grupo) o modelo passou a pagar os 5 fundadores desde o mês 1, com os salários da §5.4. Ao mesmo tempo aplicaram-se as outras respostas: mais zonas (1 / 4 / 8 / 12 / 16; PP1), GrowNear Pro desde o mês 13 com 10 % de adesão (PP1), horizonte de 10 anos (PP2), taxa de atualização de 9 % (PP3), app como ativo intangível (PP6) e apoios e empréstimo da Linha Impulsar (PP8).
+A 19/11 o professor respondeu à PP4 que se deve pôr salário aos fundadores, presumindo que não têm outra fonte de rendimento. A 20/11 o modelo passou a pagar os 5 fundadores desde o mês 1, com os salários da §5.4. Ao mesmo tempo aplicaram-se as outras respostas: mais zonas (1 / 4 / 8 / 12 / 16; PP1), GrowNear Pro desde o mês 13 com 10 % de adesão (PP1), horizonte de 10 anos (PP2), taxa de atualização de 9 % (PP3), app como ativo intangível (PP6) e apoios e empréstimo da Linha Impulsar (PP8).
 
 | # | Proposta de 18/11 | Altera | Estado a 20/11 | Efeito no modelo (cenário de referência) |
 |---|---|---|---|---|
@@ -321,15 +320,28 @@ A 19/11 o professor respondeu à PP4 que se deve pôr salário aos fundadores, p
 
 A 18/11, com a P1 e a P2, o resultado acumulado a 5 anos era de −310 834 € (contra −965 091 € com a equipa de 12/11).
 
-### 13.3 Riscos e pontos em aberto para o grupo
+### 13.3 O que a professora disse a 26/11
 
-- **Capacidade de Operações e Comunidade.** No cenário de referência a equipa de operações tem 2 pessoas (o responsável e o assistente) desde o mês 23 até ao fim. Nos anos 6–10 há ≈ 3 400 produtores captados e até ≈ 122 contactos de apoio humano por dia útil no pico (verão). São ≈ 1 700 produtores e ≈ 61 contactos por dia por pessoa, sem contar a captação, as sessões, os pontos de recolha (48) e os embaixadores. O próprio modelo assume que uma pessoa acompanha até ≈ 500 produtores e que 20 contactos por dia já justificam um assistente: por essa medida seriam precisas ≈ 6–7 pessoas no pico. A regra 4 só contrata um assistente; o custo de mais pessoas de operações não está no modelo. Opções: mais assistentes pela mesma regra (por cada 500 produtores ou 20 contactos), reforço sazonal, mais automação no *chatbot* ou baixar a taxa de contactos (5 % das reservas, pressuposto). **Decisão em aberto.**
-- **A regra da fase 3.** As contratações entram quando a margem dos últimos 12 meses cobre os custos fixos mais ≈ 61 500 €. A regra mede se a empresa pode pagar, não se precisa: nos anos 6–10 não há zonas novas, e programador, marketing júnior e técnico não trazem receita no modelo. O lucro do ano 6 (+45 000 €) desaparece (≈ 0 nos anos 8–10). No mês 76 a margem dos últimos 12 meses (≈ 299 700 €) passa a ser inferior aos custos fixos anualizados com as novas pessoas (≈ 303 700 €), porque o custo real de cada contratação (benefícios, formação, *coworking*, software, computador) é maior do que os 61 500 € da regra. Também a necessidade destas funções é discutível sem crescimento, enquanto Operações (o ponto acima) não tem reforço. A regra mantém-se como está; **decisão em aberto:** manter, ligar as contratações a uma necessidade (zonas novas, volume) ou trocar os perfis da fase 3 por reforço de operações.
+Na aula de 26/11 a professora respondeu às perguntas PP10–PP32 (`Plano_Financeiro/GrowNear_Plano_Financeiro.md` §11.1). As que tocam neste plano:
+
+| PP | Resposta | Efeito neste plano | Estado |
+|---|---|---|---|
+| PP28 | O Plano Organizacional está bem: 5 fundadores com 20 % cada, salário desde o mês 1, estrutura e organograma | As decisões de 20/11 deixam de estar "a confirmar" | Aplicado |
+| PP19 | Operações deve ser **mais realista** (em vez de menos pessoas e mais lucro) | Mais pessoas em Operações e Comunidade, para responder à capacidade da §13.4: muda o organograma (§4), as contratações (§5.3) e o custo com pessoal (§5.4, §11) | À espera da decisão do grupo (issue #2) e do modelo (issue #4) |
+| PP20 | Assumir que a empresa cresce sempre, também nos anos 6–10 | Zonas novas nos anos 6–10: mais produtores e mais contactos, logo mais Operações; dá uma razão às contratações da fase 3 (§13.4) | À espera da decisão do grupo (issue #2) e do modelo (issue #4) |
+| PP17, PP32 | Incluir inflação (e TSU, que o modelo já tem); o breakeven tem de chegar antes do ano 10 | Os salários passam a subir com a inflação; o custo com pessoal da §5.4 muda | À espera do modelo (issue #4) |
+| PP15 | Manter o Empreende XXI (reabertura presumida em 2027) | Mantém-se a obrigação dos 5 postos durante 2 anos (§7) | Aplicado |
+| PP14 | A 2.ª tranche (investidor ou dívida) é decisão do grupo | §12 | Em aberto |
+
+### 13.4 Riscos e pontos em aberto para o grupo
+
+- **Capacidade de Operações e Comunidade** (respondida em parte pela PP19: reforçar; falta decidir quantas pessoas e quando). No cenário de referência a equipa de operações tem 2 pessoas (o responsável e o assistente) desde o mês 23 até ao fim. Nos anos 6–10 há ≈ 3 400 produtores captados e até ≈ 122 contactos de apoio humano por dia útil no pico (verão). São ≈ 1 700 produtores e ≈ 61 contactos por dia por pessoa, sem contar a captação, as sessões, os pontos de recolha (48) e os embaixadores. O próprio modelo assume que uma pessoa acompanha até ≈ 500 produtores e que 20 contactos por dia já justificam um assistente: por essa medida seriam precisas ≈ 6–7 pessoas no pico. A regra 4 só contrata um assistente; o custo de mais pessoas de operações não está no modelo. Opções: mais assistentes pela mesma regra (por cada 500 produtores ou 20 contactos), reforço sazonal, mais automação no *chatbot* ou baixar a taxa de contactos (5 % das reservas, pressuposto). **Decisão em aberto.**
+- **A regra da fase 3.** As contratações entram quando a margem dos últimos 12 meses cobre os custos fixos mais ≈ 61 500 €. A regra mede se a empresa pode pagar, não se precisa: nos anos 6–10 não há zonas novas, e programador, marketing júnior e técnico não trazem receita no modelo. O lucro do ano 6 (+45 000 €) desaparece (≈ 0 nos anos 8–10). No mês 76 a margem dos últimos 12 meses (≈ 299 700 €) passa a ser inferior aos custos fixos anualizados com as novas pessoas (≈ 303 700 €), porque o custo real de cada contratação (benefícios, formação, *coworking*, software, computador) é maior do que os 61 500 € da regra. Também a necessidade destas funções é discutível sem crescimento, enquanto Operações (o ponto acima) não tem reforço. A regra mantém-se como está; **decisão em aberto:** manter, ligar as contratações a uma necessidade (zonas novas, volume) ou trocar os perfis da fase 3 por reforço de operações. Com a PP20 passa a haver zonas novas nos anos 6–10, o que dá uma razão às contratações.
 - **Empreende XXI.** Está fechado desde 23/06/2023 e o plano presume a reabertura em 2027. Se não reabrir, faltam ≈ 40 285 € no arranque. Obriga a manter os 5 postos ≥ 2 anos (§7).
 - **+Emprego.** Exige desempregados inscritos no IEFP (§8). Se os candidatos escolhidos não cumprirem, perdem-se ≈ 8 702 € por contratação.
 - **Linha Impulsar.** Exige ≥ 15 % de capitais próprios; com 5 000 € de capital social (≈ 3 % dos 155 000 € do arranque) é provável que o banco peça mais capital ou avales pessoais dos sócios. A confirmar com o banco.
 - **A 2.ª tranche de 455 000 €** é demasiado para os sócios: na prática exige um investidor, o que dilui os 20 % de cada sócio (D2) e precisa de 3/4 dos votos.
 
-### 13.4 O que muda neste plano
+### 13.5 O que muda neste plano
 
-Já aplicado nesta versão: §0 (D3, D10, D15), §4 (organograma por fases), §5.3 (contratações por regra), §5.4 (custo com pessoal do modelo), §7–§8 (obrigações dos apoios), §11–§12 (pressupostos e financiamento). A regra dos aumentos da D3 mantém-se. O `.html` reflete este `.md`.
+Já aplicado nesta versão: §0 (D3, D10, D15), §4 (organograma por fases), §5.3 (contratações por regra), §5.4 (custo com pessoal do modelo), §7–§8 (obrigações dos apoios), §11–§12 (pressupostos e financiamento). A 14/12: validação da PP28 (as decisões de 20/11 deixam de estar "a confirmar") e retirada da parte variável do CEO. A regra dos aumentos da D3 mantém-se. Falta, quando o modelo tiver a PP17, a PP19 e a PP20: §4, §5.3, §5.4 e §11 com os números novos. O `.html` reflete este `.md`.
