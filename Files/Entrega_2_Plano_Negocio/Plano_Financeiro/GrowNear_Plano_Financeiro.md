@@ -3,7 +3,7 @@
 > Base: slides "The Financial Plan" (`Inovel.Context/INOVEL_P8_Financial_Plan.pptx`; capítulo VI nos slides, VII na numeração do Milestone 02). Calendário da UC: plano financeiro nas semanas 10 e 11; apresentação final a 19/12.
 > **Modelo:** `GrowNear_Plano_Financeiro.xlsx`, com fórmulas vivas. Folhas: Leia_me, Perguntas_Professor, Resumo, Pressupostos, Mensal (120 meses) e Anual (anos 1–10; VI.1 a VI.6, fluxos de caixa por atividade, rácios financeiros e verificação da taxa pelo WACC). Mudar um pressuposto recalcula tudo. `GrowNear_Plano_Financeiro.js` calcula só os valores que vêm do inquérito. O Excel entrega-se em anexo ao PowerPoint que faz de relatório (PP7, PP10, PP11).
 > Parte do Plano de Marketing (`GrowNear_Plano_Marketing.md`, previsão e orçamento), do Plano de Produção (`GrowNear_Plano_Producao.md`) e do Plano Organizacional (`GrowNear_Plano_Organizacional.md`, incluindo as propostas de 18/11 na §13).
-> **Estado (14/12):** 3.ª versão (20/11), com o texto revisto a 14/12. A 1.ª versão (Bruno, 18/11) fixou a estrutura VI.1–VI.6 e o compêndio Q1–Q23; a 2.ª (18/11) completou os mapas com as decisões de 18/11. Esta versão aplica as respostas do professor de 19/11 às perguntas PP1–PP9 (§11) e as decisões de 20/11 (§1.1), que estão na `main` desde 26/11. A 14/12 o texto passou a incluir as respostas da professora de 26/11 (PP10–PP32, §11.1): as que não mexem nos números estão aplicadas (§1.2, §5, §10); **a inflação (PP17), o reforço de Operações (PP19) e as zonas dos anos 6–10 (PP20) ainda não estão no modelo** e vão mudar as tabelas das §0 e §2–§9 (issue #4). A 26/11, depois da aula com a ferramenta FAP do IAPMEI, juntaram-se os fluxos de caixa por atividade (§7), a verificação da taxa pelo WACC (§8.1), os rácios financeiros (§8.2) e a comparação com a FAP (§8.3); os resultados não mudaram. Horizonte de 10 anos. Os números são do **cenário de referência**, salvo indicação. Valores sem origem no repositório estão marcados como **pressuposto** no Excel, cada um com a fonte; os que ainda não foram calculados estão marcados como **por calcular**.
+> **Estado (14/12):** 3.ª versão (20/11), com o texto revisto a 14/12. A 1.ª versão (Bruno, 18/11) fixou a estrutura VI.1–VI.6 e o compêndio Q1–Q23; a 2.ª (18/11) completou os mapas com as decisões de 18/11. Esta versão aplica as respostas do professor de 19/11 às perguntas PP1–PP9 (§11) e as decisões de 20/11 (§1.1), que estão na `main` desde 26/11. A 14/12 o texto passou a incluir as respostas da professora de 26/11 (PP10–PP32, §11.1): as que não mexem nos números estão aplicadas (quadro na §1.1; §5, §9 e §10); **a inflação (PP17), o reforço de Operações (PP19) e as zonas dos anos 6–10 (PP20) ainda não estão no modelo** e vão mudar as tabelas das §0 e §2–§9 (issue #4). A 26/11, depois da aula com a ferramenta FAP do IAPMEI, juntaram-se os fluxos de caixa por atividade (§7), a verificação da taxa pelo WACC (§8.1), os rácios financeiros (§8.2) e a comparação com a FAP (§8.3); os resultados não mudaram. Horizonte de 10 anos. Os números são do **cenário de referência**, salvo indicação. Valores sem origem no repositório estão marcados como **pressuposto** no Excel, cada um com a fonte; os que ainda não foram calculados estão marcados como **por calcular**.
 
 ## 0. Resposta às três perguntas do capítulo (slide 2)
 
@@ -50,7 +50,7 @@ Correção ao modelo (20/11): os compradores novos a adquirir (custo de aquisiç
 | PP17 | Incluir inflação (a TSU já está) | Pressupostos, DR, tesouraria; Q30 | **Falta pôr no modelo** (issue #4) |
 | PP19 | Operações mais realista | Gastos com pessoal; Q28 | **Falta pôr no modelo** (issue #4) |
 | PP20, PP27 | Crescer também nos anos 6–10; definir a estratégia de expansão | Zonas e previsão; Q29 | **Falta pôr no modelo** (issue #4) |
-| PP22 | Manter os 19,40 € por encomenda; não mexer na SWOT, justificar | §9; Q26 | Aplicado no texto |
+| PP22 | Manter os 19,40 € por encomenda; não mexer na SWOT, justificar | Apresentação do Negócio §3; §9; Q26 | Aplicado no texto |
 | PP23 | Custo de aquisição de 6 € aceite como pressuposto, com sensibilidade | §1.3, §9 | Já está |
 | PP32 | *Breakeven* antes do ano 10; não é preciso pagar a dívida toda | §0 | Cumpre com o modelo de 20/11; verificar depois da #4 |
 
@@ -197,7 +197,7 @@ O balanço fecha nos 10 anos (verificação no Excel).
 
 **Solução (PP13, 26/11: basta assinalar e explicar).** Pelo art. 35.º do CSC, quando metade do capital social estiver perdida, a gerência convoca a assembleia geral, que delibera uma de três medidas: dissolver a sociedade, reduzir o capital ou reforçar os capitais próprios. A GrowNear escolhe o **reforço**, de uma de duas formas (a escolher na Q6):
 - **prestações suplementares dos sócios** (art. 210.º do CSC), previstas no contrato de sociedade e feitas nos anos em que o capital próprio fique abaixo de metade do capital social. Contam como capital próprio, ao contrário dos suprimentos (empréstimos dos sócios), que são passivo;
-- **antecipar e aumentar a 2.ª tranche** (variante de 555 k€ no mês 12 da Q6). O capital próprio fica positivo e a autonomia financeira fica acima dos 15 % da Linha Impulsar nos 10 anos, mas o marco 2 passa para o mês 12.
+- **antecipar e aumentar a 2.ª tranche** (variante de 555 k€ no mês 12 da Q6, calculada com o modelo de 20/11; com as recomendações da semana 14 passa a 650 k€ no mês 12). O capital próprio fica positivo e a autonomia financeira fica acima dos 15 % da Linha Impulsar nos 10 anos, mas o marco 2 passa para o mês 12.
 
 No ano 1, antes da 2.ª tranche, o banco da Linha Impulsar deve pedir avales dos sócios ou mais capital social (§6).
 
@@ -381,7 +381,7 @@ Na 2.ª versão (5 anos, 12 %), o VAL era −158 k€ a 3 anos e −210 k€ a 5
 - **O volume está limitado pela oferta** desde o ano 3: 3 % de produtores, ou 20 reservas por produtor, fecham o plano; 10 reservas por produtor fazem-no falhar. É o pressuposto com menos base (Q17) e o primeiro a validar.
 - **A regra das contratações da D10 consome o lucro dos anos 7–10** (Q28): sem elas, o acumulado melhora ≈ 231 k€.
 - **O valor da encomenda média é o maior risco** (SWOT: "Valor por venda baixo (2 a 5 €)"; Plano de Marketing, M2): com 10 €, o plano precisa de mais 709 k€.
-- **Porque se usa 19,40 € e não os 2 a 5 € da SWOT (PP22, 26/11: não mexer na SWOT; justificar).** O item da SWOT da Entrega 1 era uma estimativa do grupo, sem dados. O inquérito mediu o gasto por encomenda (P12): só 5 % preveem gastar menos de 5 € e 80 % preveem 10 € ou mais (média de 19,40 €; IC 95 %: 17,63 € a 21,17 €; Análise §11.1). Uma encomenda pode juntar vários produtos do mesmo produtor, por isso fica acima do valor de um produto isolado. O risco mantém-se no plano: está na sensibilidade (10 €), mede-se no marco 1 e é atenuado pelo valor mínimo de 5 € por reserva (aceite por 86 %; P16).
+- **Porque se usa 19,40 € e não os 2 a 5 € da SWOT (PP22, 26/11: não mexer na SWOT; justificar).** A justificação está na Apresentação do Negócio §3. O risco mantém-se no modelo: está na sensibilidade (10 €) e mede-se no marco 1.
 - **O valor residual e a taxa de atualização quase não mudam a conclusão** no cenário de referência. O capital social de 20 k€ não muda os resultados, mas melhora o capital próprio (Q6).
 
 ## 10. Questões para o grupo (compêndio)
@@ -420,25 +420,26 @@ Estado a 14/12. As questões decididas ficam com a decisão; as abertas mantêm 
 
 | # | Questão | Resposta e decisão |
 |---|---|---|
-| Q26 / M2 | Valor da encomenda média | **Manter 19,40 €** (PP22); a SWOT não muda e a diferença justifica-se no §9 |
+| Q26 / M2 | Valor da encomenda média | **Manter 19,40 €** (PP22); a SWOT não muda e a diferença justifica-se na Apresentação do Negócio §3 |
 | Q27 | Empreende XXI fechado | **Manter** no modelo, com a reabertura presumida em 2027 (PP15). Falta explicar o risco da obrigação dos postos se o marco 2 falhar |
 | Q28 | Contratações e capacidade de Operações | **Mais realista** (PP19): reforçar Operações. A regra do assistente passa a rácio, com valores a decidir (issue #2; Plano de Produção §4.1). Falta pôr no modelo (issue #4) |
 | Q29 | Crescimento depois do ano 5 | **Crescer sempre** (PP20): zonas novas nos anos 6–10, com estratégia de expansão (PP27; Plano de Produção §6.1, Plano de Marketing §5.3). Número de zonas por ano a decidir; falta pôr no modelo (issue #4) |
 | Q30 | Inflação | **Incluir** (PP17). Taxas a decidir (a FAP usa 1 %); falta pôr no modelo (issue #4) |
-| Q23 | Stripe Connect Express ou Standard | Não é ponto de avaliação (PP18). Fica Express, como no modelo |
+| Q23 | Stripe Connect Express ou Standard | Não é ponto de avaliação (PP18). Ficam contas **Express**, como no modelo: a GrowNear paga ≈ 2 € por produtor com transferências no mês e o produtor tem menos burocracia. Nas Standard não há custo por conta, mas o produtor paga a comissão sobre o produto e trata da conta com a Stripe. Antes do lançamento, confirmar a tarifa (CTO + Finanças) |
 
 **Em aberto:**
 
 **Q6. Condições do empréstimo e capital social.**
 - *Contexto:* o modelo usa 150 000 € da Linha Impulsar Portugal a 6,1 % (exemplo do ABANCA), com 24 meses de carência e 96 de reembolso, e 5 000 € de capital social. O capital próprio fica negativo no ano 1 e nos anos 4–7 (§5); a Linha Impulsar exige ≥ 15 % de capitais próprios.
-- *Variantes (26/11, cenário de referência; o VAL não muda, porque não depende do financiamento):*
+- *Variantes (26/11, modelo de 20/11, cenário de referência; o VAL não muda, porque não depende do financiamento):*
   - capital social de 20 k€ e 2.ª tranche 15 k€ menor: só melhora o ano 1 (CP −97 k€) e piora o art. 35.º (metade do capital passa a 10 k€: situação em 8 dos 10 anos);
   - capital social de 50 k€ (mais 45 k€ dos sócios): CP negativo nos anos 1 e 5; art. 35.º nos anos 1 e 4–6;
   - 2.ª tranche de 545 k€ (+90 k€) no mês 15: CP positivo a partir do ano 2; autonomia ≥ 15 % em todos os anos menos o 1 e o 5 (14 %);
   - 2.ª tranche no mês 12 (455 k€): resolve o ano 1, mas os anos 4–7 continuam negativos;
   - **2.ª tranche de 555 k€ no mês 12:** CP positivo e autonomia ≥ 15 % nos 10 anos; nunca há situação do art. 35.º. Obriga a antecipar o marco 2 para o mês 12 e a pedir mais 100 k€.
 - *26/11 (PP13):* basta assinalar e explicar a solução; está na §5 (prestações suplementares ou 2.ª tranche maior e antecipada).
-- *Recomendação:* pedir uma simulação a um banco da linha e decidir entre antecipar e aumentar a 2.ª tranche ou aceitar as medidas do art. 35.º nos anos maus (ver a página de decisões de 26/11).
+- *Semana 14 (`GrowNear_Decisoes_Semana_14.md` §2):* com inflação de 2 %, Operações a 750 / 30 e +2 zonas por ano, a variante recomendada passa de 555 k€ para **650 k€ no mês 12** (CP positivo e autonomia acima de 15 % nos 10 anos). A alternativa é 570 k€ no mês 15, com a medida do art. 35.º explicada no texto. Valores simulados, a confirmar no Excel (issue #4).
+- *Recomendação:* 650 k€ no mês 12, se o grupo aprovar essas três alterações (issue #2), e pedir uma simulação a um banco da linha.
 
 **Q7 (parte em aberto). Valor residual.**
 - *Contexto:* o horizonte está decidido (10 anos), mas o VAL a 10 anos não inclui valor residual (`Incluir_VR` = 0).
@@ -460,14 +461,6 @@ Estado a 14/12. As questões decididas ficam com a decisão; as abertas mantêm 
 **Q20. Metas dos KPI.**
 - *Contexto:* as metas de volume vêm do modelo (Plano de Produção §8), que mudou a 20/11.
 - *Próximo passo:* atualizar o Plano de Produção §8 e aprovar na reunião de sócios.
-
-**Q23. Pagamentos por conta dos produtores (Stripe Connect, DAC7).**
-- *Contexto:* o Connect custa ≈ 2 € por produtor com transferências no mês.
-- *Opções:*
-  - contas "Express" (a GrowNear paga, o produtor tem menos burocracia: é o que está no modelo);
-  - contas "Standard" (sem custo por conta para a GrowNear, mas o produtor paga a comissão sobre o produto e trata da conta com a Stripe).
-- *26/11 (PP18):* não é ponto de avaliação; fica Express (ver "Respondidas pela professora").
-- *Próximo passo:* confirmar a tarifa e a solução antes do lançamento (CTO + Finanças).
 
 **Q25. Fonte da 2.ª tranche (455 k€).**
 - *Contexto:* a 18/11 eram 310 k€; a 20/11 passou a 455 k€ no mês 15 (PP8), como capital próprio. Os apoios encontrados (Empreende XXI, +Emprego) são a fundo perdido mas pequenos (≈ 75 k€) e já estão no modelo; não substituem a tranche. 455 k€ é demasiado para os sócios.

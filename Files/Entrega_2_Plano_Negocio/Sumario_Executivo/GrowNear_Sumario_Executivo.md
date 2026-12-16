@@ -1,6 +1,6 @@
 # GrowNear — Sumário Executivo
 
-> Capítulo I do Milestone 02 (5 % da nota). É o primeiro capítulo do PowerPoint que faz de relatório (PP10; issue #11). **Rascunho de 14/12** (o de 26/11 revisto): o texto está fechado; os números são os do cenário de referência do modelo `Plano_Financeiro/GrowNear_Plano_Financeiro.xlsx` de 20/11 e os marcados **[#4]** mudam quando o modelo tiver a inflação (PP17), o reforço de Operações (PP19) e as zonas dos anos 6–10 (PP20). Os marcados **[decisão]** dependem de uma escolha do grupo. No PowerPoint deve caber em 1–2 slides.
+> Capítulo I do Milestone 02 (5 % da nota). É o primeiro capítulo do PowerPoint que faz de relatório (PP10; issue #11). **Rascunho de 14/12** (o de 26/11 revisto): o texto está fechado; os números são os do cenário de referência do modelo `Plano_Financeiro/GrowNear_Plano_Financeiro.xlsx` de 20/11 e os marcados **[#4]** mudam quando o modelo tiver a inflação (PP17), o reforço de Operações (PP19) e as zonas dos anos 6–10 (PP20). Com as três recomendações da semana 14 (inflação de 2 %, Operações a 750 / 30 e +2 zonas por ano; `GrowNear_Decisoes_Semana_14.md`), o *breakeven* passa do ano 6 para o ano 7 e a 2.ª tranche recomendada é de 650 k€ no mês 12: o texto que fala destes valores muda quando o grupo decidir. Os marcados **[decisão]** dependem de uma escolha do grupo. No PowerPoint deve caber em 1–2 slides.
 
 ## A oportunidade
 
@@ -34,7 +34,7 @@ A **GrowNear** é uma app *marketplace* local que liga estes produtores não pro
 
 ## Organização e operações
 
-- Sociedade por quotas com **5 sócios a 20 %**, todos a tempo inteiro e com salário desde o mês 1. Há cinco áreas: gerência (CEO), tecnologia, marketing e crescimento, operações e comunidade, finanças e administração. A professora validou esta organização a 26/11.
+- Sociedade por quotas com **5 sócios a 20 %**, todos a tempo inteiro e com salário desde o mês 1. Há cinco áreas: gerência (CEO), tecnologia, marketing e crescimento, operações e comunidade, finanças e administração.
 - A app é desenvolvida pela equipa (MVP nos meses 1–4, registado como ativo intangível).
 - A operação é leve, sem armazém nem transporte, e a unidade de produção é a reserva. O primeiro limite operacional é o apoio aos utilizadores: a equipa de Operações cresce com o número de produtores e de contactos **[#4: pessoas e meses]**.
 
@@ -43,8 +43,9 @@ A **GrowNear** é uma app *marketplace* local que liga estes produtores não pro
 | Indicador | Valor |
 |---|---|
 | Vendas (taxas + GrowNear Pro) | 3 k€ no ano 1; 162 k€ no ano 3; 420 k€ no ano 5; 517 k€ a partir do ano 7 |
-| Resultado líquido | −117 k€ no ano 1; −26 k€ no ano 5; **+45 k€ no ano 6** (*breakeven*, antes do ano 10 como pede a professora) |
+| Resultado líquido | −117 k€ no ano 1; −26 k€ no ano 5; **+45 k€ no ano 6** (*breakeven*, antes do fim do horizonte de 10 anos) |
 | Margem por reserva | ≈ 0,61–0,68 € |
+| Ponto crítico | ≈ 30 a 37 mil reservas por mês; as reservas previstas passam-no no ano 6 (122 %) e ficam ao seu nível nos anos 8–10 (100 %) |
 | Necessidade de financiamento | ≈ 506 k€ até ao mês 120 |
 | Financiamento previsto | **610 k€ em duas tranches**: 155 k€ no arranque (5 k€ de capital + 150 k€ da Linha Impulsar Portugal) e 455 k€ no mês 15, só se o marco 2 for cumprido **[decisão: Q6 e Q25]** |
 | Apoios a fundo perdido | ≈ 75 k€ (Empreende XXI e +Emprego) |
@@ -57,11 +58,11 @@ A **GrowNear** é uma app *marketplace* local que liga estes produtores não pro
 - **Margem por reserva baixa.** Cada reserva deixa ≈ 0,65 €; o resultado depende de escala.
 - **Valor da encomenda.** Com 10 € em vez de 19,40 €, o plano deixa de ser financiável. Mede-se no marco 1 e há um valor mínimo de 5 € por reserva.
 - **Confiança.** É a barreira principal no inquérito; responde-se com o reembolso garantido, as avaliações e o pagamento na recolha.
-- **Financiamento.** A 2.ª tranche (455 k€) exige um investidor, e o Empreende XXI presume a reabertura em 2027.
+- **Financiamento.** A 2.ª tranche (455 k€ **[#4]**) exige um investidor, e o Empreende XXI presume a reabertura em 2027.
 
 ## Conclusão
 
-A GrowNear responde a uma necessidade real, e o inquérito valida o interesse, o preço e o formato de recolha. O plano chega ao *breakeven* no ano 6 **[#4]**, antes do ano 10, que é o critério da professora, mas o retorno a 10 anos é negativo no cenário de referência: a margem por reserva é baixa e o resultado só fica positivo com muitas zonas maduras.
+A GrowNear responde a uma necessidade real, e o inquérito valida o interesse, o preço e o formato de recolha. O plano chega ao *breakeven* no ano 6 **[#4]**, antes do fim do horizonte de 10 anos, mas o retorno a 10 anos é negativo no cenário de referência: a margem por reserva é baixa e o resultado só fica positivo com muitas zonas maduras.
 
 Por isso, o plano avança por fases, com **marcos de validação** **[#4]**:
 - 408 reservas em setembro do ano 1;
@@ -69,4 +70,4 @@ Por isso, o plano avança por fases, com **marcos de validação** **[#4]**:
 
 Se os marcos falharem, a perda fica limitada à 1.ª tranche.
 
-As alavancas que tornam o projeto rentável estão identificadas e podem testar-se no arranque: o preço (0,75 € + 5 % dá um acumulado positivo), a captação de produtores (3 % dos agregados em vez de 2 %) e o custo do pagamento na app. **[decisão: mensagem final, "viável sob condições" ou "viável com o ajuste X"]**
+As alavancas que tornam o projeto rentável estão identificadas e podem testar-se no arranque: o preço (0,75 € + 5 % dá um acumulado positivo **[#4]**), a captação de produtores (3 % dos agregados em vez de 2 %) e o custo do pagamento na app. **[decisão: mensagem final, "viável sob condições" ou "viável com o ajuste X"]**
