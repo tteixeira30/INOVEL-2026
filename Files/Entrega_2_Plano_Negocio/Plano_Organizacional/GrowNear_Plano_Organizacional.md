@@ -11,7 +11,7 @@
 |---|---|---|
 | D1 | Forma jurídica | Sociedade por quotas (Lda.) com os 5 sócios |
 | D2 | Quotas | Partes iguais (20 % cada) |
-| D3 | Dedicação e salário dos fundadores | Os 5 a tempo inteiro, com o salário base de entrada do mercado para o seu perfil (§5.4). O CEO tem o salário mais alto, sem parte variável (retirada a 14/12, para o plano coincidir com o modelo financeiro). Aumentos quando a receita cobrir os custos fixos durante um trimestre. Como sócios, recebem dividendos. A 12/11 os salários do ano 1 seriam financiados por um empréstimo de ≈ 125 000 €; a 18/11 propôs-se pagar só o CTO e o responsável de Operações (P1, P2); a 20/11 (PP4) os 5 passaram a ter salário desde o mês 1, com o financiamento da §12, o que a professora validou a 26/11 (PP28) |
+| D3 | Dedicação e salário dos fundadores | Os 5 a tempo inteiro, com o salário base de entrada do mercado para o seu perfil (§5.4). O CEO tem o salário mais alto e uma parte variável ligada aos resultados. **Proposta de 14/12, a aprovar pelos sócios:** retirar a parte variável, que não está no modelo financeiro (§5.4). Aumentos quando a receita cobrir os custos fixos durante um trimestre. Como sócios, recebem dividendos. A 12/11 os salários do ano 1 seriam financiados por um empréstimo de ≈ 125 000 €; a 18/11 propôs-se pagar só o CTO e o responsável de Operações (P1, P2); a 20/11 (PP4) os 5 passaram a ter salário desde o mês 1, com o financiamento da §12, o que a professora validou a 26/11 (PP28) |
 | D4 | Estrutura | Funcional simples |
 | D5 | Funções | 5 funções conceptuais; o plano não atribui nomes |
 | D6 | Desenvolvimento da app | Equipa interna (fundadores) |
@@ -59,7 +59,7 @@ Os slides indicam cinco fatores: objetivos, estratégia, tecnologia, dimensão e
 
 - **Sociedade por quotas (Lda.)** com 5 sócios, cada um com 20 %. A responsabilidade fica limitada ao capital. Constitui-se online (Empresa Online, cerca de 360 €). O capital social no modelo financeiro é de 5 000 € (1 000 € por sócio, realizado no mês 1).
 - **Assembleia geral de sócios:** aprova o orçamento (incluindo o de cada contratação), as contas e a abertura de novas zonas por **maioria** (3 dos 5 sócios). As alterações ao contrato de sociedade exigem 3/4 dos votos, por lei.
-- **Gerência:** um gerente, que é o CEO. Representa a empresa e coordena as áreas. O gerente é o fundador com o salário mais alto (§5.4). O contrato de sociedade tem de nomear o gerente.
+- **Gerência:** um gerente, que é o CEO. Representa a empresa e coordena as áreas. O gerente é o fundador com o salário mais alto e tem uma parte variável ligada aos resultados (D3; há uma proposta para a retirar, §5.4). O contrato de sociedade tem de nomear o gerente.
 
 ## 4. Estrutura e organograma
 
@@ -163,7 +163,7 @@ Os valores incluem salários (× 14), TSU, seguro de acidentes de trabalho (1 % 
 Histórico: a 12/11 o custo orçamentado era de ≈ 122 100 € no ano 1, ≈ 163 700 € no ano 2 e ≈ 183 600 € no ano 3 (D3 e D10, sem benefícios nem formação). A 18/11, com as propostas P1–P4, passou a 24 451 €, 52 782 € e 68 953 € (só CTO e Operações pagos, desde o mês 7). A 20/11 a PP4 substituiu as propostas P1 e P2.
 
 **Regras de remuneração:**
-- **O CEO tem o salário base mais alto**, sem parte variável. A D3 previa um prémio ligado aos resultados (proposta: até 2 salários base por ano), que nunca entrou no modelo financeiro; foi retirado a 14/12 para o plano e o modelo coincidirem. O prémio ligado aos resultados mantém-se para os colaboradores (§9).
+- **O CEO tem o salário base mais alto** e uma **parte variável ligada aos resultados** (D3, 12/11). O valor está por confirmar: um prémio anual de até 2 salários base (até 3 400 €), pago só se as metas anuais forem cumpridas. Não está no modelo financeiro. **Proposta de 14/12, a aprovar pelos sócios:** retirar esta parte variável, para o plano e o modelo coincidirem. O prémio ligado aos resultados para os colaboradores (§9) mantém-se nos dois casos.
 - **Aumentos:** quando a receita cobrir os custos fixos durante um trimestre, com aprovação dos sócios no orçamento anual (§6). O modelo não inclui aumentos.
 - **Dividendos:** como sócios, os 5 fundadores recebem dividendos na proporção das quotas (20 % cada) quando houver lucros, depois de constituída a reserva legal e de cobertos os prejuízos acumulados. A distribuição é aprovada pelos sócios.
 
@@ -206,7 +206,7 @@ Os seis processos de gestão de pessoas dos slides, na GrowNear:
 | Agregar (recrutamento e seleção) | Interno primeiro; ISEP, IEFP e rede local; entrevista + prova prática + período experimental (§8) |
 | Orientar | Descrição de funções e indicadores por área (§5.1); acolhimento com um "padrinho" |
 | Desenvolver | Orçamento de formação por pessoa (500 € por ano); 40 horas anuais de formação, obrigatórias por lei para trabalhadores |
-| Recompensar | Salário base de entrada por perfil; aumentos quando a receita cobrir os custos fixos durante um trimestre; prémio ligado aos resultados para os colaboradores; dividendos para os sócios (§5.4) |
+| Recompensar | Salário base de entrada por perfil; parte variável do CEO (D3; proposta de 14/12 para a retirar, §5.4); aumentos quando a receita cobrir os custos fixos durante um trimestre; prémio ligado aos resultados para os colaboradores; dividendos para os sócios (§5.4) |
 | Reter | Horário flexível e trabalho remoto; missão e cultura; progressão de júnior para responsável de área ou de zona |
 | Acompanhar | Indicadores na reunião semanal; conversa de objetivos no fim do período experimental e depois anual |
 
@@ -262,6 +262,7 @@ Valores usados no modelo (`Plano_Financeiro/GrowNear_Plano_Financeiro.xlsx`, fol
 | Rubrica | No modelo | Origem |
 |---|---|---|
 | Salários dos fundadores | 5 desde o mês 1: 7 050 €/mês × 14 + 23,75 % TSU ≈ 122 100 €/ano (§5.4) | PP4 (20/11); D3 |
+| Parte variável do CEO | Não incluída (até ≈ 4 200 €/ano com TSU, só se as metas forem cumpridas). Proposta de 14/12: retirá-la do plano, a aprovar pelos sócios (§5.4) | D3 |
 | Assistente de apoio e comunidade | Regra do volume (> 20 contactos por dia útil ou > 500 produtores): mês 23 | P4 (18/11) |
 | Programador júnior, marketing júnior, técnico adm. e financeiro | Fase 3 (≈ 61 500 €/ano com TSU): mês 76 | P3 (18/11) |
 | Gastos com pessoal | 123 128 € (ano 1); 136 062 € (ano 2); 152 233 € (anos 3–6); 203 099 € (ano 7); 220 054 € (anos 8–10) | §5.4 |
@@ -335,7 +336,7 @@ Na aula de 26/11 a professora respondeu às perguntas PP10–PP32 (`Plano_Financ
 
 ### 13.4 Riscos e pontos em aberto para o grupo
 
-- **Capacidade de Operações e Comunidade** (respondida em parte pela PP19: reforçar; falta decidir quantas pessoas e quando). No cenário de referência a equipa de operações tem 2 pessoas (o responsável e o assistente) desde o mês 23 até ao fim. Nos anos 6–10 há ≈ 3 400 produtores captados e até ≈ 122 contactos de apoio humano por dia útil no pico (verão). São ≈ 1 700 produtores e ≈ 61 contactos por dia por pessoa, sem contar a captação, as sessões, os pontos de recolha (48) e os embaixadores. O próprio modelo assume que uma pessoa acompanha até ≈ 500 produtores e que 20 contactos por dia já justificam um assistente: por essa medida seriam precisas ≈ 6–7 pessoas no pico. A regra 4 só contrata um assistente; o custo de mais pessoas de operações não está no modelo. Opções: mais assistentes pela mesma regra (por cada 500 produtores ou 20 contactos), reforço sazonal, mais automação no *chatbot* ou baixar a taxa de contactos (5 % das reservas, pressuposto). **Decisão em aberto.**
+- **Capacidade de Operações e Comunidade** (respondida em parte pela PP19: reforçar; falta decidir quantas pessoas e quando). No cenário de referência a equipa de operações tem 2 pessoas (o responsável e o assistente) desde o mês 23 até ao fim. Nos anos 6–10 há ≈ 3 400 produtores captados e até ≈ 122 contactos de apoio humano por dia útil no pico (verão). São ≈ 1 700 produtores e ≈ 61 contactos por dia por pessoa, sem contar a captação, as sessões, os pontos de recolha (48) e os embaixadores. O próprio modelo assume que uma pessoa acompanha até ≈ 500 produtores e que 20 contactos por dia já justificam um assistente: por essa medida seriam precisas ≈ 6–7 pessoas no pico. A regra 4 só contrata um assistente; o custo de mais pessoas de operações não está no modelo. Opções: mais assistentes por um rácio (1 pessoa por cada N produtores ou M contactos por dia útil, valores a decidir na issue #2; Plano de Produção §4.1), reforço sazonal, mais automação no *chatbot* ou baixar a taxa de contactos (5 % das reservas, pressuposto). **Decisão em aberto.**
 - **A regra da fase 3.** As contratações entram quando a margem dos últimos 12 meses cobre os custos fixos mais ≈ 61 500 €. A regra mede se a empresa pode pagar, não se precisa: nos anos 6–10 não há zonas novas, e programador, marketing júnior e técnico não trazem receita no modelo. O lucro do ano 6 (+45 000 €) desaparece (≈ 0 nos anos 8–10). No mês 76 a margem dos últimos 12 meses (≈ 299 700 €) passa a ser inferior aos custos fixos anualizados com as novas pessoas (≈ 303 700 €), porque o custo real de cada contratação (benefícios, formação, *coworking*, software, computador) é maior do que os 61 500 € da regra. Também a necessidade destas funções é discutível sem crescimento, enquanto Operações (o ponto acima) não tem reforço. A regra mantém-se como está; **decisão em aberto:** manter, ligar as contratações a uma necessidade (zonas novas, volume) ou trocar os perfis da fase 3 por reforço de operações. Com a PP20 passa a haver zonas novas nos anos 6–10, o que dá uma razão às contratações.
 - **Empreende XXI.** Está fechado desde 23/06/2023 e o plano presume a reabertura em 2027. Se não reabrir, faltam ≈ 40 285 € no arranque. Obriga a manter os 5 postos ≥ 2 anos (§7).
 - **+Emprego.** Exige desempregados inscritos no IEFP (§8). Se os candidatos escolhidos não cumprirem, perdem-se ≈ 8 702 € por contratação.
@@ -344,4 +345,4 @@ Na aula de 26/11 a professora respondeu às perguntas PP10–PP32 (`Plano_Financ
 
 ### 13.5 O que muda neste plano
 
-Já aplicado nesta versão: §0 (D3, D10, D15), §4 (organograma por fases), §5.3 (contratações por regra), §5.4 (custo com pessoal do modelo), §7–§8 (obrigações dos apoios), §11–§12 (pressupostos e financiamento). A 14/12: validação da PP28 (as decisões de 20/11 deixam de estar "a confirmar") e retirada da parte variável do CEO. A regra dos aumentos da D3 mantém-se. Falta, quando o modelo tiver a PP17, a PP19 e a PP20: §4, §5.3, §5.4 e §11 com os números novos. O `.html` reflete este `.md`.
+Já aplicado nesta versão: §0 (D3, D10, D15), §4 (organograma por fases), §5.3 (contratações por regra), §5.4 (custo com pessoal do modelo), §7–§8 (obrigações dos apoios), §11–§12 (pressupostos e financiamento). A 14/12: validação da PP28 (as decisões de 20/11 deixam de estar "a confirmar"). A retirada da parte variável do CEO é só uma **proposta**, a aprovar pelos sócios (§5.4). A regra dos aumentos da D3 mantém-se. Falta, quando o modelo tiver a PP17, a PP19 e a PP20: §4, §5.3, §5.4 e §11 com os números novos. O `.html` reflete este `.md`.

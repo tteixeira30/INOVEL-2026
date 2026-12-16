@@ -37,7 +37,7 @@ Uma pasta por capítulo do plano de negócio. Os scripts Node leem o CSV em `Ent
 |---|---|
 | `GrowNear_Decisoes_Semana_11.html` | Página de apoio à reunião de 26/11 (não entregável): decisões em aberto de todos os capítulos (PP, Q6, Q25, Q23, Q7, Q30, Q27, Q28, Q29, preço, mensagem, M1–M7, FAP, formato do relatório) com contexto, opções, prós e contras e recomendação, e tarefas T1–T11 com responsável; gera um resumo para colar no Claude |
 | `GrowNear_Decisoes_Semana_14.md` | Apoio à reunião da semana 14 (issue #2; não entregável): inflação, reforço de Operações, zonas dos anos 6–10 e 2.ª tranche, com opções, números simulados e recomendação |
-| `Sumario_Executivo/GrowNear_Sumario_Executivo.md` | Cap. I (rascunho de 26/11); escreve-se por último, valores marcados "[depende de decisão]" |
+| `Sumario_Executivo/GrowNear_Sumario_Executivo.md` | Cap. I (rascunho de 14/12; primeiro capítulo do PowerPoint-relatório): texto fechado, números marcados "[#4]" (mudam com o modelo) e "[decisão]" |
 | `Apresentacao_Negocio/GrowNear_Apresentacao_Negocio.md` | Cap. II (revisto a 14/12): ideia, BMC, SWOT (com a explicação dos 2 a 5 € face aos 19,40 €, PP22), empreendedores, motivações, empresa, estado atual, atividades, objetivos, parcerias e ligação Entrega 1 → Entrega 2 (§11, PP9); campos "[a preencher pelo grupo]" |
 | `Analise_Inquerito/GrowNear_Analise_Resultados.md` | Análise das respostas: variáveis e escalas, questões de investigação (QI1–QI18), resultados por OE, inferência (IC e testes, incluindo H1–H6), segmentos (OE7) e implicações para o negócio |
 | `Analise_Inquerito/GrowNear_Analise_Estatistica.js` | Script Node que calcula a partir do CSV os IC e os testes da §11 da análise (`node GrowNear_Analise_Estatistica.js`) |
