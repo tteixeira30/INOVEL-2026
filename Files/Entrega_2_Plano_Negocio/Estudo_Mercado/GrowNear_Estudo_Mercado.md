@@ -15,7 +15,7 @@ O estudo confirma que há procura para a GrowNear, como **complemento** ao super
 | 2 | A frescura é o critério que mais pesa e o mais mal servido | 1.º de 8 fatores (Friedman, p < 0,001); maior lacuna face à satisfação atual (p < 0,001) | Posicionamento e mensagem: "Colhido hoje, a 10 minutos de casa" (Cap. III §4.3, §5.4) |
 | 3 | A recolha tem de ser perto: 10 minutos | Só 33 % aceitam mais de 10 minutos (H5 rejeitada, p < 0,001); 44 % preferem um ponto de recolha | Raio de 10 minutos; 3 pontos de recolha por zona; sem entrega (Cap. III §5.3; Cap. VI) |
 | 4 | A taxa é aceite; pagar antecipadamente a um desconhecido não | 64 % aceitam a taxa (H6 confirmada, p = 0,002); 54 % não se sentem seguros a pagar na app | Taxa de 0,50 € + 5 % cobrada na reserva; produto pago na app ou na recolha; reembolso garantido e avaliações (Cap. III §5.2) |
-| 5 | Cada encomenda vale cerca de 19 € | Gasto médio previsto de 19,40 € (IC: 17,63 € a 21,17 €) | Receita de 1,47 € por reserva; valor mínimo de 5 € (Cap. III §6.1; Cap. VII) |
+| 5 | Cada encomenda vale cerca de 19 € | Gasto médio previsto de 19,40 € (IC: 17,63 € a 21,17 €) | Receita de 1,20 € por reserva, sem IVA (o comprador paga 1,47 €); valor mínimo de 5 € (Cap. III §6.1; Cap. VII) |
 | 6 | O cliente define-se pela necessidade e pela atitude, não pela idade | Nenhuma variável de perfil separa o interesse (todos p > 0,12); a atitude face ao pagamento separa (p = 0,030); sem horta, indício de mais interesse (p = 0,046) | Segmento-alvo: quem não tem acesso a produtos de horta e aceita pagar por app (Cap. III §4.2) |
 | 7 | Quando falta um produto, a compra vai para outro lado | 60 % compram noutro local; só 2 % deixariam a app | Quota pequena do gasto da zona; lançamento em julho, na época; mostrar alternativas na app (Cap. III §1.2, §5.1) |
 
@@ -142,7 +142,7 @@ Frequência prevista (P21): todas as semanas 23 % · **2 a 3 vezes por mês 43 %
 | Entusiastas | P19 = 5 e P20 = 5 | **15,9 %** | **9,2 % a 22,7 %** | **Cenário de referência**; o limite inferior (9,2 %) é o pessimista |
 
 - **O interesse está acima do ponto neutro** (H1; Wilcoxon a uma amostra, z = 3,75; p < 0,001). Mas é moderado: só 19 % dão 5.
-- **Quem não está interessado rejeita por hábito; quem está aponta barreiras que a app pode resolver** (QI13; χ²(2) = 28,28; p < 0,001; V = 0,50). Ver a tabela abaixo.
+- **Quem não está interessado rejeita por hábito; quem está aponta barreiras que a app pode resolver** (QI13; interessados, P19 ≥ 4, contra os restantes, P19 ≤ 3; χ²(2) = 28,28; p < 0,001; V = 0,50). Ver a tabela abaixo.
 - **O interesse nasce da confiança e da abertura a comprar "o que houver"**, não da insatisfação com o supermercado (QI12; Spearman com correção de Bonferroni). As três associações robustas são:
   - "mesmo com pouca variedade, usaria a app": ρ = 0,43;
   - "sentir-me-ia seguro a pagar na app": ρ = 0,39;
@@ -150,15 +150,17 @@ Frequência prevista (P21): todas as semanas 23 % · **2 a 3 vezes por mês 43 %
 
   A satisfação com as compras atuais não se relaciona com o interesse (|ρ| ≤ 0,11).
 
-| Principal motivo para não usar (P22) | Interessados (n = 60) | Não interessados (n = 22) |
+| Principal motivo para não usar (P22) | Interessados (P19 ≥ 4, n = 60) | Não interessados (P19 ≤ 3, n = 53) |
 |---|---|---|
-| Não vejo nenhum obstáculo | **35 %** | 9 % |
-| A deslocação para recolher | **23 %** | 9 % |
-| Pouca variedade ou o preço dos produtos | 24 % | 0 % |
+| Não vejo nenhum obstáculo | **35 %** | 11 % |
+| A deslocação para recolher | **23 %** | 11 % |
+| Pouca variedade ou o preço dos produtos | **23 %** | 8 % |
 | Prefiro os locais onde já compro | 7 % | **32 %** |
-| Não quero instalar mais uma app | 2 % | **27 %** |
-| Falta de confiança em produtores que não conheço | 5 % | 18 % |
-| A taxa de serviço | 5 % | 5 % |
+| Não quero instalar mais uma app | 2 % | **21 %** |
+| Falta de confiança em produtores que não conheço | 5 % | 11 % |
+| A taxa de serviço | 5 % | 6 % |
+
+Os grupos são os do teste (QI13): os não interessados incluem os 31 neutros (P19 = 3). Entre os que rejeitam claramente (P19 ≤ 2, n = 22), o hábito pesa ainda mais: 59 %, contra 53 % no grupo do teste (tabela da Análise, §10).
 
 **Decisões que apoia:**
 - **Metas e previsão de vendas:** quota de compradores de 15,9 % na referência, 9,2 % no pessimista e 45,1 % no otimista, com 3,44 reservas por comprador e por mês (P21, entusiastas; Cap. III §6.3; Cap. VII).
@@ -176,12 +178,17 @@ Frequência prevista (P21): todas as semanas 23 % · **2 a 3 vezes por mês 43 %
 | 21 minutos ou mais | 4 % | | | | |
 
 - **A hipótese do grupo foi rejeitada** (H5): só 32,7 % aceitam mais de 10 minutos (IC: 24,1 % a 41,4 %; z = −3,67; p < 0,001). O tempo médio aceite é de **9,4 minutos** (IC: 8,3 a 10,5).
-- **O ponto de recolha é preferido em todas as zonas** (QI6; χ²(2) = 3,44; p = 0,179, sem associação com a zona).
+- **O ponto de recolha é a forma mais escolhida no total (44 %); não se detetou diferença entre zonas** (QI6; χ²(2) = 3,44; p = 0,179). Mas não detetar uma diferença não prova que a preferência seja igual, e na amostra não é:
+  - zonas urbanas (n = 74): o ponto de recolha lidera (50 %);
+  - zonas suburbanas (n = 24), o tipo de zona de Águas Santas: ganha "é-me indiferente" (46 %, contra 33 % do ponto de recolha);
+  - zonas rurais (n = 15): empate entre as duas (33 % cada).
+
+  As subamostras não urbanas são pequenas, por isso estas diferenças são só descritivas.
 - **Indício: quem vai a pé aceita menos** (QI5; Mann-Whitney, p = 0,052): 40 % de quem vai a pé só aceita até 5 minutos, contra 20 % de quem vai de carro.
 
 **Decisões que apoia:**
 - **Produto:** raio de pesquisa de **10 minutos** por omissão (≈ 3 a 5 km de carro; ≈ 700 a 800 m a pé).
-- **Distribuição:** **3 pontos de recolha por zona** (cafés, mercearias), escolhidos a menos de 10 minutos da maioria dos agregados da zona; a casa do produtor é a segunda opção (Cap. III §5.3; Cap. VI).
+- **Distribuição:** **3 pontos de recolha por zona** (cafés, mercearias), escolhidos a menos de 10 minutos da maioria dos agregados da zona; a casa do produtor é a segunda opção (Cap. III §5.3; Cap. VI). Nos suburbanos, como Águas Santas, quase metade é indiferente à forma de recolha, o que reforça manter as duas.
 - **Sem entrega ao domicílio:** exclui de propósito os 12 % que só comprariam com entrega.
 
 ### 4.4 Critérios de compra (OE5): a frescura vem primeiro, e é onde o supermercado falha
@@ -226,14 +233,14 @@ A importância não é igual (Friedman, Q(7) = 124,04; p < 0,001). Nas comparaç
 | "Depois de conhecer o produtor, preferia combinar fora da app" (P15) | 30 % concordam | 21,6 % a 38,5 % |
 | Valor mínimo por encomenda aceite (P16) | 5 €: **86 %** · 10 €: 63 % · 15 €: 26 % | 5 €: 79,4 % a 92,3 % |
 
-- **A taxa é aceite por uma maioria** (H6; z = 2,92; p = 0,002): mesmo no limite inferior do IC, mais de metade aceita-a. A aceitação **não depende da forma de pagamento preferida** (QI8; 59 % a 69 %; p = 0,585). Só 5 % apontam a taxa como principal motivo para não usar a app.
+- **A taxa é aceite por uma maioria** (H6; z = 2,92; p = 0,002): mesmo no limite inferior do IC, mais de metade aceita-a. A aceitação **não depende da forma de pagamento preferida** (QI8; 59 % a 69 %; p = 0,585). Só 5 % apontam a taxa como principal motivo para não usar a app. A pergunta ligava a taxa ao reembolso, que assenta no pagamento na app: em quem paga na recolha, a aceitação pode estar sobrestimada (§8).
 - **A barreira é pagar antecipadamente a um desconhecido.** O IC da segurança fica todo abaixo de 3: a desconfiança é generalizada.
 - **Quem prefere pagar na recolha fá-lo por desconfiança, não por hábito** (QI9; Kruskal-Wallis, H(2) = 17,98; p < 0,001). A confiança mediana é de 2 em quem prefere pagar na recolha e de 3,5 em quem prefere pagar na app.
 - **Risco de fuga à plataforma:** 30 % admitem que combinariam fora da app. Como as pessoas tendem a não o admitir, é um mínimo.
 
 **Decisões que apoia:**
 - **Preço:** taxa de **0,50 € + 5 % do valor reservado, IVA incluído**, paga pelo comprador na app, no momento da reserva. Numa encomenda de 10 € dá 1,00 €, o valor testado em P14 (D16; Cap. III §5.2).
-- **Receita por reserva:** com a encomenda média de 19,40 €, a taxa rende **1,47 €** (IC: 1,38 € a 1,56 €).
+- **Receita por reserva:** com a encomenda média de 19,40 €, o comprador paga uma taxa de 1,47 € com IVA (IC: 1,38 € a 1,56 €). A receita da GrowNear é o valor sem IVA: **1,20 €** (IC: 1,12 € a 1,27 €; §7.2).
 - **Pagamento do produto:** na app ou ao produtor na recolha, à escolha (decisão de 05/11). Assim a receita não depende de o comprador aceitar pagar o produto na app. No modelo, 15,9 % pagam o produto na app (custo da comissão de pagamento; Cap. VII).
 - **Confiança:** reembolso garantido e avaliações visíveis, para converter os 32 % indiferentes e reter quem poderia combinar fora da app.
 - **Valor mínimo por encomenda:** 5 €, aceite por 86 %; um mínimo de 10 € perderia mais de um terço.
@@ -329,7 +336,7 @@ Testes: Mann-Whitney com 2 grupos, Kruskal-Wallis com 3.
 | OE1 | Respondentes de meia-idade que fazem as compras da casa | Clientes | Define o alcance das conclusões | §8 |
 | OE2 | O supermercado domina (62 %); os canais digitais de frescos quase não se usam | Estratégia | Concorrentes a comparar: supermercado e grupos *online*. Mercado de ≈ 15,5 M€/ano na zona de lançamento | Cap. III §1.2, §2 |
 | OE3 | Interesse moderado: 53 % interessados, 16 % entusiastas | Estratégia | Previsão com 16 % (referência), 9 % (pessimista), 45 % (otimista) e 3,44 reservas por mês | Cap. III §6.3; Cap. VII |
-| OE4 | Raio aceitável de 10 minutos; ponto de recolha preferido | Produto e distribuição | Raio de 10 min; 3 pontos de recolha por zona; sem entrega | Cap. III §5.3; Cap. VI |
+| OE4 | Raio aceitável de 10 minutos; o ponto de recolha é a forma mais escolhida (44 %) | Produto e distribuição | Raio de 10 min; 3 pontos de recolha por zona; sem entrega | Cap. III §5.3; Cap. VI |
 | OE5 | A frescura é o 1.º critério e a maior lacuna; o preço e a origem pesam pouco | Produto e comunicação | Posicionamento "frescura, perto de casa"; não competir em preço | Cap. III §4.3, §5.4 |
 | OE6 | Taxa aceite (64 %); desconfiança no pagamento antecipado (54 %); 19,40 € por encomenda | Preço | Taxa de 0,50 € + 5 % na reserva; produto na app ou na recolha; reembolso e avaliações; mínimo de 5 € | Cap. III §5.2, §6.1 |
 | OE7 | Segmenta-se por necessidade e atitude, não por idade ou região | Clientes | Alvo: sem acesso a horta, aberto ao pagamento digital | Cap. III §4.2 |
@@ -373,6 +380,7 @@ A lista completa das ligações entre as duas entregas (BMC, proposta de valor, 
 | Dimensão da amostra | ±9,2 p.p. no total e ≈ ±14 p.p. num segmento de 50 pessoas; para ±5 p.p. seriam precisas 385 respostas | Categorias agrupadas nos segmentos |
 | Potência dos testes | Só diferenças de 0,6 pontos ou mais são detetáveis entre segmentos | A ausência de diferenças não se lê como igualdade (§5) |
 | Testes múltiplos | Cerca de 25 testes: um ou dois resultados significativos podem ser acaso | Bonferroni nas comparações múltiplas; resultados no limite lidos como indícios |
+| Pergunta da taxa ligada ao reembolso (P14) | A P14 apresentava a taxa como a que "garante o reembolso se o produto não corresponder ao anunciado". Mas o reembolso garantido assenta no pagamento do produto na app (Cap. VII), e 52 % preferem pagar na recolha. Para esse grupo, a taxa não traz a garantia que a pergunta descrevia, por isso a aceitação (59 % nesse grupo) pode estar sobrestimada | A aceitação não difere pela forma de pagamento preferida (QI8; p = 0,585), mas isso não corrige o efeito, que está na própria pergunta. Validar no marco 1 a aceitação da taxa por quem paga na recolha |
 | Intenção declarada | O interesse e a frequência declarados sobrestimam o uso real | Estimativa conservadora e desconto da intenção no cenário pessimista; validação no marco 1 |
 | Recolha concentrada | 91 % das respostas num dia, provavelmente de uma ou duas redes de contactos | — |
 | Escalas ordinais e classes | As médias são uma convenção e dependem dos pontos médios das classes abertas | Testes não paramétricos; sensibilidade às classes abertas: nenhuma conclusão muda |
@@ -401,7 +409,7 @@ Os dados não chegam para escolher um segmento pela idade ou pela região. Chega
 | Clientes | Pessoas sem acesso a produtos de horta, abertas ao pagamento digital, em zona urbana ou suburbana |
 | Produto | Raio de 10 minutos; avaliações e reembolso garantido no produto mínimo viável; alternativas quando falta um produto |
 | Distribuição | Pontos de recolha (cafés, mercearias) como canal principal |
-| Preço | Manter 0,50 € + 5 % na reserva (1,47 € por encomenda média); valor mínimo de 5 €; produto pago na app ou na recolha |
+| Preço | Manter 0,50 € + 5 % na reserva (1,47 € com IVA na encomenda média; 1,20 € de receita); valor mínimo de 5 €; produto pago na app ou na recolha |
 | Comunicação | Frescura e proximidade; depois confiança; depois valores (apoiar o vizinho, evitar o desperdício) |
 | Metas | Planear com 16 % (referência), 9 % (pessimista) e 45 % (otimista) da zona |
 | Próximos estudos | Entrevistas a produtores antes do lançamento (oferta, variedade, GrowNear Pro); alargar a amostra aos 25–44 anos; medir no marco 1 a conversão real e a encomenda média |
@@ -417,7 +425,7 @@ Uma figura por mensagem; as tabelas deste capítulo completam-nas.
 | IV.1 | Barras horizontais: onde compra (P1) e canais usados (P6) | §4.1 | Hábitos |
 | IV.2 | Barras empilhadas 1–5 do interesse (P19) e da probabilidade de compra (P20) | §4.2 | Interesse |
 | IV.3 | Funil: amostra → interessados (53 %) → núcleo (45 %) → entusiastas (16 %), com os IC e os 3 cenários do plano | §4.2, §7.2 | Interesse; ligação ao Cap. VII |
-| IV.4 | Barras agrupadas: motivo para não usar (P22), interessados contra não interessados | §4.2 | Barreiras |
+| IV.4 | Barras agrupadas: motivo para não usar (P22), interessados (P19 ≥ 4) contra não interessados (P19 ≤ 3) | §4.2 | Barreiras |
 | IV.5 | Barras do tempo máximo de deslocação (P9), com uma linha nos 10 minutos | §4.3 | Deslocação |
 | IV.6 | Pontos: importância (P8) e satisfação (P7) por atributo, com os IC, a destacar a lacuna da frescura | §4.4 | Critérios |
 | IV.7 | Barras divergentes: as 3 afirmações de confiança (P15) e a aceitação da taxa (P14) | §4.5 | Pagamento e taxa |
