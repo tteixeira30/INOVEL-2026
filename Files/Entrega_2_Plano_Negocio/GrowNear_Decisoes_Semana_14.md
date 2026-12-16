@@ -1,6 +1,8 @@
 # GrowNear — Decisões em aberto (issue #2)
 
-> Apoio à reunião da semana 14 (14/12). **Não entregável.** Nada aqui está decidido: são opções, números e uma recomendação para o grupo escolher. O que sair daqui desbloqueia o Excel (#4) e, a seguir, as #5, #6, #8, #9, #11 e #12.
+> **Decidido a 16/12:** as recomendações **A** (inflação de 2 %, também na parte fixa da taxa), **B** (Operações: 1 pessoa por cada 750 produtores ou 30 contactos por dia útil) e **C** (+2 zonas por ano nos anos 6–10), e a **2.ª tranche de 650 k€ no mês 12** (§2). Decidiu-se também retirar a parte variável do CEO (D3) e usar a mensagem "viável sob condições". A §3 continua por confirmar. Falta aplicar ao Excel (#4).
+>
+> Apoio à reunião da semana 14 (14/12). **Não entregável.** O resto do texto é o que foi à reunião: opções, números e recomendações. O que sair daqui desbloqueia o Excel (#4) e, a seguir, as #5, #6, #8, #9, #11 e #12.
 >
 > **De onde vêm os números.** De uma réplica do `GrowNear_Plano_Financeiro.xlsx` (cenário de referência), que dá os mesmos valores do Excel em todas as linhas da DR, reservas, fluxo, caixa e VAL. O `.xlsx` **não foi alterado**. Os números finais são os que saírem do Excel depois da #4.
 

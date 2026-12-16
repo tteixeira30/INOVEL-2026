@@ -29,7 +29,7 @@ Pasta `Entrega_2_Plano_Negocio/`
 |---|---|
 | **Decisões e tarefas da semana 11** (página para a reunião de 26/11; não entregável) | `GrowNear_Decisoes_Semana_11.html` |
 | **I. Sumário Executivo** (rascunho) | `Sumario_Executivo/GrowNear_Sumario_Executivo.md` |
-| **Decisões em aberto, com números** (reunião da semana 14, issue #2; não entregável) | `GrowNear_Decisoes_Semana_14.md` |
+| **Decisões da semana 14, com números** (tomadas a 16/12; issue #2; não entregável) | `GrowNear_Decisoes_Semana_14.md` |
 | **II. Apresentação do Negócio** (BMC, SWOT e ligação Entrega 1 → Entrega 2; campos a preencher pelo grupo) | `Apresentacao_Negocio/GrowNear_Apresentacao_Negocio.md` |
 | Análise dos resultados do inquérito (IC, testes, segmentos) | `Analise_Inquerito/GrowNear_Analise_Resultados.md` |
 | Cálculos da análise (`node GrowNear_Analise_Estatistica.js`) | `Analise_Inquerito/GrowNear_Analise_Estatistica.js` |
