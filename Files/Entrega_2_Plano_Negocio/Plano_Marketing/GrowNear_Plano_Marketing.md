@@ -1,7 +1,7 @@
 # GrowNear — Plano de Marketing (rascunho para o grupo)
 
 > Base: slides "Marketing Fundamentals" (`Inovel.Context/Marketing_Fundamentals.pdf`, secção 6: as cinco partes do plano de marketing e a análise económica), análise do inquérito (`Analise_Inquerito/GrowNear_Analise_Resultados.md`), SWOT (`Entrega_1_Ideia_Estudo_Mercado/Modelo_Negocio/GrowNear_SWOT.pdf`), BMC e proposta de valor.
-> **Estado:** rascunho de 18/11, atualizado a 20/11 com o modelo `GrowNear_Plano_Financeiro.xlsx` depois das respostas do professor de 19/11 (PP1–PP9, folha Perguntas_Professor). As decisões de 20/11 estão **a confirmar com o grupo**. Vale 20 % da nota final (Milestone 02). Os números de vendas e do orçamento vêm do modelo (cenário de referência, salvo indicação; horizonte de 10 anos). Valores sem origem no repositório estão marcados **[Pressuposto]**; o que ainda não foi calculado está marcado **[Por confirmar]**; as questões **M1, M2, …** estão na §7.
+> **Estado:** rascunho de 18/11, atualizado a 20/11 com o modelo `GrowNear_Plano_Financeiro.xlsx` depois das respostas do professor de 19/11 (PP1–PP9, folha Perguntas_Professor). As decisões de 20/11 estão **a confirmar com o grupo**. A 17/12 entraram as regras de cancelamento e a gama de produtos (§5.1–§5.3). Vale 20 % da nota final (Milestone 02). Os números de vendas e do orçamento vêm do modelo (cenário de referência, salvo indicação; horizonte de 10 anos). Valores sem origem no repositório estão marcados **[Pressuposto]**; o que ainda não foi calculado está marcado **[Por confirmar]**; as questões **M1, M2, …** estão na §7.
 > Os itens da SWOT citam-se pelo texto, nunca por códigos (decisão de 18/11).
 
 ## 0. Resumo
@@ -30,7 +30,7 @@
 | Sociocultural | Procura de produtos locais e naturais; hábito de dar ou trocar o excedente (SWOT: "Hábito de dar ou trocar o excedente") | Procura existe; do lado da oferta, a venda não é hábito |
 | Tecnológico | Smartphone generalizado; MB WAY muito usado em Portugal | A app é viável, mas não há hábito de comprar frescos por app (Análise §5) |
 | Ecológico | Combate ao desperdício alimentar; clima e más colheitas (SWOT: "Clima e más colheitas") | Argumento de comunicação; risco na oferta |
-| Legal | Legislação alimentar e fiscal (SWOT): regras de segurança alimentar na venda por particulares, obrigações das plataformas sobre os vendedores (DAC7), RGPD | Regras de anúncio, verificação dos produtores e termos de uso antes do lançamento (Plano Financeiro, Q23) |
+| Legal | Legislação alimentar e fiscal (SWOT): regras de segurança alimentar na venda por particulares, obrigações das plataformas sobre os vendedores (DAC7), RGPD | Regras de anúncio (Plano de Produção §5.4), verificação dos produtores e termos de uso antes do lançamento (Plano Financeiro, Q23) |
 
 ### 1.2 Dimensão do mercado
 
@@ -148,6 +148,8 @@ O posicionamento assenta nos atributos em que a GrowNear ganha e o estudo valori
 
 Prioridades do produto mínimo viável, a partir do estudo: mapa e reserva; avaliações; pagamento da taxa na reserva; pagamento do produto na app ou na recolha. O alerta "avisem-me" fica para depois (só 12 % o pedem).
 
+**Gama no lançamento** (decidido a 17/12; Plano de Produção §5.4): fruta, legumes e ervas frescas, e ovos e mel de produtores com registo na DGAV. Compotas, queijo e outros transformados ficam fora no lançamento. Carne, animais vivos, leite cru, peixe, marisco, caça, cogumelos silvestres e bebidas alcoólicas não se aceitam. O registo e as regras de anúncio também servem de argumento de confiança (§5.4).
+
 ### 5.2 Preço
 
 | Elemento | Decisão | Base |
@@ -155,7 +157,7 @@ Prioridades do produto mínimo viável, a partir do estudo: mapa e reserva; aval
 | Taxa de serviço | **0,50 € + 5 % do valor reservado, IVA incluído** (1,47 € numa encomenda média de 19,40 €; 1,00 € numa de 10 €) | D16; Q4 decidida a 18/11. Aceite por 64 % (IC: 55 % a 73 %). Mantida a 20/11 (PP1) |
 | Quem paga | O comprador, na app, no momento da reserva. **Vender é grátis** | Decisão do grupo; BMC |
 | Valor mínimo de encomenda | **5 €** (aceite por 86 %) | Análise §8 e §15 |
-| Cancelamentos | Taxa devolvida se o produtor cancelar; retida se o comprador não recolher | Q15, decidida a 18/11 |
+| Cancelamentos | **Falha o produtor:** o comprador recebe a taxa e, se pagou na app, o valor do produto. **O comprador cancela até 24 h antes da janela de recolha:** perde só a taxa. **Cancela mais tarde ou não recolhe:** perde a taxa e, se pagou na app, o valor do produto vai para o produtor (48 h para reclamar) | Q15, decidida a 18/11; regras do produto pago na app decididas a 17/12 (Plano de Produção §5.3) |
 | Promoção | "Convida um vizinho": crédito para os dois na primeira reserva **[Pressuposto: incluído no custo de aquisição de 6 €, mantido a 20/11]** | BMC, relações com clientes |
 | GrowNear Pro | **5 €/mês com IVA** por produtor (destaques permanentes, anúncios ilimitados) **[Pressuposto]**; adesão de **10 % dos produtores ativos desde o mês 13** (decidido a 20/11, PP1, a confirmar com o grupo). A proposta de 18/11 era 5 % desde o mês 25 (ano 3). Receita: ≈ 1,3 k€ no ano 2, 9,8 k€ no ano 5, 12,1 k€/ano a partir do ano 7 (≈ 2,3 % das vendas) | BMC; Plano Organizacional §1; modelo |
 | Destaques pagos no mapa | Fonte opcional do BMC; não incluída no modelo (sem base para estimar) | BMC |
@@ -167,6 +169,7 @@ Prioridades do produto mínimo viável, a partir do estudo: mapa e reserva; aval
 - **Canal direto** produtor → comprador. A GrowNear é a plataforma, não um intermediário que compra e revende (CMVMC = 0; Plano de Produção §0).
 - **Pontos de recolha** (cafés, mercearias, mercados municipais): forma preferida por 44 % (contra 7 % para a casa do produtor). São **3 por zona** **[Pressuposto]**: 48 nas 16 zonas do ano 5. Escolhem-se pela localização (a menos de 10 minutos da maioria dos agregados da zona) e pelo horário. O ponto ganha visitas; não se prevê comissão **[Pressuposto]**; recebe material (expositor, sinalética).
 - **Intensidade seletiva:** uma zona de cada vez ("oferta primeiro, zona a zona"). As zonas seguintes são freguesias vizinhas de dimensão semelhante (Maia, Gondomar, Valongo, Matosinhos): 3 no ano 2 e 4 em cada um dos anos 3–5, 16 no total (decidido a 20/11, PP1, a confirmar com o grupo; eram 9). Os quatro concelhos têm agregados para ≈ 21 zonas (tabela abaixo).
+- **Limite legal:** a venda direta só é permitida no concelho de produção e nos limítrofes ([Portaria n.º 74/2014](https://www.dgav.pt/wp-content/uploads/2021/02/portaria-74_2014.pdf), art. 2.º). O raio de 10 minutos cumpre-o quase sempre. Falta confirmar com a DGAV se a entrega num ponto de recolha ainda conta como venda direta (Plano de Produção §5.4).
 - **Sem entrega ao domicílio:** exclui de propósito 12 % que só comprariam com entrega (Análise §7).
 
 **Zonas disponíveis para a expansão** (INE, Censos 2021, agregados domésticos privados, indicador 0012457; uma zona ≈ 10 517 agregados, a dimensão de Águas Santas):

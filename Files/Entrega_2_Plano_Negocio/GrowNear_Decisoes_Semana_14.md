@@ -108,3 +108,4 @@ Com A + B + C:
 3. Cinco coortes de zonas novas, nos meses 64, 76, 88, 100 e 112, com embaixador como as dos anos 2–5.
 4. Regra 4: em vez de 0 ou 1 assistente, o número que o rácio pedir, menos 1 (o responsável de Operações conta). Não desce.
 5. `Fin_adicional` e `Fin_adicional_mes` com a escolha da secção 2.
+6. **Decidido a 17/12** (Plano Organizacional §13.4): na regra 3 (fase 3), trocar os ≈ 61 500 € pelo custo completo dos 3 perfis e exigir zonas novas nos 12 meses seguintes.

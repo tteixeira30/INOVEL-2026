@@ -214,12 +214,60 @@ O P7 (slide 5) descreve seis passos, da necessidade do cliente ao valor entregue
 | Produtor cancela ou não tem o produto | Reserva cancelada; sugerir alternativas na zona; **taxa devolvida** | App; Operações e Comunidade | Decidido a 18/11 (Q15) |
 | Comprador não recolhe | Lembrete antes do fim da janela; reserva expira; o produtor volta a anunciar; **taxa retida** | App | Decidido a 18/11 (Q15) |
 | Produto com problema (qualidade, quantidade) | Reclamação na app; reembolso garantido para compras pagas na app (BMC, relação com clientes). A GrowNear reembolsa e desconta ao produtor quando a falha é dele; a transferência ao produtor só se faz depois da recolha confirmada | Operações e Comunidade; Finanças e Administração (reembolso) | Decidido a 18/11 (Q19, Q11); custo no modelo |
-| Anúncio impróprio ou risco alimentar | Moderação e remoção; regras de anúncio (SWOT, ameaças: "Um caso de intoxicação afeta a marca") | Operações e Comunidade | Regras a redigir |
+| Anúncio impróprio ou risco alimentar | Moderação e remoção; regras de anúncio (SWOT, ameaças: "Um caso de intoxicação afeta a marca") | Operações e Comunidade | Decidido a 17/12 (regras na §5.4) |
 | Combinar fora da app (30 %; Análise §8) | Razões para ficar: reembolso, avaliações, histórico, alertas | Marketing e Crescimento; Operações e Comunidade | Decidido (Análise §15) |
-| Produtor cancela e o comprador já pagou o produto na app | Devolver também o valor do produto (a transferência ao produtor só se faz depois da recolha) | App; Finanças e Administração | Por decidir (não está no modelo nem nos fluxogramas) |
-| Comprador cancela antes da recolha, ou não recolhe tendo pago o produto na app | Taxa retida; regra para o valor do produto (devolver, ou pagar ao produtor que preparou a encomenda) | App; Finanças e Administração | Por decidir |
+| Produtor cancela (ou falta à recolha) e o comprador já pagou o produto na app | Devolver a taxa e o valor do produto, na totalidade. O produtor ainda não recebeu nada, porque a transferência só se faz depois da recolha | App; Finanças e Administração | Decidido a 17/12 |
+| Comprador cancela até 24 h antes do início da janela de recolha | Taxa retida; valor do produto devolvido, se foi pago na app. O produtor volta a anunciar | App; Finanças e Administração | Decidido a 17/12 |
+| Comprador cancela a menos de 24 h da janela, ou não recolhe, tendo pago o produto na app | Taxa retida; valor do produto pago ao produtor, que preparou a encomenda. O produtor fica com o produto, mas não volta a anunciar essa encomenda | App; Finanças e Administração | Decidido a 17/12 |
+
+Notas às decisões de 17/12:
+
+- **Princípio:** quem falha suporta o custo. Se falha o produtor, o comprador recupera tudo; se falha o comprador, o produtor não perde a encomenda que preparou.
+- **Quem paga na recolha** e não aparece perde só a taxa (Q15); o produtor volta a anunciar. A app não tem como cobrar o produto.
+- **Exceção à Q11:** quando o comprador não recolhe, a transferência ao produtor faz-se sem recolha confirmada. Para evitar abusos, o comprador tem 48 h depois do fim da janela para reclamar (por exemplo, se o produtor não estava em casa).
+- **O modelo não inclui** o custo destas devoluções do produto: a comissão da Stripe sobre o valor devolvido, se não for recuperável (a confirmar na tarifa).
+- As regras estão nos dois fluxogramas e no Plano de Marketing §5.2. Falta passá-las aos termos de uso (mês 5, §9).
 
 Os fluxogramas `Fluxogramas/GrowNear_Fluxograma_Comprador` e `GrowNear_Fluxograma_Vendedor` (lado do produtor) representam a §5.2 e a §5.1 a partir da reserva e do anúncio; não incluem os passos CO1–CO2 nem PR1–PR2.
+
+### 5.4 Regras de anúncio e segurança alimentar (decidido a 17/12)
+
+Respondem à ameaça da SWOT "Um caso de intoxicação afeta a marca". A base é a [Portaria n.º 74/2014](https://www.dgav.pt/wp-content/uploads/2021/02/portaria-74_2014.pdf), que regula a venda direta de pequenas quantidades pelo produtor, e as [páginas da DGAV](https://www.dgav.pt/alimentos/conteudo/generos-alimenticios/iniciar-uma-empresa-alimentar/comercializacao-de-pequenas-quantidades/). As regras vão além da lei nalguns pontos, por prudência; o enquadramento legal tem de ser validado por um jurista antes do lançamento (mês 5, §9).
+
+**O que se pode anunciar**
+
+| Produto | Regra na GrowNear | Base |
+|---|---|---|
+| Fruta, legumes e ervas frescas | Aceites no lançamento, sem transformação | Produção primária; confirmar com a DGAV se é preciso algum registo |
+| Ovos | Aceites com comprovativo do registo na DGAV; até 350 por semana e até 50 galinhas | [DGAV, ovos](https://www.dgav.pt/alimentos/conteudo/generos-alimenticios/iniciar-uma-empresa-alimentar/comercializacao-de-pequenas-quantidades/ovos/); Portaria, art. 4.º |
+| Mel | Aceite com comprovativo do registo na DGAV; até 650 kg por ano | [DGAV, mel](https://www.dgav.pt/alimentos/conteudo/generos-alimenticios/iniciar-uma-empresa-alimentar/comercializacao-de-pequenas-quantidades/mel/); Portaria, art. 4.º |
+| Compotas, conservas, queijo e outros transformados | Não aceites no lançamento; rever quando as regras de licenciamento estiverem confirmadas | Opção de prudência |
+| Carne, animais vivos, leite cru, peixe, marisco e caça | Não aceites | Opção de prudência. A carne de aves e de coelho abatidos na exploração exige autorização prévia da DGAV (Portaria, art. 6.º) |
+| Cogumelos e plantas silvestres, bebidas alcoólicas | Não aceites | Opção de prudência: risco de identificação errada e venda sujeita a regras próprias |
+
+**O que cada anúncio tem de ter**
+
+1. Produção própria: não se aceita revenda.
+2. Fotografia do produto real, data de colheita (ou de postura), quantidade, preço e local de recolha.
+3. Identificação do produtor e, nos ovos e no mel, o número de registo. A Portaria exige um documento comercial que identifique a origem (art. 2.º, n.º 4); a app pode gerá-lo com a reserva.
+4. Comprador no concelho de produção ou num concelho limítrofe: é o limite da venda direta (art. 2.º, n.º 1). O raio de 10 minutos cumpre-o quase sempre, mas a app deve verificá-lo.
+
+**O que acontece quando há um problema**
+
+| Situação | Ação | Prazo |
+|---|---|---|
+| Anúncio incompleto ou produto não aceite | Não é publicado; o produtor recebe o motivo e pode corrigir | Antes da publicação |
+| Queixa de saúde ou suspeita de intoxicação | Suspender os anúncios do produtor, avisar quem tem reservas do mesmo produto, devolver o dinheiro pago na app e comunicar à autoridade competente | No próprio dia |
+| Informação falsa ou revenda | Retirar o anúncio e avisar; à segunda vez, suspender a conta | 1 dia útil |
+
+**A confirmar com a DGAV ou com um jurista, antes do lançamento** (decisão de 17/12: o grupo não contacta a DGAV nesta fase e o plano mantém os pontos de recolha como estão; a dúvida fica assinalada como risco):
+
+- se a entrega num ponto de recolha (café, mercearia) ainda conta como fornecimento direto, e que obrigações tem o parceiro;
+- as regras de marcação dos ovos e o registo dos produtores de fruta e legumes;
+- o licenciamento dos transformados caseiros;
+- se a Portaria 74/2014 foi alterada: a página da DGAV sobre o mel já cita legislação de 2026.
+
+**Efeito no plano:** pedir o registo a quem vende ovos e mel pode atrasar a captação de produtores. Operações ajuda no pedido durante o registo assistido (PR2).
 
 ## 6. Sub-processos por atividade
 

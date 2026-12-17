@@ -1,6 +1,6 @@
 <mxfile host="drawio-plugin" agent="Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36" modified="2026-11-19T18:56:49.474Z" version="22.1.22" etag="iSx9SkG4zpj9pXtFaKKX" type="embed">
   <diagram id="grownear-comprador" name="Comprar um produto (Comprador)">
-    <mxGraphModel dx="1186" dy="2604" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="960" pageHeight="1750" math="0" shadow="0">
+    <mxGraphModel dx="1186" dy="2604" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="960" pageHeight="2090" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -8,13 +8,13 @@
           <mxGeometry y="-50" width="900" height="30" as="geometry" />
         </mxCell>
         <mxCell id="laneC" value="COMPRADOR" style="rounded=0;html=1;fillColor=#fff8ef;strokeColor=#d79b00;verticalAlign=top;fontStyle=1;fontSize=14;fontColor=#8a5a00;" parent="1" vertex="1">
-          <mxGeometry width="320" height="1700" as="geometry" />
+          <mxGeometry width="320" height="2040" as="geometry" />
         </mxCell>
         <mxCell id="laneA" value="APP GROWNEAR" style="rounded=0;html=1;fillColor=#f3f8fe;strokeColor=#6c8ebf;verticalAlign=top;fontStyle=1;fontSize=14;fontColor=#2a4f80;" parent="1" vertex="1">
-          <mxGeometry x="320" width="320" height="1700" as="geometry" />
+          <mxGeometry x="320" width="320" height="2040" as="geometry" />
         </mxCell>
         <mxCell id="laneP" value="PRODUTOR" style="rounded=0;html=1;fillColor=#f4faf1;strokeColor=#82b366;verticalAlign=top;fontStyle=1;fontSize=14;fontColor=#3b6b1f;" parent="1" vertex="1">
-          <mxGeometry x="640" width="320" height="1700" as="geometry" />
+          <mxGeometry x="640" width="320" height="2040" as="geometry" />
         </mxCell>
         <mxCell id="B3" value="Ver anúncios de produto pretendido" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;fontSize=12;arcSize=12;" parent="1" vertex="1">
           <mxGeometry x="50" y="60" width="220" height="70" as="geometry" />
@@ -28,7 +28,7 @@
         <mxCell id="D2" value="Produtor confirma a reserva?" style="rhombus;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=12;" parent="1" vertex="1">
           <mxGeometry x="690" y="470" width="220" height="90" as="geometry" />
         </mxCell>
-        <mxCell id="NR" value="Reserva cancelada, taxa devolvida e alternativas sugeridas na zona" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=12;arcSize=12;" parent="1" vertex="1">
+        <mxCell id="NR" value="Reserva cancelada; taxa devolvida, e o produto, se pago na app; alternativas sugeridas na zona" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=12;arcSize=12;" parent="1" vertex="1">
           <mxGeometry x="370" y="480" width="220" height="70" as="geometry" />
         </mxCell>
         <mxCell id="E1" value="Fim: reserva cancelada" style="ellipse;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;fontSize=12;" parent="1" vertex="1">
@@ -41,40 +41,40 @@
           <mxGeometry x="690" y="725" width="220" height="70" as="geometry" />
         </mxCell>
         <mxCell id="B8" value="Recolher a encomenda com o código, dentro da janela de recolha" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;fontSize=12;arcSize=12;" parent="1" vertex="1">
-          <mxGeometry x="50" y="845" width="220" height="70" as="geometry" />
+          <mxGeometry x="50" y="860" width="220" height="70" as="geometry" />
         </mxCell>
         <mxCell id="D3" value="Recolhido dentro da janela?" style="rhombus;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=12;" parent="1" vertex="1">
-          <mxGeometry x="370" y="955" width="220" height="90" as="geometry" />
+          <mxGeometry x="370" y="1225" width="220" height="90" as="geometry" />
         </mxCell>
-        <mxCell id="NX" value="Lembrete enviado; reserva expira e taxa retida; produtor volta a anunciar" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=12;arcSize=12;" parent="1" vertex="1">
-          <mxGeometry x="690" y="960" width="220" height="80" as="geometry" />
+        <mxCell id="NX" value="Após o lembrete, reserva expira e taxa retida. Pago na app: valor para o produtor, salvo reclamação em 48 h. Se não: produtor volta a anunciar" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=12;arcSize=12;" parent="1" vertex="1">
+          <mxGeometry x="690" y="1540" width="220" height="120" as="geometry" />
         </mxCell>
         <mxCell id="E2" value="Fim: reserva expirada" style="ellipse;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;fontSize=12;" parent="1" vertex="1">
-          <mxGeometry x="710" y="1075" width="180" height="50" as="geometry" />
+          <mxGeometry x="710" y="1460" width="180" height="50" as="geometry" />
         </mxCell>
         <mxCell id="NF" value="Recolha confirmada na app" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=12;arcSize=12;" parent="1" vertex="1">
-          <mxGeometry x="370" y="1100" width="220" height="60" as="geometry" />
+          <mxGeometry x="370" y="1390" width="220" height="60" as="geometry" />
         </mxCell>
         <mxCell id="D4" value="Produto já pago na app?" style="rhombus;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=12;" parent="1" vertex="1">
-          <mxGeometry x="370" y="1200" width="220" height="90" as="geometry" />
+          <mxGeometry x="370" y="1520" width="220" height="90" as="geometry" />
         </mxCell>
         <mxCell id="NY" value="Pagar ao produtor na recolha" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;fontSize=12;arcSize=12;" parent="1" vertex="1">
-          <mxGeometry x="50" y="1210" width="220" height="70" as="geometry" />
+          <mxGeometry x="50" y="1530" width="220" height="70" as="geometry" />
         </mxCell>
         <mxCell id="D5" value="Produto conforme (qualidade e quantidade)?" style="rhombus;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=12;" parent="1" vertex="1">
-          <mxGeometry x="370" y="1350" width="220" height="90" as="geometry" />
+          <mxGeometry x="370" y="1690" width="220" height="90" as="geometry" />
         </mxCell>
         <mxCell id="NL" value="Reclamação na app; reembolso se pago na app, descontado ao produtor quando a falha é dele" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=12;arcSize=12;" parent="1" vertex="1">
-          <mxGeometry x="690" y="1350" width="220" height="90" as="geometry" />
+          <mxGeometry x="690" y="1690" width="220" height="90" as="geometry" />
         </mxCell>
         <mxCell id="E3" value="Fim: reclamação tratada" style="ellipse;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;fontSize=12;" parent="1" vertex="1">
-          <mxGeometry x="710" y="1500" width="180" height="50" as="geometry" />
+          <mxGeometry x="710" y="1840" width="180" height="50" as="geometry" />
         </mxCell>
         <mxCell id="BR" value="Avaliar o produtor (1–5); avaliação visível na app" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;fontSize=12;arcSize=12;" parent="1" vertex="1">
-          <mxGeometry x="50" y="1490" width="220" height="70" as="geometry" />
+          <mxGeometry x="50" y="1830" width="220" height="70" as="geometry" />
         </mxCell>
         <mxCell id="E4" value="Fim: compra concluída" style="ellipse;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=12;" parent="1" vertex="1">
-          <mxGeometry x="70" y="1610" width="180" height="50" as="geometry" />
+          <mxGeometry x="70" y="1950" width="180" height="50" as="geometry" />
         </mxCell>
         <mxCell id="e4" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeWidth=1.5;" parent="1" source="B3" target="B4" edge="1">
           <mxGeometry relative="1" as="geometry" />
@@ -97,16 +97,7 @@
         <mxCell id="e12" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeWidth=1.5;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" parent="1" source="NC" target="NP" edge="1">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="e13" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeWidth=1.5;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" parent="1" source="NP" target="B8" edge="1">
-          <mxGeometry relative="1" as="geometry" />
-        </mxCell>
         <mxCell id="e14" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeWidth=1.5;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" parent="1" source="B8" target="D3" edge="1">
-          <mxGeometry relative="1" as="geometry" />
-        </mxCell>
-        <mxCell id="e15" value="Não" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeWidth=1.5;fontSize=11;labelBackgroundColor=#ffffff;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" parent="1" source="D3" target="NX" edge="1">
-          <mxGeometry relative="1" as="geometry" />
-        </mxCell>
-        <mxCell id="e16" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeWidth=1.5;" parent="1" source="NX" target="E2" edge="1">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="e17" value="Sim" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeWidth=1.5;fontSize=11;labelBackgroundColor=#ffffff;" parent="1" source="D3" target="NF" edge="1">
@@ -134,6 +125,68 @@
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="e25" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeWidth=1.5;" parent="1" source="BR" target="E4" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="D6" value="Comprador cancela&lt;br&gt;antes da recolha?" style="rhombus;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=12;" parent="1" vertex="1">
+          <mxGeometry x="370" y="850" width="220" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="D7" value="24 h ou mais antes da janela de recolha?" style="rhombus;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=12;" parent="1" vertex="1">
+          <mxGeometry x="370" y="985" width="220" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="NK" value="Taxa retida; valor do produto devolvido, se pago na app; produtor volta a anunciar" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=12;arcSize=12;" parent="1" vertex="1">
+          <mxGeometry x="690" y="990" width="220" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="NT" value="Taxa retida; se o produto foi pago na app, o valor vai para o produtor" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=12;arcSize=12;" parent="1" vertex="1">
+          <mxGeometry x="370" y="1115" width="220" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="E5" value="Fim: reserva cancelada" style="ellipse;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;fontSize=12;" parent="1" vertex="1">
+          <mxGeometry x="710" y="1125" width="180" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="D8" value="Faltou o produtor?" style="rhombus;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=12;" parent="1" vertex="1">
+          <mxGeometry x="690" y="1225" width="220" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="NV" value="Taxa devolvida ao comprador, e o valor do produto, se pago na app" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=12;arcSize=12;" parent="1" vertex="1">
+          <mxGeometry x="690" y="1355" width="220" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="e26" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeWidth=1.5;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" parent="1" source="NP" target="D6" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e27" value="Não" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeWidth=1.5;fontSize=11;labelBackgroundColor=#ffffff;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" parent="1" source="D6" target="B8" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e28" value="Sim" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeWidth=1.5;fontSize=11;labelBackgroundColor=#ffffff;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" parent="1" source="D6" target="D7" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e29" value="Sim" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeWidth=1.5;fontSize=11;labelBackgroundColor=#ffffff;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" parent="1" source="D7" target="NK" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e30" value="Não" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeWidth=1.5;fontSize=11;labelBackgroundColor=#ffffff;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" parent="1" source="D7" target="NT" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e31" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeWidth=1.5;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" parent="1" source="NK" target="E5" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e32" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeWidth=1.5;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" parent="1" source="NT" target="E5" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e33" value="Não" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeWidth=1.5;fontSize=11;labelBackgroundColor=#ffffff;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" parent="1" source="D3" target="D8" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e34" value="Sim" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeWidth=1.5;fontSize=11;labelBackgroundColor=#ffffff;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" parent="1" source="D8" target="NV" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e35" value="Não" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeWidth=1.5;fontSize=11;labelBackgroundColor=#ffffff;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" parent="1" source="D8" target="NX" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="938" y="1270" />
+              <mxPoint x="938" y="1600" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e36" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeWidth=1.5;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" parent="1" source="NV" target="E2" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e37" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeWidth=1.5;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" parent="1" source="NX" target="E2" edge="1">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
       </root>
