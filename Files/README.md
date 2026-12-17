@@ -33,7 +33,7 @@ Pasta `Entrega_2_Plano_Negocio/`
 
 | O quê | Ficheiro |
 |---|---|
-| **Relatório final em PowerPoint** (o entregável; capa, índice e separadores dos capítulos I–VIII e Anexos; diapositivos novos com o layout `Conteudo` ou `So_Titulo`; um só dono de cada vez) | `GrowNear_Plano_Negocio.pptx` |
+| **Relatório final em PowerPoint** (o entregável; capa, índice e separadores dos capítulos I–VIII e Anexos; capítulos I, V, VI e VII já preenchidos; diapositivos novos com o layout `Conteudo` ou `So_Titulo`; um só dono de cada vez) | `GrowNear_Plano_Negocio.pptx` |
 | **Decisões e tarefas da semana 11** (página para a reunião de 26/11; não entregável) | `GrowNear_Decisoes_Semana_11.html` |
 | **I. Sumário Executivo** | `Sumario_Executivo/GrowNear_Sumario_Executivo.md` |
 | **Decisões da semana 14, com números** (tomadas a 16/12; issue #2; não entregável) | `GrowNear_Decisoes_Semana_14.md` |
