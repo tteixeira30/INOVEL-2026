@@ -243,7 +243,7 @@ A proposta de 18/11 era 390 k€ (75 k€ de empréstimo + 310 k€ no mês 15 +
 | 2 | 12 | Produtores captados na zona 1 | 93 | 65 | Idem |
 | 3 | 27 (março do ano 3) | Reservas no mês | 6 558 | 4 590 | Adiar as zonas do ano 3 |
 
-Se o marco 2 falhar, a perda máxima fica limitada à 1.ª tranche (155 k€, dos quais 150 k€ de empréstimo a reembolsar) e ao trabalho dos fundadores. A isto soma-se a devolução do Empreende XXI, no todo ou em parte (até 40 285 €), porque a empresa deixaria de manter a atividade e os postos durante 2 anos (Q27).
+Se o marco 2 falhar, a perda máxima fica limitada à 1.ª tranche (155 k€, dos quais 150 k€ de empréstimo a reembolsar) e ao trabalho dos fundadores. A isto soma-se a devolução do Empreende XXI, no todo ou em parte (até 26 185 €: no mês 12 só foi pago o adiantamento de 65 %), porque a empresa deixaria de manter a atividade e os postos durante 2 anos (Q27).
 
 ## 7. VI.5 Orçamento de tesouraria
 
@@ -376,7 +376,7 @@ O reforço de Operações piora os anos 3–7; as zonas novas e a nova regra da 
 - **Otimista:** a oferta limita quase sempre (4 meses no ano 1, 11 no ano 2, todos depois). *Breakeven* no ano 6; contratações da D10 no mês 81; 18 pessoas no ano 10, 11 em Operações. O ganho é menor do que no modelo de 20/11, porque 3 % de produtores obrigam a mais pessoas em Operações.
 - **Com valor residual**, o VAL a 10 anos passa a +56 k€ na referência e a +498 k€ no otimista; no pessimista não muda.
 
-**Sensibilidade** (modelo de 17/12, cenário de referência, uma alteração de cada vez salvo nas combinadas; financiamento previsto de 805 k€). Os valores vêm de uma réplica do modelo em Python, que dá os mesmos resultados do Excel nos 3 cenários. A variante das contas Connect Standard é aproximada.
+**Sensibilidade** (modelo de 17/12, cenário de referência, uma alteração de cada vez salvo nas combinadas; financiamento previsto de 805 k€). Todas as variantes foram corridas no Excel a 17/12, mudando só as células dos Pressupostos. Nas TIR muito negativas (abaixo de ≈ −30 %) o Excel pode mostrar "sem TIR", porque a função não converge; o valor da tabela foi calculado à parte.
 
 | Variante | Resultado do ano 5 | Resultado do ano 10 | *Breakeven* | Acumulado a 10 anos | Necessidade até ao mês 120 | Em falta | VAL a 10 anos | TIR | *Payback* |
 |---|---|---|---|---|---|---|---|---|---|
@@ -388,7 +388,7 @@ O reforço de Operações piora os anos 3–7; as zonas novas e a nova regra da 
 | Taxa de 0,75 € + 5 % | +8 k€ | +136 k€ | ano 5 | +21 k€ | 430 k€ | 0 | −55 k€ | 5,6 % | 9,0 anos |
 | Taxa de 0,50 € + 5 % mais IVA (comprador paga ≈ 1,81 €) | +32 k€ | +180 k€ | ano 5 | +225 k€ | 398 k€ | 0 | +62 k€ | 12,6 % | 7,9 anos |
 | Sem pagamento do produto na app | +14 k€ | +147 k€ | ano 5 | +71 k€ | 423 k€ | 0 | −32 k€ | 7,1 % | 8,7 anos |
-| Stripe Connect sem custo por conta e por transferência (contas Standard) | −12 k€ | +101 k€ | ano 6 | −101 k€ | 459 k€ | 0 | −128 k€ | 0,5 % | 9,9 anos |
+| Stripe Connect sem custo por conta e por transferência (contas Standard) | −9 k€ | +106 k€ | ano 6 | −79 k€ | 455 k€ | 0 | −116 k€ | 1,4 % | 9,7 anos |
 | Sem Empreende XXI (não reabre) | −64 k€ | +76 k€ | ano 7 | −485 k€ | 620 k€ | 0 | −368 k€ | −15,4 % | não recupera |
 | 10 reservas por produtor no pico (em vez de 15) | −142 k€ | −94 k€ | não chega | −1 287 k€ | 1 211 k€ | 610 k€ | −791 k€ | não existe | não recupera |
 | 20 reservas por produtor no pico | +5 k€ | +133 k€ | ano 5 | −17 k€ | 484 k€ | 0 | −83 k€ | 4,1 % | 9,2 anos |

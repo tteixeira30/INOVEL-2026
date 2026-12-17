@@ -69,7 +69,7 @@ Por isso, o plano avança por fases, com **marcos de validação**:
 - 403 reservas em setembro do ano 1;
 - 234 compradores e 65 produtores na zona 1 em dezembro do ano 1, condição da 2.ª tranche.
 
-Se o marco 2 falhar, a perda fica limitada à 1.ª tranche (155 k€) e à devolução do Empreende XXI (até 40 k€).
+Se o marco 2 falhar, a perda fica limitada à 1.ª tranche (155 k€) e à devolução do adiantamento do Empreende XXI (até 26 k€).
 
 **Próximos passos:** constituir a empresa e contratar o empréstimo (janeiro de 2027), desenvolver a app (janeiro a abril), captar os primeiros produtores e 3 pontos de recolha em Águas Santas (maio e junho) e abrir aos compradores em julho.
 

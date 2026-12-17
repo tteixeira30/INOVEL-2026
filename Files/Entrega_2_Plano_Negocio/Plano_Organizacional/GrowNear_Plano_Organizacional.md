@@ -128,7 +128,7 @@ Desde 18/11 (P3, P4), as contratações deixam de ter ano marcado. Entram por re
 | Perfil | Regra de entrada | Mês de entrada (referência) | Otimista | Pessimista |
 |---|---|---|---|---|
 | 5 fundadores | Desde o mês 1 (PP4, 20/11) | 1 | 1 | 1 |
-| Assistentes de apoio e comunidade | **Rácio de Operações (regra 4):** 1 pessoa em Operações por cada 750 produtores captados ou 30 contactos de apoio humano por dia útil, o que der mais pessoas. O responsável conta e a equipa não desce | 28, 40, 51, 61, 77, 99 e 119 (7 assistentes; quase sempre pelos produtores) | 10 assistentes, o 1.º no mês 23 | 5 assistentes, o 1.º no mês 31 |
+| Assistentes de apoio e comunidade | **Rácio de Operações (regra 4):** 1 pessoa em Operações por cada 750 produtores captados ou 30 contactos de apoio humano por dia útil, o que der mais pessoas. O responsável conta e a equipa não desce | 28, 40, 51, 61, 77, 99 e 119 (7 assistentes; sempre pelos produtores) | 10 assistentes, o 1.º no mês 23 | 5 assistentes, o 1.º no mês 31 |
 | Programador júnior, marketing júnior, técnico administrativo e financeiro | **Fase 3 (regra 3), só se a margem permitir.** Duas condições: (1) a margem de contribuição dos últimos 12 meses cobre os custos fixos anualizados mais o **custo completo** dos 3 perfis (≈ 73 000 €/ano a preços do ano 1: ≈ 62 000 € de salários, TSU e seguro + ≈ 11 000 € de benefícios, formação, *coworking*, software e computador); (2) há zonas novas a abrir nos 12 meses seguintes | **não entram em 120 meses** (a margem cobre os custos fixos desde o mês 89, mas não estes 3 perfis) | 81 | não entram em 120 meses |
 | 2.º programador júnior | Só se o volume justificar | não orçamentado | — | — |
 
