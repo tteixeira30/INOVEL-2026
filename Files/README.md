@@ -31,7 +31,8 @@ Pasta `Entrega_2_Plano_Negocio/`
 | **I. Sumário Executivo** (rascunho) | `Sumario_Executivo/GrowNear_Sumario_Executivo.md` |
 | **Decisões da semana 14, com números** (tomadas a 16/12; issue #2; não entregável) | `GrowNear_Decisoes_Semana_14.md` |
 | **II. Apresentação do Negócio** (BMC, SWOT e ligação Entrega 1 → Entrega 2; campos a preencher pelo grupo) | `Apresentacao_Negocio/GrowNear_Apresentacao_Negocio.md` |
-| Análise dos resultados do inquérito (IC, testes, segmentos) | `Analise_Inquerito/GrowNear_Analise_Resultados.md` |
+| **IV. Estudo de Mercado** (rascunho de 14/12; a análise completa fica em anexo) | `Estudo_Mercado/GrowNear_Estudo_Mercado.md` |
+| Análise dos resultados do inquérito (IC, testes, segmentos; anexo do capítulo IV) | `Analise_Inquerito/GrowNear_Analise_Resultados.md` |
 | Cálculos da análise (`node GrowNear_Analise_Estatistica.js`) | `Analise_Inquerito/GrowNear_Analise_Estatistica.js` |
 | **Plano Organizacional** | `Plano_Organizacional/GrowNear_Plano_Organizacional.md` / `.html` |
 | Decisões D1–D16 (apoio à reunião de 12/11, não entregável) | `Plano_Organizacional/GrowNear_Decisoes_Plano_Organizacional.html` |
