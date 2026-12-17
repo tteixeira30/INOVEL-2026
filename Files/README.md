@@ -28,11 +28,12 @@ Pasta `Entrega_2_Plano_Negocio/`
 **Entrega final (mensagem da professora de 17/12):**
 - Submeter **até às 23h59 de sábado, 19/12**. **Uma só submissão por grupo.**
 - **3 ficheiros:** o relatório em **PowerPoint alargado** (capítulos I–VIII, Entrega 1 + Entrega 2), o **Excel do plano financeiro** (`Plano_Financeiro/GrowNear_Plano_Financeiro.xlsx`) e **um ficheiro com os resultados totais do tratamento de dados do inquérito** (a partir de `Analise_Inquerito/`).
-- Nomes dos ficheiros obrigatoriamente no formato `Turma_B_Grupo_1` (a nossa turma e o número do grupo).
+- Nomes dos ficheiros obrigatoriamente no formato `Turma_B_Grupo_1`: somos a **Turma A, Grupo 4** → `Turma_A_Grupo_4`.
 - **Apresentação:** no máximo **7 minutos, sem tolerância**, na **1.ª semana de janeiro** (datas a publicar). O PowerPoint da apresentação não se entrega.
 
 | O quê | Ficheiro |
 |---|---|
+| **Relatório final em PowerPoint** (o entregável; capa, índice e separadores dos capítulos I–VIII e Anexos; diapositivos novos com o layout `Conteudo` ou `So_Titulo`; um só dono de cada vez) | `GrowNear_Plano_Negocio.pptx` |
 | **Decisões e tarefas da semana 11** (página para a reunião de 26/11; não entregável) | `GrowNear_Decisoes_Semana_11.html` |
 | **I. Sumário Executivo** | `Sumario_Executivo/GrowNear_Sumario_Executivo.md` |
 | **Decisões da semana 14, com números** (tomadas a 16/12; issue #2; não entregável) | `GrowNear_Decisoes_Semana_14.md` |
