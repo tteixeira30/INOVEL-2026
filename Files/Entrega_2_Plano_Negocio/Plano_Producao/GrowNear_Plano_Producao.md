@@ -260,7 +260,7 @@ Respondem à ameaça da SWOT "Um caso de intoxicação afeta a marca". A base é
 | Queixa de saúde ou suspeita de intoxicação | Suspender os anúncios do produtor, avisar quem tem reservas do mesmo produto, devolver o dinheiro pago na app e comunicar à autoridade competente | No próprio dia |
 | Informação falsa ou revenda | Retirar o anúncio e avisar; à segunda vez, suspender a conta | 1 dia útil |
 
-**A confirmar com a DGAV ou com um jurista:**
+**A confirmar com a DGAV ou com um jurista, antes do lançamento** (decisão de 17/12: o grupo não contacta a DGAV nesta fase e o plano mantém os pontos de recolha como estão; a dúvida fica assinalada como risco):
 
 - se a entrega num ponto de recolha (café, mercearia) ainda conta como fornecimento direto, e que obrigações tem o parceiro;
 - as regras de marcação dos ovos e o registo dos produtores de fruta e legumes;
