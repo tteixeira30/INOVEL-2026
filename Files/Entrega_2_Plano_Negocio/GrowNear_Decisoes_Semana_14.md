@@ -1,6 +1,6 @@
 # GrowNear — Decisões em aberto (issue #2)
 
-> **Decidido a 16/12:** as recomendações **A** (inflação de 2 %, também na parte fixa da taxa), **B** (Operações: 1 pessoa por cada 750 produtores ou 30 contactos por dia útil) e **C** (+2 zonas por ano nos anos 6–10), e a **2.ª tranche de 650 k€ no mês 12** (§2). Decidiu-se também retirar a parte variável do CEO (D3) e usar a mensagem "viável sob condições". A §3 continua por confirmar. Falta aplicar ao Excel (#4).
+> **Decidido a 16/12:** as recomendações **A** (inflação de 2 %, também na parte fixa da taxa), **B** (Operações: 1 pessoa por cada 750 produtores ou 30 contactos por dia útil) e **C** (+2 zonas por ano nos anos 6–10), e a **2.ª tranche de 650 k€ no mês 12** (§2). Decidiu-se também retirar a parte variável do CEO (D3) e usar a mensagem "viável sob condições". A §3 continua por confirmar. **Aplicado ao Excel a 17/12** (#4); resultados na §6.
 >
 > Apoio à reunião da semana 14 (14/12). **Não entregável.** O resto do texto é o que foi à reunião: opções, números e recomendações. O que sair daqui desbloqueia o Excel (#4) e, a seguir, as #5, #6, #8, #9, #11 e #12.
 >
@@ -109,3 +109,26 @@ Com A + B + C:
 4. Regra 4: em vez de 0 ou 1 assistente, o número que o rácio pedir, menos 1 (o responsável de Operações conta). Não desce.
 5. `Fin_adicional` e `Fin_adicional_mes` com a escolha da secção 2.
 6. **Decidido a 17/12** (Plano Organizacional §13.4): na regra 3 (fase 3), trocar os ≈ 61 500 € pelo custo completo dos 3 perfis e exigir zonas novas nos 12 meses seguintes.
+
+## 6. Resultados no Excel (17/12)
+
+Os seis pontos da §5 estão no `GrowNear_Plano_Financeiro.xlsx` (no ponto 1, `Agregados_zona` = 10 517). Cenário de referência:
+
+| | Ano 1 | Ano 2 | Ano 3 | Ano 4 | Ano 5 | Ano 6 | Ano 7 | Ano 8 | Ano 9 | Ano 10 |
+|---|---|---|---|---|---|---|---|---|---|---|
+| Resultado líquido (k€) | −117 | −156 | −147 | −106 | −64 | −18 | **+9** | +32 | +47 | +76 |
+| Capital próprio (k€) | 538 | 382 | 235 | 130 | 66 | 47 | 57 | 88 | 135 | 211 |
+| Zonas | 1 | 4 | 8 | 12 | 16 | 18 | 20 | 22 | 24 | 26 |
+| Pessoas (das quais em Operações) | 5 (1) | 5 (1) | 6 (2) | 7 (3) | 8 (4) | 9 (5) | 10 (6) | 10 (6) | 11 (7) | 12 (8) |
+
+| Cenário | *Breakeven* | Acumulado 10 anos | VAL 10 anos | Financiamento em falta |
+|---|---|---|---|---|
+| Pessimista | nunca | −1 477 k€ | −911 k€ | 805 k€ |
+| **Referência** | **ano 7** | **−444 k€** | **−332 k€** | **0** |
+| Otimista | ano 6 | −81 k€ | −107 k€ | 0 |
+
+- **Critério da professora (PP32):** cumprido, com *breakeven* no ano 7.
+- **Caixa:** nunca abaixo de ≈ 48 k€ (mês 11, antes da 2.ª tranche).
+- **Porque o acumulado é −444 k€ e não os −458 k€ da §1:** ≈ 9 k€ vêm do primeiro assistente, que na simulação ainda entrava pelos limites antigos (500 / 20) e agora segue o rácio (entra no mês 28); ≈ 4 k€ vêm da regra nova da fase 3.
+- **A fase 3 não entra em 10 anos no cenário de referência.** A margem cobre os custos fixos desde o mês 89, mas no mês 120 ainda faltam ≈ 32 k€ por ano para pagar também os 3 perfis. No otimista entra no mês 81. **Decidido a 17/12: mantém-se a regra.** No Plano Organizacional, estes perfis passam a "só se a margem permitir". Contratá-los no mês 76 impedia o *breakeven* em 10 anos; no mês 100, o ano 9 voltava a dar prejuízo.
+- **Números novos nos capítulos (17/12):** Plano Financeiro (#5), Organizacional (#8), Produção (#9) e Sumário Executivo (#12). Faltam o Plano de Marketing (#6), o Estudo de Mercado (#7) e a Apresentação do Negócio (#10).

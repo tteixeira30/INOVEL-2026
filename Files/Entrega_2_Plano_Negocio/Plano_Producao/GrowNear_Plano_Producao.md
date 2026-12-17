@@ -2,7 +2,7 @@
 
 > Base: slides "The Production Plan" (Capítulo V; `Inovel.Context/Production_Plan (1).pptx`) e "The Organisational Operating Model" (P7; `Inovel.Context/INOVEL_P7_Organizational_Operating_Model_EN.pptx`). As notas do orador das duas apresentações estão vazias.
 > Liga-se ao BMC (atividades, recursos, custos), ao Plano Organizacional (`GrowNear_Plano_Organizacional.md`: funções, decisões D1–D16), à análise do inquérito (`Analise_Inquerito/GrowNear_Analise_Resultados.md`) e alimenta o Plano Financeiro (`GrowNear_Plano_Financeiro.md`).
-> Os números da §3, §4.1, §7, §8 e §9 vêm do modelo `GrowNear_Plano_Financeiro.xlsx` (cenário de referência, 10 anos), com as decisões de 18/11 e as de 20/11, tomadas depois das respostas do professor de 19/11 (PP1–PP9, folha Perguntas_Professor do Excel). **A 26/11 a professora validou este plano** (PP29: a reserva como unidade, CMVMC = 0 e os fluxogramas) e pediu Operações mais realista (PP19), crescimento nos anos 6–10 (PP20), uma estratégia de expansão (PP27) e inflação (PP17). As regras de reforço de Operações (§4.1) e de abertura de zonas (§6.1) já estão descritas; **os números da §3, §4.1, §7, §8 e §9 ainda são os do modelo de 20/11** e mudam quando o Excel tiver estas alterações (issue #4). Os valores marcados **[Pressuposto — validar com o grupo]** não vêm do repositório; as questões **Q1, Q2, …** estão no compêndio (`GrowNear_Plano_Financeiro.md`, §10).
+> Os números da §3, §4.1, §7, §8 e §9 vêm do modelo `GrowNear_Plano_Financeiro.xlsx` de 17/12 (cenário de referência, 10 anos, em euros correntes), com as decisões de 18/11, 20/11 (respostas do professor, PP1–PP9), 16/12 e 17/12. **A 26/11 a professora validou este plano** (PP29: a reserva como unidade, CMVMC = 0 e os fluxogramas) e pediu Operações mais realista (PP19), crescimento nos anos 6–10 (PP20), uma estratégia de expansão (PP27) e inflação (PP17). Tudo isto já está no modelo e neste plano: o reforço de Operações na §4.1 e a abertura de zonas na §6.1. Os valores marcados **[Pressuposto — validar com o grupo]** não vêm do repositório; as questões **Q1, Q2, …** estão no compêndio (`GrowNear_Plano_Financeiro.md`, §10).
 > Numeração do capítulo: decidida a 18/11 (Q21). No plano de negócio é o capítulo VI, "Plano Operacional (Plano de Produção)", pela numeração do Milestone 02.
 
 ## 0. O que o material pede e como se adapta à GrowNear
@@ -73,9 +73,9 @@ Atividades primárias (P7, slides 4 e 6) adaptadas a um marketplace, com o respo
 | Parâmetro | Valor | Origem |
 |---|---|---|
 | Lançamento aos compradores | Mês 7 (julho do ano 1); captação de produtores nos meses 5–6 | Decisão de 18/11 (§9) |
-| Horizonte | 10 anos (120 meses). No modelo de 20/11 os anos 6–10 não têm zonas novas, só maturação das existentes; a 26/11 a professora pediu crescimento também nesses anos (PP20): +2 zonas por ano, até 26 no ano 10 (decidido a 16/12; §6.1), ainda por pôr no modelo | PP2 (20/11); PP20 (26/11) |
-| Agregados por zona | 10 517 (Águas Santas, Maia; 2,53 pessoas por agregado). O modelo ainda usa ≈ 10 653 (26 632 residentes ÷ 2,5), a atualizar | INE, Censos 2021 (indicador 0012457), confirmado a 13/12; proposta de 18/11 (Q2) |
-| Zonas abertas | **1 / 4 / 8 / 12 / 16** nos anos 1–5; as novas abrem em abril (meses 16, 28, 40 e 52), com captação de produtores 2 meses antes | PP1; decidido a 20/11. A proposta de 18/11 era 1 / 3 / 5 / 7 / 9; a 20/11 passou a 1 / 4 / 8 / 12 / 16 para aproximar a receita dos gastos |
+| Horizonte | 10 anos (120 meses), com crescimento em todos: +2 zonas por ano nos anos 6–10, até 26 (decidido a 16/12; §6.1) | PP2 (20/11); PP20 (26/11) |
+| Agregados por zona | 10 517 (Águas Santas, Maia; 2,53 pessoas por agregado) | INE, Censos 2021 (indicador 0012457), confirmado a 13/12; proposta de 18/11 (Q2) |
+| Zonas abertas | **1 / 4 / 8 / 12 / 16** nos anos 1–5 e **18 / 20 / 22 / 24 / 26** nos anos 6–10; as novas abrem em abril (meses 16, 28, 40, 52, 64, 76, 88, 100 e 112), com captação de produtores 2 meses antes | PP1, decidido a 20/11; PP20, decidido a 16/12. A proposta de 18/11 era 1 / 3 / 5 / 7 / 9; a 20/11 passou a 1 / 4 / 8 / 12 / 16 para aproximar a receita dos gastos |
 | Quota na maturidade | 9,2 % / **15,9 %** / 45,1 % (pessimista / referência / otimista) | Análise §11.1 |
 | Conversão da intenção e desconto da frequência | **1 e 1** na referência e no otimista; 0,75 e 0,75 no pessimista | PP5; decidido a 20/11. Até 20/11 eram 0,75 e 0,75 em todos os cenários (a intenção declarada sobrestima o uso; Análise §14) |
 | Reservas declaradas por comprador e por mês | 3,44 (entusiastas) / 3,10 (núcleo) | P21; `GrowNear_Plano_Financeiro.js` |
@@ -84,26 +84,29 @@ Atividades primárias (P7, slides 4 e 6) adaptadas a um marketplace, com o respo
 | Produtores na maturidade | 1,5 % / **2 %** / 3 % dos agregados; captação 2 meses antes da abertura; maturidade aos 18 meses | **[Pressuposto sem dados]** (Q17): o inquérito só ouviu compradores. Ver §3.1 |
 | Reservas por produtor ativo no pico | 15 por mês | **[Pressuposto sem dados]** (Q17). Ver §3.1 |
 | Cancelamentos pelo produtor | 5 % (taxa devolvida) | Q15, decidida a 18/11 |
-| Gasto por encomenda / taxa por reserva | 19,40 € / 1,47 € com IVA (1,20 € sem IVA) | Análise §11.1; D16; Q4 |
+| Gasto por encomenda / taxa por reserva | 19,40 € / 1,47 € com IVA (1,20 € sem IVA), a preços do ano 1. Com inflação de 2 % ao ano: 21,00 € / 1,59 € no ano 5 e 23,18 € / 1,76 € no ano 10 | Análise §11.1; D16; Q4; PP17 |
 | GrowNear Pro | 5 € por mês (com IVA); 10 % dos produtores ativos; desde o mês 13 | PP1; decidido a 20/11. Era 5 % desde o mês 25. Preço sem base **[Pressuposto]** |
 
 **Resultado (cenário de referência):**
 
 | Ano | Zonas (fim do ano) | Compradores ativos (fim do ano) | Produtores captados (fim do ano) | Reservas no ano | Reservas por mês (com a app lançada) | Meses limitados pela oferta | Taxas sem IVA | GrowNear Pro sem IVA |
 |---|---|---|---|---|---|---|---|---|
-| 1 | 1 | 339 | 95 | 2 836 | 473 | 0 | 3 219 € | 0 € |
-| 2 | 4 | 2 541 | 604 | 41 622 | 3 468 | 0 | 47 256 € | 1 342 € |
-| 3 | 8 | 7 283 | 1 373 | 139 252 | 11 604 | 6 | 158 102 € | 3 820 € |
-| 4 | 12 | 13 550 | 2 225 | 250 128 | 20 844 | 12 | 283 986 € | 6 779 € |
-| 5 | 16 | 20 326 | 3 077 | 361 343 | 30 112 | 12 | 410 256 € | 9 792 € |
-| 6 | 16 | 25 068 | 3 409 | 436 694 | 36 391 | 12 | 495 807 € | 11 835 € |
-| 7 a 10 (cada) | 16 | 27 101 | 3 409 | 444 861 | 37 072 | 12 | 505 080 € | 12 056 € |
+| 1 | 1 | 334 | 93 | 2 799 | 467 | 0 | 3 178 € | 0 € |
+| 2 | 4 | 2 508 | 596 | 41 091 | 3 424 | 0 | 47 587 € | 1 351 € |
+| 3 | 8 | 7 190 | 1 356 | 137 476 | 11 456 | 6 | 162 392 € | 3 924 € |
+| 4 | 12 | 13 378 | 2 197 | 246 939 | 20 578 | 12 | 297 527 € | 7 102 € |
+| 5 | 16 | 20 066 | 3 038 | 356 737 | 29 728 | 12 | 438 414 € | 10 465 € |
+| 6 | 18 | 25 752 | 3 623 | 448 831 | 37 403 | 12 | 562 625 € | 13 429 € |
+| 7 | 20 | 30 100 | 4 043 | 507 761 | 42 313 | 12 | 649 226 € | 15 497 € |
+| 8 | 22 | 33 444 | 4 464 | 562 660 | 46 888 | 12 | 733 808 € | 17 515 € |
+| 9 | 24 | 36 788 | 4 885 | 617 558 | 51 463 | 12 | 821 514 € | 19 609 € |
+| 10 | 26 | 40 133 | 5 305 | 672 457 | 56 038 | 12 | 912 435 € | 21 779 € |
 
-Pessimista: 923 / 13 547 / 48 390 / 105 207 / 169 792 reservas nos anos 1–5 e 263 980 por ano nos anos 8–10; **nunca é limitado pela oferta** (a procura, com os descontos de 0,75, fica abaixo de 1,5 % de produtores × 15). Otimista: 6 070 / 74 241 / 211 431 / 375 192 / 542 014 reservas nos anos 1–5 e 667 291 por ano a partir do ano 7; **limitado pela oferta desde o ano 1** (4 meses no ano 1, 11 no ano 2, todos a partir do ano 3).
+Pessimista: 911 / 13 374 / 47 773 / 103 865 / 167 628 reservas nos anos 1–5 e 377 006 no ano 10; **nunca é limitado pela oferta** (a procura, com os descontos de 0,75, fica abaixo de 1,5 % de produtores × 15). Otimista: 5 993 / 73 295 / 208 736 / 370 409 / 535 105 reservas nos anos 1–5 e 1 008 685 no ano 10; **limitado pela oferta desde o ano 1** (4 meses no ano 1, 11 no ano 2, todos a partir do ano 3).
 
-**Diferença face às versões anteriores.** A 1.ª versão deste plano dava 16 416 / 72 230 / 170 726 reservas nos anos 1–3 (sem lançamento no mês 7, sem desconto da intenção, sem sazonalidade no volume e sem teto pela oferta). A versão de 18/11 dava 1 595 / 19 665 / 61 114 / 118 208 / 175 237 nos anos 1–5; a 20/11 passou aos valores acima. No ano 1 (uma só zona) a subida é de 1,78×, o efeito de retirar os dois descontos de 0,75 (1 ÷ 0,75²; PP5); nos anos 2–3 soma-se o efeito das zonas a mais (PP1); a partir do ano 3 a subida é travada pela oferta (§3.1).
+**Diferença face às versões anteriores.** A 1.ª versão deste plano dava 16 416 / 72 230 / 170 726 reservas nos anos 1–3 (sem lançamento no mês 7, sem sazonalidade no volume e sem teto pela oferta). A versão de 18/11, com os descontos de 0,75 e menos zonas, dava 1 595 / 19 665 / 61 114 / 118 208 / 175 237 nos anos 1–5. A de 20/11, sem descontos e com as 16 zonas, dava 2 836 / 41 622 / 139 252 / 250 128 / 361 343 e parava em 444 861 por ano a partir do ano 7. Nesta versão os anos 1–5 descem ≈ 1 % (10 517 agregados por zona, em vez de 10 653) e os anos 6–10 crescem com as zonas novas.
 
-**Compradores ativos.** A linha "Compradores ativos" do modelo é a procura potencial e não está limitada pela oferta: nos anos 7–10 há 27 101 compradores, mas a oferta só serve ≈ 14 900 (51 133 reservas no pico ÷ 3,44). Desde a correção de 20/11, o modelo só paga a aquisição dos compradores que a oferta consegue servir no pico.
+**Compradores ativos.** A linha "Compradores ativos" do modelo é a procura potencial e não está limitada pela oferta: no fim do ano 10 há 40 133 compradores, mas a oferta só serve ≈ 23 100 (79 579 reservas no pico ÷ 3,44). Desde a correção de 20/11, o modelo só paga a aquisição dos compradores que a oferta consegue servir no pico.
 
 **Sazonalidade.** Já está no volume e no perfil mensal (folha Mensal), que alimenta o orçamento de tesouraria (Plano Financeiro, §7). O lançamento em julho aproveita o pico da época.
 
@@ -111,11 +114,21 @@ Pessimista: 923 / 13 547 / 48 390 / 105 207 / 169 792 reservas nos anos 1–5 e 
 
 O inquérito mediu a procura (quota, frequência, gasto), mas **não há dados sobre a oferta**: a percentagem de agregados que serão produtores ativos (2 %) e as reservas que cada um consegue servir no pico (15 por mês) são pressupostos sem base (Análise §14; Q17). No cenário de referência, são estes dois números, e não o inquérito, que determinam as reservas a partir do ano 3.
 
-- **A oferta é o limite a partir do mês 31** (julho do ano 3) e em todos os meses a partir do ano 4. Na maturidade, a procura no pico é de 93 226 reservas por mês e a oferta de 51 133 (3 409 produtores × 15): a procura fica 82 % acima do que os produtores conseguem servir.
-- **As reservas na maturidade são produtores × 15 × 8,7** (soma da sazonalidade): 3 409 × 15 × 8,7 = 444 861 por ano. A quota de 15,9 % e a retirada dos descontos (PP5) deixam de contar a partir do ano 3; contam só nos anos 1–2.
-- **A diferença entre a referência e o otimista na maturidade é só a dos produtores**: 667 291 ÷ 444 861 = 1,5 = 3 % ÷ 2 %. A quota de 45,1 % do otimista não chega a ser usada.
-- **O resultado está no ponto crítico porque o pressuposto é 2 %.** Nos anos 8–10 o ponto crítico é de ≈ 37 234 reservas por mês, contra 37 072 previstas (Plano Financeiro, §4). Com 15 reservas no pico, isso exige ≈ 3 424 produtores (37 234 × 12 ÷ (15 × 8,7)), ou seja ≈ 2,0 % dos 170 445 agregados das 16 zonas. Abaixo de 2 %, o resultado dos anos 8–10 (hoje entre −1 400 € e +5 700 €) fica negativo.
-- **Ordem de grandeza** (estimativa linear, não corrida no modelo): cada 0,1 ponto percentual de produtores (≈ 170 produtores nas 16 zonas) vale ≈ 22 200 reservas e ≈ 15 000 € de margem de contribuição por ano na maturidade, antes do custo de adquirir os compradores a mais. Com 1,5 % (o valor do pessimista) seriam ≈ −111 000 reservas e ≈ −75 000 € de margem por ano. As 15 reservas por produtor pesam o mesmo: 12 em vez de 15 equivale a 1,6 % em vez de 2 %.
+- **A oferta é o limite a partir do mês 31** (julho do ano 3) e em todos os meses a partir do ano 4. No fim do ano 10, a procura no pico é de 138 057 reservas por mês e a oferta de 79 579 (5 305 produtores × 15): a procura fica 73 % acima do que os produtores conseguem servir.
+- **As reservas são produtores × 15 × 8,7** (soma da sazonalidade). Com as 26 zonas maduras seriam ≈ 5 469 × 15 × 8,7 ≈ 714 mil por ano; no ano 10 são 672 457, porque as últimas zonas ainda estão a crescer. A quota de 15,9 % e a retirada dos descontos (PP5) contam só nos anos 1–3.
+- **A diferença entre a referência e o otimista no ano 10 é só a dos produtores**: 1 008 685 ÷ 672 457 = 1,5 = 3 % ÷ 2 %. A quota de 45,1 % do otimista não chega a ser usada.
+- **O ano do *breakeven* depende deste pressuposto** (corrido no modelo, o resto igual):
+
+  | Produtores (% dos agregados) | *Breakeven* | Resultado do ano 10 |
+  |---|---|---|
+  | 3 % | Ano 6 | +129 k€ |
+  | **2 % (referência)** | **Ano 7** | **+76 k€** |
+  | 1,8 % | Ano 8 | +40 k€ |
+  | 1,7 % | Ano 9 | +33 k€ |
+  | 1,6 % | Ano 10 | +13 k€ |
+  | 1,5 % | Não chega em 10 anos | −2 k€ |
+
+- **As 15 reservas por produtor são ainda mais sensíveis**, porque menos reservas por produtor não reduzem a equipa de Operações, que se mede pelos produtores: com 14 o *breakeven* passa para o ano 8, com 13 para o ano 10 e com 12 não chega.
 
 **Consequência para o plano.** O risco principal do programa de vendas não é a procura, é a oferta: confirma a estratégia "oferta primeiro, zona a zona" e a SWOT ("Oferta irregular e sazonal"). Antes do plano final, o grupo deve validar os dois números com entrevistas a produtores (Q17). Na operação, mede-se com dois KPI (§8): produtores ativos por zona e reservas por produtor ativo no pico. O marco 2 (§9) só mede a captação de produtores, não as reservas que cada um serve.
 
@@ -125,35 +138,35 @@ O inquérito mediu a procura (quota, frequência, gasto), mas **não há dados s
 
 A app processa reservas sem limite prático. O que tem de crescer com as reservas é a **oferta** (produtores e pontos de recolha) e o **apoio**.
 
-| Recurso | Fórmula | Ano 1 | Ano 2 | Ano 3 | Ano 5 | Anos 7–10 | Origem do rácio |
+| Recurso | Fórmula | Ano 1 | Ano 2 | Ano 3 | Ano 5 | Ano 10 | Origem do rácio |
 |---|---|---|---|---|---|---|---|
-| Reservas a processar por mês (com a app lançada) | Programa de vendas (§3) | 473 | 3 468 | 11 604 | 30 112 | 37 072 | §3 |
-| Produtores captados (fim do ano) | Agregados × 2 % × captação da zona | 95 | 604 | 1 373 | 3 077 | 3 409 | **[Pressuposto sem dados]** (Q17; §3.1) |
-| Procura no pico ÷ oferta no pico (dezembro) | Compradores × 3,44 ÷ (produtores × 15) | 0,82 | 0,97 | 1,22 | 1,51 | 1,82 | Acima de 1, a oferta limita as reservas (§3.1) |
-| Contactos de apoio humano por dia útil (máximo do ano) | 5 % das reservas ÷ 21 dias úteis | 1,5 | 15 | 44 | 105 | 122 | **[Pressuposto]** (Q18) |
-| Pontos de recolha (fim do ano) | 3 por zona aberta | 3 | 12 | 24 | 48 | 48 | **[Pressuposto]**; 44 % preferem o ponto de recolha (Análise §7) |
-| Pessoas pagas pela empresa (fim do ano) | Regras de entrada (Plano Organizacional §13; PP4) | 5 | 6 | 6 | 6 | 9 | 5 fundadores desde o mês 1; assistente de apoio desde o mês 23; contratações da D10 no mês 76 |
-| Pessoas no apoio e na comunidade | Responsável de Operações + assistente | 1 | 2 | 2 | 2 | 2 | As contratações da D10 (programador, marketing, administrativo) não são de apoio |
+| Reservas a processar por mês (com a app lançada) | Programa de vendas (§3) | 467 | 3 424 | 11 456 | 29 728 | 56 038 | §3 |
+| Produtores captados (fim do ano) | Agregados × 2 % × captação da zona | 93 | 596 | 1 356 | 3 038 | 5 305 | **[Pressuposto sem dados]** (Q17; §3.1) |
+| Procura no pico ÷ oferta no pico (dezembro) | Compradores × 3,44 ÷ (produtores × 15) | 0,82 | 0,97 | 1,22 | 1,51 | 1,73 | Acima de 1, a oferta limita as reservas (§3.1) |
+| Contactos de apoio humano por dia útil (máximo do ano) | 5 % das reservas ÷ 21 dias úteis | 1,5 | 15 | 43 | 104 | 187 | **[Pressuposto]** (Q18) |
+| Pontos de recolha (fim do ano) | 3 por zona aberta | 3 | 12 | 24 | 48 | 78 | **[Pressuposto]**; 44 % preferem o ponto de recolha (Análise §7) |
+| Pessoas em Operações e Comunidade (fim do ano) | 1 por 750 produtores ou 30 contactos por dia útil, o que der mais; inclui o responsável | 1 | 1 | 2 | 4 | 8 | Decidido a 16/12 (PP19) |
+| Pessoas pagas pela empresa (fim do ano) | 5 fundadores + assistentes (Plano Organizacional §5.3) | 5 | 5 | 6 | 8 | 12 | As contratações da D10 (fase 3) não entram em 10 anos |
 
-**Ligação ao Plano Organizacional.** A proposta de 18/11 era uma equipa mínima de 2 pessoas pagas (CTO e Operações) desde o lançamento; a 20/11 passou a 5 fundadores pagos desde o mês 1 (PP4; validado a 26/11, PP28). Para a operação muda pouco: o apoio e a captação continuam com o responsável de Operações, ajudado a tempo parcial pelos outros fundadores e, a partir do ano 2, pelos embaixadores. O assistente de apoio e comunidade entra quando passar um destes limites: mais de 20 contactos humanos por dia útil, ou mais de 500 produtores captados (Q18, decidida a 18/11). No cenário de referência entra no **mês 23** (novembro do ano 2), pelos produtores (mais de 500 desde o mês 22; os contactos só passam 20 no mês 28). Na versão de 18/11 entrava no mês 27; com mais zonas (PP1), entra mais cedo. Pessimista: mês 27; otimista: mês 19.
+**Regra de Operações (PP19).** A professora pediu um plano **mais realista**, em vez de menos pessoas e mais lucro. No modelo de 20/11 havia só um assistente, por mais que o volume crescesse: nos anos 6–10 cada uma das 2 pessoas teria ≈ 1 700 produtores e ≈ 61 contactos por dia útil. Decisão de 16/12: a equipa passa a ter **1 pessoa por cada 750 produtores captados ou 30 contactos humanos por dia útil**, o que der mais pessoas. O responsável de Operações conta, a equipa não desce e a regra verifica-se todos os meses no modelo. Substitui os limites da Q18 (500 e 20).
 
-**A equipa de apoio não é credível face aos limites do próprio plano.** No modelo, a regra do assistente contrata **uma** pessoa e não volta a contratar, por mais que o volume cresça. Lendo os limites da Q18 como a capacidade de uma pessoa (20 contactos por dia útil; 500 produtores acompanhados):
+| | Ano 3 | Ano 5 | Ano 7 | Ano 10 |
+|---|---|---|---|---|
+| Produtores captados (fim do ano) | 1 356 | 3 038 | 4 043 | 5 305 |
+| Contactos por dia útil no pico | 43 | 104 | 142 | 187 |
+| Pessoas pedidas pelos produtores (÷ 750) | 2 | 5 | 6 | 8 |
+| Pessoas pedidas pelos contactos (÷ 30) | 2 | 4 | 5 | 7 |
+| **Pessoas em Operações no modelo (fim do ano)** | **2** | **4** (a 5.ª entra em janeiro do ano 6) | **6** | **8** |
 
-| | Ano 3 | Ano 5 | Anos 6–10 |
-|---|---|---|---|
-| Contactos por dia útil no pico | 44 | 105 | 122 |
-| Produtores captados | 1 373 | 3 077 | 3 409 |
-| Pessoas necessárias pelos contactos (÷ 20) | 3 | 6 | 7 |
-| Pessoas necessárias pelos produtores (÷ 500) | 3 | 7 | 7 |
-| Pessoas no apoio no modelo | 2 | 2 | 2 |
+- **Entradas:** meses 28, 40, 51, 61, 77, 99 e 119. Pessimista: 1.º assistente no mês 31 e 6 pessoas em Operações no ano 10; otimista: mês 23 e 11 pessoas.
+- **Quem manda são os produtores**, iguais todo o ano. Por isso os contratos sazonais de verão quase não poupam.
+- **Custo:** cada assistente custa ≈ 19 400 € por ano a preços do ano 1 (1 000 € × 14 × (1 + 23,75 % TSU + 1 % seguro) + 1 440 € de benefícios + 500 € de formação), sem *coworking*, software nem computador.
+- **Efeito no plano:** o *breakeven* chega no ano 7. Com 500 produtores por pessoa não chegava em 10 anos; com 1 000 chegava no ano 6 (Plano Financeiro, §9).
+- **O que torna o rácio possível:** FAQ, *chatbot*, regras claras na app e embaixadores que acompanham os produtores da sua zona. É um pressuposto a medir no arranque (§8, contactos por 100 reservas).
 
-- Nos anos 6–10 cada uma das 2 pessoas teria ≈ 61 contactos por dia útil no pico e ≈ 1 700 produtores, 3 vezes o limite que o próprio plano fixou. Nos meses de inverno os contactos descem para ≈ 49 por dia (3 pessoas pela regra), mas no pico precisam-se de ≈ 7.
-- **Custo** (cálculo à parte, com os salários e encargos dos Pressupostos; não corrido no modelo): cada assistente custa ≈ 19 400 € por ano (1 000 € × 14 × (1 + 23,75 % TSU + 1 % seguro) + 1 440 € de benefícios + 500 € de formação), sem *coworking* nem computador. Mais 4 a 5 assistentes a partir do ano 5 são ≈ 78 000 a 97 000 € por ano: o resultado positivo do ano 6 (+45 000 €) e o resultado ≈ 0 dos anos 7–10 passariam a negativos.
-- **Como reduzir a necessidade:** baixar a taxa de 5 % de reservas com contacto humano (FAQ, *chatbot* e regras claras na app; meta no §8); contratos sazonais de junho a setembro; dar aos embaixadores o acompanhamento dos produtores da sua zona.
+**Ligação ao Plano Organizacional.** Até ao mês 27 o apoio e a captação são do responsável de Operações, ajudado a tempo parcial pelos outros fundadores e, a partir do ano 2, pelos embaixadores. Os assistentes entram depois pela regra acima (Plano Organizacional §5.3).
 
-**Reforço de Operações (PP19, 26/11).** A professora pediu um plano **mais realista**, em vez de menos pessoas e mais lucro. Decisão de 16/12: a regra do assistente passa a **rácio**, verificado todos os meses no modelo. A equipa passa a ter **1 pessoa por cada 750 produtores captados ou 30 contactos humanos por dia útil**, o que der mais pessoas. O responsável de Operações conta e a equipa não desce. Substitui os limites da Q18 (500 e 20). Pela simulação, são 4 pessoas no ano 5 e 8 no ano 10, com 26 zonas. A FAQ, o *chatbot* e os embaixadores permitem que cada pessoa acompanhe mais produtores do que na Q18; é um pressuposto a medir no arranque. As opções comparadas e o efeito no *breakeven* estão em `GrowNear_Decisoes_Semana_14.md` (§1.B). A tabela acima só mostra a leitura da Q18 (500 produtores e 20 contactos por pessoa) e não é a regra adotada. Os contratos sazonais quase não poupam, porque quem manda é o número de produtores, igual todo o ano. Com zonas novas nos anos 6–10 (PP20), a necessidade sobe em relação à da tabela. O número de pessoas e o custo entram quando o modelo for alterado (issue #4); o organograma e o custo com pessoal mudam no Plano Organizacional (§4, §5.3, §5.4).
-
-**Estrangulamento.** A capacidade de apoio é o primeiro limite operacional. Revê-se em cada abertura de zonas (§6.1), a começar no marco 3 (mês 27; Plano Financeiro, §6), antes de abrir as zonas do ano 3. Pelos limites da Q18, no ano 3 já são precisas ≈ 3 pessoas no apoio, contra 2 no modelo de 20/11.
+**Estrangulamento.** A capacidade de apoio é o primeiro limite operacional. Revê-se em cada abertura de zonas (§6.1), a começar no marco 3 (mês 27; Plano Financeiro, §6): o primeiro assistente entra no mês seguinte, com as zonas do ano 3.
 
 ### 4.2 Stocks
 
@@ -301,26 +314,26 @@ As zonas abrem em abril, para a oferta estar madura no pico de junho a setembro.
 
 ## 7. Custo por reserva
 
-Valores do modelo (`GrowNear_Plano_Financeiro.xlsx`), com a taxa a incluir IVA (Q4, decidida a 18/11).
+Valores do modelo (`GrowNear_Plano_Financeiro.xlsx`), com a taxa a incluir IVA (Q4, decidida a 18/11). A partir do ano 2 os valores incluem inflação de 2 % ao ano (PP17).
 
 | Componente | Valor por reserva | Origem |
 |---|---|---|
-| Taxa cobrada ao comprador | 1,47 € (com IVA) | D16; Análise §11.1 |
-| Receita sem IVA, depois de 5 % de cancelamentos com devolução | 1,14 € | Q4; Q15 |
-| Comissões de pagamento (Stripe) | 0,32 € | 1,5 % + 0,25 € por cobrança (Stripe, preços para Portugal); 15,9 % pagam também o produto na app (Q10) |
-| Stripe Connect (transferências aos produtores) | 0,19 € (ano 1) → 0,16 € (ano 2) → 0,14 € (ano 4 em diante) | 2 € por produtor com transferências no mês + 0,25 % + 0,10 € por transferência (Q23) |
+| Taxa cobrada ao comprador | 1,47 € (ano 1) → 1,59 € (ano 5) → 1,76 € (ano 10), com IVA | D16; Análise §11.1; PP17 |
+| Receita sem IVA, depois de 5 % de cancelamentos com devolução | 1,14 € → 1,23 € → 1,36 € | Q4; Q15 |
+| Comissões de pagamento (Stripe) | 0,32 € → 0,34 € → 0,38 € | 1,5 % + 0,25 € por cobrança (Stripe, preços para Portugal); 15,9 % pagam também o produto na app (Q10) |
+| Stripe Connect (transferências aos produtores) | 0,19 € (ano 1) → 0,15 € (ano 3) → 0,17 € (ano 10) | 2 € por produtor com transferências no mês + 0,25 % + 0,10 € por transferência (Q23) |
 | Reembolsos suportados e nuvem | 0,03 € (0,015 + 0,010) | Q19; pressupostos |
-| **Margem de contribuição** | **0,61 € (ano 1) → 0,66 € (ano 2) → 0,68 € (ano 4 em diante)** | Modelo |
-| Gastos com pessoal por reserva | 43,42 € (ano 1) · 3,27 € (ano 2) · 1,09 € (ano 3) · 0,42 € (ano 5) · 0,50 € (anos 8–10) | Equipa (Plano Organizacional §5.4; PP4) ÷ reservas (§3) |
-| FSE fixos e de crescimento por reserva | 7,40 € (ano 1) · 1,19 € (ano 2) · 0,57 € (ano 3) · 0,31 € (ano 5) · 0,18 € (anos 8–10) | Marketing, captação de produtores, deslocações, *coworking*, contabilista, nuvem, seguros (Plano Financeiro, §3) |
-| **Custo total por reserva** (variáveis + pessoal + FSE fixos) | 1,22 € (ano 5) · 1,17 € (anos 8–10) | Contra 1,16 € de receita por reserva (taxa + GrowNear Pro, sem IVA) |
+| **Margem de contribuição** (com o GrowNear Pro) | **0,61 € (ano 1) → 0,68 € (ano 2) → 0,73 € (ano 5) → 0,81 € (ano 10)** | Modelo |
+| Gastos com pessoal por reserva | 43,98 € (ano 1) · 3,30 € (ano 2) · 1,12 € (ano 3) · 0,57 € (ano 5) · 0,45 € (ano 10) | Equipa (Plano Organizacional §5.4) ÷ reservas (§3) |
+| FSE fixos e de crescimento por reserva | 7,48 € (ano 1) · 1,21 € (ano 2) · 0,59 € (ano 3) · 0,35 € (ano 5) · 0,25 € (ano 10) | Marketing, captação de produtores, deslocações, *coworking*, contabilista, nuvem, seguros (Plano Financeiro, §3) |
+| **Custo total por reserva** (variáveis + pessoal + FSE fixos) | 1,44 € (ano 5) · 1,30 € (ano 7) · 1,28 € (ano 10) | Contra 1,26 € · 1,31 € · 1,39 € de receita por reserva (taxa + GrowNear Pro, sem IVA) |
 
-O pessoal por reserva subiu face à versão de 18/11 (15,33 € no ano 1) porque os 5 fundadores passaram a ser pagos desde o mês 1 (PP4) e o ano 1 só tem 6 meses de vendas. O custo das contratações de apoio que faltam (§4.1) não está nestes valores.
+No ano 1 o pessoal por reserva é muito alto porque os 5 fundadores são pagos desde o mês 1 (PP4) e só há 6 meses de vendas. O reforço de Operações (§4.1) já está nestes valores.
 
 **Leitura.**
-- **A parte fixa da comissão de pagamento come ≈ 22 % da receita da taxa** (0,25 € em 1,14 €), e o Connect mais 13 % a 16 %.
-- **As reservas com o produto pago na app custam mais do que rendem**: ≈ 1,5 € (ano 5) a 1,8 € (ano 1) de custo (uma cobrança de taxa + produto ≈ 0,56 €, o Connect repartido por estas reservas ≈ 0,90–1,17 €, reembolsos e nuvem) contra 1,14 € de receita. Mantêm-se por decisão de 18/11, porque são a base do reembolso garantido.
-- **O ponto crítico é de ≈ 32 600 reservas por mês no ano 5**, contra 30 112 previstas (92 %); no ano 6 as reservas ficam 22 % acima; nos anos 8–10 ficam no ponto crítico (37 072 contra ≈ 37 234; Plano Financeiro, §4). Na versão de 18/11 o ponto crítico do ano 5 era de ≈ 18 600 reservas por mês; subiu com os salários dos 5 fundadores (PP4) e com os custos de mais zonas (PP1). Como as reservas a partir do ano 3 dependem dos produtores, o ponto crítico corresponde a ≈ 2,0 % de produtores (§3.1).
+- **A parte fixa da comissão de pagamento come ≈ 22 % da receita da taxa** (0,25 € em 1,14 € no ano 1), e o Connect mais 13 % a 16 %.
+- **As reservas com o produto pago na app custam mais do que rendem**: ≈ 1,6 € (ano 5) a 1,8 € (ano 1) de custo (uma cobrança de taxa + produto ≈ 0,56–0,60 €, o Connect repartido por estas reservas ≈ 0,97–1,17 €, reembolsos e nuvem) contra 1,23 € e 1,14 € de receita. Mantêm-se por decisão de 18/11, porque são a base do reembolso garantido.
+- **O ponto crítico é de ≈ 37 300 reservas por mês no ano 5**, contra 29 728 previstas (80 %); é passado no ano 7 (42 313 contra 41 717, 101 %) e no ano 10 as reservas ficam 16 % acima (56 038 contra 48 329; Plano Financeiro, §4). Sobe todos os anos com a equipa de Operações, as deslocações e a inflação. Como as reservas a partir do ano 3 dependem dos produtores, o plano só cumpre o *breakeven* antes do ano 10 com pelo menos ≈ 1,7 % de produtores (§3.1).
 
 ## 8. Indicadores (KPI)
 
@@ -328,11 +341,11 @@ Os KPI seguem os princípios do P7 (slide 12): relevantes, definidos (fórmula, 
 
 | KPI | Dimensão | Fórmula | Unidade | Frequência | Responsável | Meta do ano 1 | Origem da meta |
 |---|---|---|---|---|---|---|---|
-| Reservas concluídas | Cliente / volume | Reservas com recolha confirmada no mês | n.º/mês | Semanal | CEO / Gerente | 473 em média de julho a dezembro; 583 em setembro (marco 1; mínimo 408) | §3; Plano Financeiro §6 |
-| Compradores ativos | Cliente | Compradores com ≥ 1 reserva nos últimos 30 dias | n.º | Mensal | Marketing e Crescimento | ≈ 340 no fim do ano 1; ≥ 356 em março do ano 2 (marco 2; previsto 508) | §3; Plano Financeiro §6 |
+| Reservas concluídas | Cliente / volume | Reservas com recolha confirmada no mês | n.º/mês | Semanal | CEO / Gerente | 467 em média de julho a dezembro; 575 em setembro (marco 1; mínimo 403) | §3; Plano Financeiro §6 |
+| Compradores ativos | Cliente | Compradores com ≥ 1 reserva nos últimos 30 dias | n.º | Mensal | Marketing e Crescimento | ≈ 334 em dezembro (marco 2; mínimo 234) | §3; Plano Financeiro §6 |
 | Compradores recorrentes | Cliente | Compradores com ≥ 2 reservas no mês ÷ compradores ativos | % | Mensal | Marketing e Crescimento | ≥ 50 % | Pressuposto; os entusiastas preveem 3,4 reservas/mês |
 | Custo por aquisição | Custo | Gasto de marketing ÷ novos compradores | €/comprador | Mensal | Marketing e Crescimento | ≤ 6 € | Plano de Marketing §6.4 (M3) |
-| Produtores ativos por zona | Oferta | Produtores com ≥ 1 anúncio ativo no mês | n.º | Semanal | Operações e Comunidade | ≈ 95 captados no fim do ano 1; ≥ 141 em março do ano 2 (marco 2; previsto 201) | §4.1 (pressuposto Q17) |
+| Produtores ativos por zona | Oferta | Produtores com ≥ 1 anúncio ativo no mês | n.º | Semanal | Operações e Comunidade | ≈ 93 captados em dezembro (marco 2; mínimo 65) | §4.1 (pressuposto Q17) |
 | Reservas por produtor ativo no pico | Oferta | Reservas do mês ÷ produtores com ≥ 1 anúncio ativo, de junho a setembro | n.º/mês | Mensal | Operações e Comunidade | ≥ 15 | §3.1 (pressuposto Q17): com os produtores, determina as reservas a partir do ano 3 |
 | Pontos de recolha ativos | Oferta | Pontos com ≥ 1 recolha no mês | n.º | Mensal | Operações e Comunidade | ≥ 3 por zona | §4.1 |
 | Taxa de recolha concluída (equivalente ao OTIF) | Cliente / serviço | Reservas recolhidas ÷ reservas confirmadas | % | Semanal | Operações e Comunidade | ≥ 95 % | Pressuposto |
@@ -347,9 +360,9 @@ Os KPI seguem os princípios do P7 (slide 12): relevantes, definidos (fórmula, 
 | % de reservas com o produto pago na app | Confiança | Reservas com produto pago na app ÷ reservas | % | Mensal | Marketing e Crescimento | > 16 % (subir) | Base: 16 % preferem pagar na app (Análise §8) |
 | Disponibilidade da app | Qualidade técnica | Tempo disponível ÷ tempo total | % | Mensal | CTO / Tecnologia | ≥ 99,5 % | Pressuposto |
 | Erros críticos | Qualidade técnica | Erros que impedem reservar ou pagar | n.º/mês | Semanal | CTO / Tecnologia | 0 por mais de 24 h | Pressuposto |
-| Custo de pagamento por reserva | Custo | (Comissões Stripe + Stripe Connect) ÷ reservas | €/reserva | Mensal | Finanças e Administração | ≤ 0,50 € no ano 1; ≤ 0,46 € no ano 5 | §7 |
-| Margem por reserva | Custo | (Taxas sem IVA − custos variáveis) ÷ reservas | €/reserva | Mensal | Finanças e Administração | ≥ 0,61 € no ano 1; ≥ 0,68 € no ano 5 | §7 (Q4 decidida) |
-| Cobertura dos custos fixos | Financeiro | Margem de contribuição dos últimos 12 meses ÷ custos fixos anualizados | % | Mensal | Finanças e Administração | Ano 5: ≈ 92 % do ponto crítico. A margem cobre os custos fixos no mês 65 (fase 2); acima de 100 % mais o custo de quem entra, abre a fase 3 (contratações da D10, mês 76) | Plano Financeiro §4; Plano Organizacional §13 |
+| Custo de pagamento por reserva | Custo | (Comissões Stripe + Stripe Connect) ÷ reservas | €/reserva | Mensal | Finanças e Administração | ≤ 0,50 € | §7 |
+| Margem por reserva | Custo | (Taxas sem IVA − custos variáveis) ÷ reservas | €/reserva | Mensal | Finanças e Administração | ≥ 0,61 € no ano 1; ≥ 0,73 € no ano 5 | §7 (Q4 decidida) |
+| Cobertura dos custos fixos | Financeiro | Margem de contribuição dos últimos 12 meses ÷ custos fixos anualizados | % | Mensal | Finanças e Administração | Ano 5: ≈ 80 % do ponto crítico. A margem cobre os custos fixos no mês 89 (fase 2). Só quando cobrir também o custo completo dos 3 perfis abre a fase 3 (contratações da D10), o que não acontece em 10 anos no cenário de referência | Plano Financeiro §4; Plano Organizacional §13 |
 | Erro da previsão | Planeamento | \|reservas reais − previstas\| ÷ previstas | % | Mensal | Marketing e Crescimento | ≤ 25 % | Pressuposto; P7, slide 7 |
 | Desvio ao orçamento | Planeamento | (Real − orçamentado) ÷ orçamentado | % | Mensal | Finanças e Administração | ± 10 % | Pressuposto |
 
@@ -376,22 +389,23 @@ O modelo assume a Lda. constituída em janeiro do ano 1 (2027) **[Pressuposto]**
 | 4–5 | Abril e maio | Termos de uso, RGPD e regras de anúncio (jurídico, mês 5); escolha da tarifa e do modelo de contas da Stripe (Q23) | Finanças e Administração; CTO |
 | 5–6 | Maio e junho | **Oferta primeiro:** sessões com a junta de freguesia de Águas Santas e cooperativas; registo assistido dos primeiros produtores; acordo com 3 pontos de recolha | Operações e Comunidade |
 | 7 | Julho | **Lançamento aos compradores** em Águas Santas; campanha de lançamento. (Na proposta de 18/11 era também o início dos salários do CTO e do responsável de Operações; a 20/11 os salários passaram ao mês 1, PP4) | Marketing e Crescimento |
-| 9 | Setembro | **Marco 1:** reservas no mês (previsto 583; mínimo 408). Se falhar: rever produto e captação antes do inverno | CEO |
+| 9 | Setembro | **Marco 1:** reservas no mês (previsto 575; mínimo 403). Se falhar: rever produto e captação antes do inverno | CEO |
+| 12 | Dezembro | **Marco 2:** compradores ativos na zona 1 (previsto 334; mínimo 234) e produtores captados na zona 1 (previsto 93; mínimo 65) → 2.ª tranche de **650 000 €** (investidor, com menos de 49 % do capital; PP14) e luz verde às zonas do ano 2. A negociação com o investidor começa depois do marco 1 | Sócios |
 | 13 | Janeiro do ano 2 | GrowNear Pro (10 % dos produtores ativos; PP1; era no mês 25); Empreende XXI: saldo de 35 % (≈ 14 100 €) | CTO; Marketing e Crescimento; Finanças e Administração |
 | 14 | Fevereiro do ano 2 | Captação de produtores nas 3 zonas do ano 2 (2 meses antes da abertura) | Operações e Comunidade |
-| 15 | Março do ano 2 | **Marco 2:** compradores ativos na zona 1 (previsto 508; mínimo 356) e produtores captados na zona 1 (previsto 201; mínimo 141) → 2.ª tranche de **455 000 €** (capital próprio: sócios ou investidor; PP8) e abertura das zonas do ano 2 | Sócios |
 | 16 | Abril do ano 2 | Abertura das zonas 2 a 4 (embaixadores a partir daqui) | Operações e Comunidade |
-| 23 | Novembro do ano 2 | Assistente de apoio e comunidade (mais de 500 produtores; §4.1) | CEO; Operações e Comunidade |
-| 27 | Março do ano 3 | **Marco 3:** reservas no mês antes de abrir as zonas do ano 3 (previsto 6 642; mínimo 4 650) → abertura das zonas 5 a 8 no mês 28. Rever aqui a capacidade de apoio (§4.1) e contratar pelo rácio da §4.1 (PP19) | Sócios |
+| 27 | Março do ano 3 | **Marco 3:** reservas no mês antes de abrir as zonas do ano 3 (previsto 6 558; mínimo 4 590) → abertura das zonas 5 a 8 no mês 28 | Sócios |
+| 28 | Abril do ano 3 | 1.º assistente de apoio e comunidade, pelo rácio da §4.1 (mais de 750 produtores). Seguem-se os dos meses 40, 51, 61, 77, 99 e 119 | CEO; Operações e Comunidade |
 | 31 | Julho do ano 3 | Primeiro mês em que a oferta limita as reservas (§3.1) | Operações e Comunidade |
 | 40 e 52 | Abril dos anos 4 e 5 | Abertura das zonas 9 a 12 e 13 a 16. O modelo não tem marco definido; proposta: aplicar o processo da §6.1 (passo Z1, ≥ 70 % do previsto na vaga anterior) | Sócios; Operações e Comunidade |
-| 64, 76, 88, 100, 112 | Abril dos anos 6–10 | **Zonas novas** (PP20, 26/11), pelo processo da §6.1; 2 por ano (decidido a 16/12), a pôr no modelo (issue #4). A do mês 76 coincide com a fase 3 | Sócios; Operações e Comunidade |
-| 65 | Maio do ano 6 | Fase 2: a margem de contribuição dos últimos 12 meses cobre os custos fixos | Finanças e Administração |
-| 76 | Abril do ano 7 | Fase 3: contratações da D10 (programador júnior, marketing júnior, técnico administrativo e financeiro); a equipa passa a 9 pessoas | CEO; sócios |
+| 64, 76, 88, 100, 112 | Abril dos anos 6–10 | **Zonas novas** (PP20), 2 por ano, de 16 para 26, pelo processo da §6.1 | Sócios; Operações e Comunidade |
+| 73–84 | Ano 7 | ***Breakeven*:** primeiro ano com resultado líquido positivo (+9 k€) | Finanças e Administração |
+| 89 | Maio do ano 8 | Fase 2: a margem de contribuição dos últimos 12 meses cobre os custos fixos anualizados | Finanças e Administração |
+| Sem data | Só se a margem permitir | Fase 3: contratações da D10 (programador júnior, marketing júnior, técnico administrativo e financeiro). No cenário de referência não entram em 10 anos; no otimista, no mês 81 (Plano Organizacional §5.3) | CEO; sócios |
 
-Os meses e valores desta tabela são os do modelo de 20/11. O reforço de Operações (PP19), as zonas dos anos 6–10 (PP20) e a inflação (PP17) vão mudar os marcos, a fase 2, a fase 3 e o número de pessoas: atualizam-se quando o Excel fechar (issue #4).
+Os meses e valores desta tabela são os do modelo de 17/12, com a inflação (PP17), o reforço de Operações (PP19) e as zonas dos anos 6–10 (PP20).
 
-Na versão de 18/11 os marcos eram: marco 1 com 328 reservas (mínimo 229); marco 2 com 267 compradores e 124 produtores; marco 3 com 2 950 reservas (mínimo 2 065), seguido das zonas 4 e 5. Subiram com a retirada dos descontos (PP5) e com as zonas a mais (PP1).
+O marco 2 estava no mês 15 (508 compradores e 201 produtores) e passou para o mês 12 com a 2.ª tranche (16/12). Mede a zona mais cedo, com menos gente, e coincide com o inverno: por isso mede pessoas (compradores e produtores), não reservas.
 
-**Pessimista e otimista.** Marco 1: 190 e 1 332 reservas; marco 2: 221 e 1 441 compradores, 151 e 302 produtores; marco 3: 2 162 e 10 866 reservas. No pessimista, a fase 2 e a fase 3 não chegam em 120 meses e o assistente entra no mês 27; no otimista, a fase 3 entra no mês 61 e o assistente no mês 19.
+**Pessimista e otimista.** Marco 1: 187 e 1 315 reservas; marco 2: 145 e 949 compradores, 70 e 140 produtores; marco 3: 2 134 e 10 727 reservas. No pessimista os marcos 1, 2 (compradores) e 3 falham, por isso o plano parava antes da 2.ª tranche. A fase 2 e a fase 3 não chegam em 120 meses; no otimista, a fase 2 chega no mês 67 e a fase 3 no mês 81.
 
