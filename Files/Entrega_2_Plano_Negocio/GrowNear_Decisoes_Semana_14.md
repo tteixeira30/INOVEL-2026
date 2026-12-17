@@ -131,4 +131,4 @@ Os seis pontos da §5 estão no `GrowNear_Plano_Financeiro.xlsx` (no ponto 1, `A
 - **Caixa:** nunca abaixo de ≈ 48 k€ (mês 11, antes da 2.ª tranche).
 - **Porque o acumulado é −444 k€ e não os −458 k€ da §1:** ≈ 9 k€ vêm do primeiro assistente, que na simulação ainda entrava pelos limites antigos (500 / 20) e agora segue o rácio (entra no mês 28); ≈ 4 k€ vêm da regra nova da fase 3.
 - **A fase 3 não entra em 10 anos no cenário de referência.** A margem cobre os custos fixos desde o mês 89, mas no mês 120 ainda faltam ≈ 32 k€ por ano para pagar também os 3 perfis. No otimista entra no mês 81. **Decidido a 17/12: mantém-se a regra.** No Plano Organizacional, estes perfis passam a "só se a margem permitir". Contratá-los no mês 76 impedia o *breakeven* em 10 anos; no mês 100, o ano 9 voltava a dar prejuízo.
-- **Falta passar os números novos aos capítulos** (issues #5, #8, #9 e #12).
+- **Números novos nos capítulos (17/12):** Plano Financeiro (#5), Organizacional (#8), Produção (#9) e Sumário Executivo (#12). Faltam o Plano de Marketing (#6), o Estudo de Mercado (#7) e a Apresentação do Negócio (#10).

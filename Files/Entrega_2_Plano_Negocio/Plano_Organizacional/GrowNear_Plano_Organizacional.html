@@ -127,23 +127,23 @@ footer{margin-top:56px;color:var(--muted);font-size:.85rem;border-top:1px solid 
   <nav aria-label="Secções">
     <a href="#organograma">Organograma</a><a href="#funcoes">Funções</a><a href="#estrategia">Da missão às iniciativas</a><a href="#fatores">Fatores do desenho</a><a href="#juridica">Forma jurídica</a><a href="#dentro-fora">Dentro e fora</a><a href="#contratacoes">Contratações</a><a href="#salarios">Salários</a><a href="#decisao">Decisão</a><a href="#pessoas">Gestão de pessoas</a><a href="#recrutamento">Recrutamento</a><a href="#retencao">Retenção</a><a href="#financeiro">Pressupostos financeiros</a><a href="#financiamento">Financiamento</a><a href="#propostas">Histórico das decisões</a><a href="#decisoes">Decisões D1–D16</a>
   </nav>
-  <div class="note"><b>Estado (14/12).</b> Esta página descreve a versão do modelo financeiro de 20/11, com as respostas do professor de 19/11: os 5 fundadores com salário desde o mês 1 (PP4, que substitui as propostas P1 e P2 de 18/11), as contratações da D10 por fases (P3), o assistente de apoio pelo volume (P4) e o financiamento por tranches com apoios públicos (P5, PP8). <b>A 26/11 a professora validou o plano</b> (PP28) e pediu Operações mais realista (PP19) e crescimento nos anos 6–10 (PP20); estas alterações ainda não estão no modelo e vão mudar o organograma, as contratações e o custo com pessoal. Números do cenário de referência, salvo indicação. Ver <a href="#propostas">Histórico das decisões</a>.</div>
+  <div class="note"><b>Estado (17/12).</b> Os números são os do modelo financeiro de 17/12 (cenário de referência, salvo indicação), com as respostas do professor de 19/11, as da professora de 26/11 e as decisões do grupo de 16/12 e 17/12. <b>A 26/11 a professora validou o plano</b> (PP28) e pediu Operações mais realista (PP19) e crescimento nos anos 6–10 (PP20): os dois pedidos já estão no organograma, nas contratações e no custo com pessoal. Ver <a href="#propostas">Histórico das decisões</a>.</div>
 
   <h2 id="organograma">Estrutura e organograma</h2>
-  <p>Estrutura <b>funcional simples</b>: o CEO no topo e quatro equipas abaixo, cada uma liderada por um fundador. Escolha o período para ver quem está em cada equipa no modelo financeiro (cenário de referência). Os colaboradores já não têm ano marcado: entram por regra (volume ou fase 3; ver Contratações). Clique no nome de uma equipa para ver a descrição da função.</p>
+  <p>Estrutura <b>funcional simples</b>: o CEO no topo e quatro equipas abaixo, cada uma liderada por um fundador. Escolha o período para ver quem está em cada equipa no modelo financeiro (cenário de referência). Os colaboradores já não têm ano marcado: entram por regra (rácio de Operações ou fase 3; ver Contratações). Clique no nome de uma equipa para ver a descrição da função.</p>
   <div class="toolbar">
     <div class="seg" role="group" aria-label="Período do organograma">
-      <button type="button" data-y="1" data-label="Meses 1–22 (ano 1 e quase todo o ano 2)" aria-pressed="false">Meses 1–22</button>
-      <button type="button" data-y="2" data-label="Meses 23–75 (fim do ano 2 ao início do ano 7)" aria-pressed="false">Meses 23–75</button>
-      <button type="button" data-y="3" data-label="Desde o mês 76 (abril do ano 7)" aria-pressed="true">Desde o mês 76</button>
+      <button type="button" data-y="1" data-label="Fim do ano 1" aria-pressed="false">Ano 1</button>
+      <button type="button" data-y="2" data-label="Fim do ano 5" aria-pressed="false">Ano 5</button>
+      <button type="button" data-y="3" data-label="Fim do ano 10" aria-pressed="true">Ano 10</button>
     </div>
     <div class="legend">
       <span><i class="dot f"></i>Fundador</span>
       <span><i class="dot c"></i>Colaborador no modelo</span>
-      <span><i class="dot v"></i>Só se o volume justificar (não orçamentado)</span>
+      <span><i class="dot v"></i>Só se a margem ou o volume permitirem (não entram no cenário de referência)</span>
       <span><i class="dot e"></i>Externo</span>
     </div>
-    <div class="total" id="total" aria-live="polite">Desde o mês 76 (abril do ano 7): 9 pessoas</div>
+    <div class="total" id="total" aria-live="polite">Fim do ano 10: 12 pessoas</div>
   </div>
   <div class="tree-wrap">
     <div class="tree">
@@ -152,23 +152,23 @@ footer{margin-top:56px;color:var(--muted);font-size:.85rem;border-top:1px solid 
           <div class="node top"><a href="#f-ceo">CEO / Gerente</a><div class="prof"><span><i class="dot f"></i>CEO</span></div><span class="hc" data-n="1,1,1">1 pessoa</span></div>
           <ul>
             <li class="first">
-              <div class="node"><a href="#f-cto">Tecnologia</a><div class="prof"><span><i class="dot f"></i>CTO</span><span data-from="3"><i class="dot c"></i>Programador júnior <small>(fase 3, mês 76)</small></span><span class="v"><i class="dot v"></i>2.º programador júnior</span></div><span class="hc" data-n="1,1,2">2 pessoas</span></div>
+              <div class="node"><a href="#f-cto">Tecnologia</a><div class="prof"><span><i class="dot f"></i>CTO</span><span class="v"><i class="dot v"></i>Programador júnior <small>(fase 3, se a margem permitir)</small></span><span class="v"><i class="dot v"></i>2.º programador júnior</span></div><span class="hc" data-n="1,1,1">1 pessoa</span></div>
             </li>
             <li>
-              <div class="node"><a href="#f-mkt">Marketing e Crescimento</a><div class="prof"><span><i class="dot f"></i>Responsável de marketing</span><span data-from="3"><i class="dot c"></i>Marketing júnior <small>(fase 3, mês 76)</small></span></div><span class="hc" data-n="1,1,2">2 pessoas</span></div>
+              <div class="node"><a href="#f-mkt">Marketing e Crescimento</a><div class="prof"><span><i class="dot f"></i>Responsável de marketing</span><span class="v"><i class="dot v"></i>Marketing júnior <small>(fase 3, se a margem permitir)</small></span></div><span class="hc" data-n="1,1,1">1 pessoa</span></div>
             </li>
             <li>
-              <div class="node"><a href="#f-ops">Operações e Comunidade</a><div class="prof"><span><i class="dot f"></i>Responsável de operações e comunidade</span><span data-from="2"><i class="dot c"></i>Assistente de apoio e comunidade <small>(volume, mês 23)</small></span><span data-from="2"><i class="dot e"></i>Embaixadores locais <small>(comissão)</small></span></div><span class="hc" data-n="1,2,2">2 pessoas</span></div>
+              <div class="node"><a href="#f-ops">Operações e Comunidade</a><div class="prof"><span><i class="dot f"></i>Responsável de operações e comunidade</span><span data-from="2"><i class="dot c"></i>Assistentes de apoio e comunidade <small>(3 no ano 5; 7 no ano 10)</small></span><span data-from="2"><i class="dot e"></i>Embaixadores locais <small>(comissão)</small></span></div><span class="hc" data-n="1,4,8">8 pessoas</span></div>
             </li>
             <li class="last">
-              <div class="node"><a href="#f-fin">Finanças e Administração</a><div class="prof"><span><i class="dot f"></i>Responsável financeiro</span><span data-from="3"><i class="dot c"></i>Técnico administrativo e financeiro <small>(fase 3, mês 76)</small></span><span><i class="dot e"></i>Contabilista certificado</span></div><span class="hc" data-n="1,1,2">2 pessoas</span></div>
+              <div class="node"><a href="#f-fin">Finanças e Administração</a><div class="prof"><span><i class="dot f"></i>Responsável financeiro</span><span class="v"><i class="dot v"></i>Técnico administrativo e financeiro <small>(fase 3, se a margem permitir)</small></span><span><i class="dot e"></i>Contabilista certificado</span></div><span class="hc" data-n="1,1,1">1 pessoa</span></div>
             </li>
           </ul>
         </li>
       </ul>
     </div>
   </div>
-  <p class="small muted">Cenário de referência: 5 pessoas no ano 1; 6 a partir do mês 23 (novembro do ano 2); 9 a partir do mês 76 (abril do ano 7). Otimista: assistente no mês 19 e fase 3 no mês 61. Pessimista: assistente no mês 27; a fase 3 não chega nos 10 anos. A 12/11 a D10 previa 7 pessoas no ano 2 e 8 no ano 3. A assembleia geral de sócios não entra no organograma: é um órgão social (ver Forma jurídica). Os embaixadores e o contabilista não são trabalhadores da empresa.</p>
+  <p class="small muted">Cenário de referência (fim do ano): 5 pessoas nos anos 1–2; 6 no ano 3; 8 no ano 5; 10 no ano 7; 12 no ano 10. A fase 3 não entra em 10 anos. Otimista: 1.º assistente no mês 23, fase 3 no mês 81, 18 pessoas no ano 10. Pessimista: 1.º assistente no mês 31, sem fase 3, 10 pessoas no ano 10. A 12/11 a D10 previa 7 pessoas no ano 2 e 8 no ano 3. A assembleia geral de sócios não entra no organograma: é um órgão social (ver Forma jurídica). Os embaixadores e o contabilista não são trabalhadores da empresa.</p>
 
   <h2 id="funcoes">Descrição de funções</h2>
   <p>As funções são conceptuais: o plano não atribui nomes. Desde o mês 1, cada um dos 5 fundadores assume uma, a tempo inteiro e com salário.</p>
@@ -238,7 +238,7 @@ footer{margin-top:56px;color:var(--muted);font-size:.85rem;border-top:1px solid 
       <tr><td>Diretrizes</td><td class="wrap muted">Que temas nos guiam?</td><td>"Oferta primeiro, zona a zona"; operação leve e automatizada; confiança como prioridade</td></tr>
       <tr><td>Objetivos</td><td class="wrap muted">Em que se concretizam?</td><td>Ano 1: lançar a app e validar o modelo numa zona. Ano 2: abrir novas zonas e lançar o GrowNear Pro (mês 13; era o ano 3 até à PP1 de 20/11). Anos 3–5: chegar às 16 zonas. Anos 6–10: continuar a abrir zonas (PP20, 26/11; 2 por ano, até 26 no ano 10)</td></tr>
       <tr><td>Indicadores</td><td class="wrap muted">Como medimos?</td><td>Produtores ativos por zona; reservas por mês; % de reservas pagas na app; nota média das avaliações; tempo de resposta; reembolsos por 100 reservas</td></tr>
-      <tr><td>Metas</td><td class="wrap muted">Que valores, quando?</td><td>Marcos de validação do plano financeiro: reservas no mês 9; compradores e produtores na zona 1 no mês 15 (marco 2, condição da 2.ª tranche); reservas no mês 27. Referência do inquérito: cenário prudente de 16 % da população-alvo da zona</td></tr>
+      <tr><td>Metas</td><td class="wrap muted">Que valores, quando?</td><td>Marcos de validação do plano financeiro: reservas no mês 9; compradores e produtores na zona 1 no mês 12 (marco 2, condição da 2.ª tranche); reservas no mês 27. Referência do inquérito: cenário prudente de 16 % da população-alvo da zona</td></tr>
       <tr><td>Iniciativas</td><td class="wrap muted">Que ações?</td><td>Sessões com produtores e juntas; "convida um vizinho"; reembolso garantido; pontos de recolha</td></tr>
       <tr><td>Avaliação</td><td class="wrap muted">Como acompanhamos?</td><td>Reunião semanal de equipa e reunião mensal de sócios, sobre os indicadores</td></tr>
     </tbody>
@@ -272,23 +272,23 @@ footer{margin-top:56px;color:var(--muted);font-size:.85rem;border-top:1px solid 
     <tbody>
       <tr><td>Desenvolver a app</td><td>Fundadores (Tecnologia)</td><td>É a competência crítica. O custo do CTO nos meses 1–4 (MVP, ≈ 9 315 €) é capitalizado como ativo intangível (PP6)</td></tr>
       <tr><td>Captar produtores</td><td>Fundadores na 1.ª zona, com juntas e cooperativas; embaixadores locais por comissão (10 € por produtor novo) nas zonas novas</td><td>O custo acompanha o crescimento</td></tr>
-      <tr><td>Apoio e moderação</td><td>Fundadores. Primeira linha automática: FAQ e <i>chatbot</i>. O assistente de apoio e comunidade entra pela regra do volume (mês 23 no cenário de referência)</td><td>A confiança é o ponto fraco (SWOT: Risco de fuga à plataforma); um serviço externo não conhece a comunidade. A equipa cresce pelo rácio decidido a 16/12</td></tr>
+      <tr><td>Apoio e moderação</td><td>Fundadores. Primeira linha automática: FAQ e <i>chatbot</i>. Os assistentes de apoio e comunidade entram pelo rácio de Operações (o 1.º no mês 28, no cenário de referência)</td><td>A confiança é o ponto fraco (SWOT: Risco de fuga à plataforma); um serviço externo não conhece a comunidade. A equipa cresce com os produtores e os contactos</td></tr>
       <tr><td>Contabilidade</td><td>Contabilista certificado externo</td><td>Obrigatório; custo fixo do BMC (200 €/mês no modelo)</td></tr>
     </tbody>
   </table></div>
 
   <h2 id="contratacoes">Plano de contratações</h2>
-  <p>Desde 18/11 (propostas P3 e P4, mantidas a 20/11), as contratações deixam de ter ano marcado e entram por regra, verificada todos os meses no modelo. O mês do modelo é o momento em que a regra se cumpre: os sócios continuam a aprovar o orçamento da vaga e a pessoa é escolhida pelo CEO e pelo líder da equipa. Antes de abrir uma vaga, a equipa tenta reorganizar as tarefas.</p>
+  <p>Desde 18/11 (P3 e P4), as contratações deixam de ter ano marcado e entram por regra, verificada todos os meses no modelo. As regras foram revistas a 16/12 (Operações) e a 17/12 (fase 3). O mês do modelo é o momento em que a regra se cumpre: os sócios continuam a aprovar o orçamento da vaga e a pessoa é escolhida pelo CEO e pelo líder da equipa. Antes de abrir uma vaga, a equipa tenta reorganizar as tarefas.</p>
   <div class="years">
     <div class="year"><div class="eyebrow">Mês 1</div><div class="big num">5 pessoas</div><p class="small">Os 5 fundadores, a tempo inteiro e com salário (PP4, 20/11).</p></div>
-    <div class="year"><div class="eyebrow" style="color:var(--soil)">Mês 23 · regra do volume</div><div class="big num">6 pessoas</div><p class="small">+1 assistente de apoio e comunidade, quando há mais de 20 contactos humanos por dia útil ou mais de 500 produtores captados. Entra pelos produtores (os contactos estavam em ≈ 15 por dia). Otimista: mês 19; pessimista: mês 27.</p></div>
-    <div class="year"><div class="eyebrow" style="color:var(--ink)">Mês 76 · fase 3</div><div class="big num">9 pessoas</div><p class="small">+ programador júnior, marketing júnior e técnico administrativo e financeiro, quando a margem dos últimos 12 meses cobre os custos fixos (fase 2, mês 65) e também o custo dos 3 (≈ 61 500 €/ano). Otimista: mês 61; pessimista: não entram em 120 meses.</p></div>
+    <div class="year"><div class="eyebrow" style="color:var(--soil)">Mês 28 ao 119 · rácio de Operações</div><div class="big num">6 → 12 pessoas</div><p class="small">+7 assistentes de apoio e comunidade (meses 28, 40, 51, 61, 77, 99 e 119): 1 pessoa em Operações por cada 750 produtores captados ou 30 contactos humanos por dia útil, o que der mais. O responsável conta e a equipa não desce. Otimista: 10 assistentes, o 1.º no mês 23; pessimista: 5, o 1.º no mês 31.</p></div>
+    <div class="year"><div class="eyebrow" style="color:var(--ink)">Fase 3 · só se a margem permitir</div><div class="big num">+3 pessoas</div><p class="small">Programador júnior, marketing júnior e técnico administrativo e financeiro. Entram quando a margem dos últimos 12 meses cobrir os custos fixos (fase 2, mês 89) e também o custo completo dos 3 (≈ 73 000 €/ano a preços do ano 1), com zonas novas nos 12 meses seguintes. No cenário de referência não entram em 10 anos; otimista: mês 81.</p></div>
   </div>
-  <p class="small"><b>Mudança decidida a 17/12, ainda fora do modelo:</b> na fase 3, a margem tem de cobrir o custo completo dos 3 perfis, e não só os ≈ 61 500 €, e tem de haver zonas novas a abrir nos 12 meses seguintes. O mês 76 pode mudar.</p>
+  <p class="small"><b>Enquanto a fase 3 não chega</b>, o trabalho destes perfis fica com os fundadores e o contabilista externo. No mês 120 faltam ≈ 32 000 € por ano de margem para as 3 contratações. A 17/12 decidiu-se manter esta regra.</p>
   <div class="note"><b>Não orçamentado:</b> 2.º programador júnior, só se o volume justificar. <b>Histórico:</b> a 12/11 a D10 previa o programador e o marketing júnior no ano 2 e o técnico no ano 3 (7 e 8 pessoas).</div>
 
   <h2 id="salarios">Salários e remuneração</h2>
-  <p>Cada perfil recebe o salário base de entrada do mercado no Porto: bruto por mês, pago 14 vezes por ano. O custo anual inclui a TSU da empresa (23,75 %).</p>
+  <p>Cada perfil recebe o salário base de entrada do mercado no Porto: bruto por mês, pago 14 vezes por ano. O custo anual inclui a TSU da empresa (23,75 %). Valores a preços do ano 1; no modelo sobem 2 % ao ano (PP17).</p>
   <div class="tw"><table class="num">
     <thead><tr><th>Perfil</th><th>Bruto/mês</th><th>Custo anual</th><th>Referência de mercado (entrada)</th><th>No modelo</th></tr></thead>
     <tbody>
@@ -297,26 +297,27 @@ footer{margin-top:56px;color:var(--muted);font-size:.85rem;border-top:1px solid 
       <tr><td>Responsável de marketing</td><td>1 300 €</td><td>≈ 22 500 €</td><td>Marketing júnior: 1 100–1 600 €; ofertas no Porto entre 1 200 e 1 500 €</td><td>Desde o mês 1</td></tr>
       <tr><td>Responsável de operações</td><td>1 200 €</td><td>≈ 20 800 €</td><td>Sem referência direta: entre o apoio ao cliente (≈ 1 000 €) e o marketing júnior</td><td>Desde o mês 1</td></tr>
       <tr><td>Responsável financeiro</td><td>1 250 €</td><td>≈ 21 650 €</td><td>Técnico de contabilidade júnior no Porto: ≈ 1 000–1 500 €</td><td>Desde o mês 1</td></tr>
-      <tr><td>Técnico adm. e financeiro</td><td>1 150 €</td><td>≈ 19 900 €</td><td>Técnico de contabilidade júnior no Porto: ≈ 1 000–1 500 €</td><td>Fase 3 (mês 76)</td></tr>
-      <tr><td>Programador júnior</td><td>1 200 €</td><td>≈ 20 800 €</td><td>Ofertas júnior no Porto: 1 500–1 600 €. O grupo fixou 1 200 € (primeiro emprego ou estágio)</td><td>Fase 3 (mês 76)</td></tr>
+      <tr><td>Técnico adm. e financeiro</td><td>1 150 €</td><td>≈ 19 900 €</td><td>Técnico de contabilidade júnior no Porto: ≈ 1 000–1 500 €</td><td>Fase 3, só se a margem permitir</td></tr>
+      <tr><td>Programador júnior</td><td>1 200 €</td><td>≈ 20 800 €</td><td>Ofertas júnior no Porto: 1 500–1 600 €. O grupo fixou 1 200 € (primeiro emprego ou estágio)</td><td>Fase 3, só se a margem permitir</td></tr>
       <tr><td>2.º programador júnior</td><td>1 200 €</td><td>≈ 20 800 €</td><td>Igual ao programador júnior</td><td class="muted">Se o volume justificar (não orçamentado)</td></tr>
-      <tr><td>Marketing júnior</td><td>1 200 €</td><td>≈ 20 800 €</td><td>Marketing júnior: 1 100–1 600 €</td><td>Fase 3 (mês 76)</td></tr>
-      <tr><td>Apoio e comunidade</td><td>1 000 €</td><td>≈ 17 300 €</td><td>Apoio ao cliente no Porto: ≈ 900–1 100 €</td><td>Volume (mês 23)</td></tr>
+      <tr><td>Marketing júnior</td><td>1 200 €</td><td>≈ 20 800 €</td><td>Marketing júnior: 1 100–1 600 €</td><td>Fase 3, só se a margem permitir</td></tr>
+      <tr><td>Apoio e comunidade</td><td>1 000 €</td><td>≈ 17 300 €</td><td>Apoio ao cliente no Porto: ≈ 900–1 100 €</td><td>Rácio de Operações (desde o mês 28)</td></tr>
     </tbody>
   </table></div>
   <h3>Custo com pessoal no modelo financeiro (cenário de referência)</h3>
   <div class="tw"><table class="num">
-    <thead><tr><th></th><th>Ano 1</th><th>Ano 2</th><th>Anos 3–6</th><th>Ano 7</th><th>Anos 8–10</th></tr></thead>
+    <thead><tr><th></th><th>Ano 1</th><th>Ano 2</th><th>Ano 3</th><th>Ano 4</th><th>Ano 5</th><th>Ano 6</th><th>Ano 7</th><th>Ano 8</th><th>Ano 9</th><th>Ano 10</th></tr></thead>
     <tbody>
-      <tr><td>Pessoas pagas (fim do ano)</td><td>5</td><td>6</td><td>6</td><td>9</td><td>9</td></tr>
-      <tr><td>Gastos com pessoal</td><td><b>123 128 €</b></td><td><b>136 062 €</b></td><td><b>152 233 €</b>/ano</td><td><b>203 099 €</b></td><td><b>220 054 €</b>/ano</td></tr>
+      <tr><td>Pessoas pagas (fim do ano)</td><td>5</td><td>5</td><td>6</td><td>7</td><td>8</td><td>9</td><td>10</td><td>10</td><td>11</td><td>12</td></tr>
+      <tr><td>das quais em Operações</td><td>1</td><td>1</td><td>2</td><td>3</td><td>4</td><td>5</td><td>6</td><td>6</td><td>7</td><td>8</td></tr>
+      <tr><td>Gastos com pessoal</td><td><b>123 128 €</b></td><td><b>135 485 €</b></td><td><b>153 336 €</b></td><td><b>176 996 €</b></td><td><b>203 291 €</b></td><td><b>232 352 €</b></td><td><b>251 568 €</b></td><td><b>264 029 €</b></td><td><b>288 256 €</b></td><td><b>301 752 €</b></td></tr>
     </tbody>
   </table></div>
   <p class="small">Inclui salários (× 14), TSU, seguro de acidentes de trabalho (1 % das remunerações), benefícios (120 € por pessoa e por mês desde o mês 13) e formação (500 € por pessoa e por ano desde o mês 13). O custo do CTO nos meses 1–4 (≈ 9 315 €) é capitalizado como ativo intangível (PP6). Os apoios ao emprego entram como subsídios à exploração (ver <a href="#financiamento">Financiamento</a>).</p>
   <div class="note"><b>Histórico.</b> A 12/11 o custo orçamentado era de ≈ 122 100 € no ano 1 (financiado por um empréstimo de ≈ 125 000 €), ≈ 163 700 € no ano 2 e ≈ 183 600 € no ano 3. A 18/11, com as propostas P1–P4, passou a 24 451 €, 52 782 € e 68 953 € (só CTO e Operações pagos, desde o mês 7). A 20/11 a PP4 substituiu as propostas P1 e P2.</div>
   <ul>
     <li><b>CEO:</b> salário base mais alto, sem parte variável. A D3 (12/11) previa um prémio ligado aos resultados, que nunca entrou no modelo; foi retirado a 16/12. O prémio ligado aos resultados para os colaboradores mantém-se.</li>
-    <li><b>Aumentos:</b> quando a receita cobrir os custos fixos durante um trimestre, com aprovação dos sócios. Não estão no modelo.</li>
+    <li><b>Aumentos:</b> quando a receita cobrir os custos fixos durante um trimestre, com aprovação dos sócios. Não estão no modelo, que só inclui a inflação de 2 % ao ano.</li>
     <li><b>Dividendos:</b> como sócios, os 5 fundadores recebem dividendos na proporção das quotas (20 % cada) quando houver lucros, depois de constituída a reserva legal e de cobertos os prejuízos acumulados.</li>
   </ul>
   <details>
@@ -383,9 +384,9 @@ footer{margin-top:56px;color:var(--muted);font-size:.85rem;border-top:1px solid 
   <h2 id="recrutamento">Recrutamento e seleção</h2>
   <p>O processo segue os slides (Cardoso, 2001).</p>
   <ol class="steps">
-    <li><div><b>Vaga e decisão de preenchimento.</b> Primeiro tenta-se redistribuir tarefas. Só se abre a vaga se a carga não couber na equipa, e só se os sócios aprovarem o orçamento. As regras do modelo (volume e fase 3) dizem quando a vaga é possível, não a abrem sozinhas.</div></li>
+    <li><div><b>Vaga e decisão de preenchimento.</b> Primeiro tenta-se redistribuir tarefas. Só se abre a vaga se a carga não couber na equipa, e só se os sócios aprovarem o orçamento. As regras do modelo (rácio de Operações e fase 3) dizem quando a vaga é possível, não a abrem sozinhas.</div></li>
     <li><div><b>Perfil da função.</b> Parte da descrição de funções.</div></li>
-    <li><div><b>Recrutamento.</b> Programador e estagiários: ISEP / P.Porto e IEFP. Marketing e finanças: P.Porto (ISCAP) e IEFP. Apoio e comunidade: IEFP e rede local. Embaixadores: juntas, cooperativas e produtores ativos na app. <b>Condição dos apoios:</b> o modelo conta com o +Emprego para os 4 colaboradores (assistente e os 3 perfis da fase 3). O candidato escolhido tem de estar inscrito no IEFP como desempregado antes da contratação, com contrato sem termo. Os recém-licenciados do ISEP ou do P.Porto inscrevem-se no IEFP antes da oferta; a vaga publica-se também no IEFP. Sem isto perde-se ≈ 8 702 € por contratação.</div></li>
+    <li><div><b>Recrutamento.</b> Programador e estagiários: ISEP / P.Porto e IEFP. Marketing e finanças: P.Porto (ISCAP) e IEFP. Apoio e comunidade: IEFP e rede local. Embaixadores: juntas, cooperativas e produtores ativos na app. <b>Condição dos apoios:</b> o modelo conta com o +Emprego para todos os assistentes (7 em 10 anos) e, se entrarem, para os 3 perfis da fase 3. O candidato escolhido tem de estar inscrito no IEFP como desempregado antes da contratação, com contrato sem termo. Os recém-licenciados do ISEP ou do P.Porto inscrevem-se no IEFP antes da oferta; a vaga publica-se também no IEFP. Sem isto perde-se ≈ 8 702 € por contratação.</div></li>
     <li><div><b>Pré-seleção</b> pelo currículo e pelo perfil.</div></li>
     <li><div><b>Seleção.</b> Entrevista com o líder da equipa e o CEO, mais uma prova prática (exercício técnico ou caso de comunidade).</div></li>
     <li><div><b>Decisão final:</b> a pessoa é escolhida pelo CEO e pelo líder da equipa.</div></li>
@@ -406,45 +407,45 @@ footer{margin-top:56px;color:var(--muted);font-size:.85rem;border-top:1px solid 
   <p class="small muted">Local de trabalho: remoto, com <i>coworking</i> nos dias presenciais (100–200 € por posto por mês; o modelo usa 100 € por pessoa). As sessões com produtores fazem-se em espaços de juntas e cooperativas.</p>
 
   <h2 id="financeiro">Pressupostos para o plano financeiro</h2>
-  <p>Valores usados no modelo (<code>Plano_Financeiro/GrowNear_Plano_Financeiro.xlsx</code>, folha Pressupostos), com as decisões de 20/11. A inflação (PP17), o reforço de Operações (PP19) e as zonas dos anos 6–10 (PP20), pedidos a 26/11, ainda não estão no modelo.</p>
+  <p>Valores usados no modelo (<code>Plano_Financeiro/GrowNear_Plano_Financeiro.xlsx</code>, folha Pressupostos), com as decisões de 20/11, 16/12 e 17/12. Valores a preços do ano 1, que sobem 2 % ao ano (PP17), salvo os gastos com pessoal, que já incluem a inflação.</p>
   <div class="tw"><table class="num">
     <thead><tr><th>Rubrica</th><th>No modelo</th><th>Origem</th></tr></thead>
     <tbody>
       <tr><td>Salários dos fundadores</td><td class="wrap">5 desde o mês 1: 7 050 €/mês × 14 + 23,75 % TSU ≈ <b>122 100 €</b>/ano</td><td>PP4 (20/11); D3</td></tr>
-      <tr><td>Assistente de apoio</td><td class="wrap">Regra do volume (&gt; 20 contactos por dia útil ou &gt; 500 produtores): mês 23</td><td>P4 (18/11)</td></tr>
-      <tr><td>Perfis da fase 3</td><td class="wrap">Programador júnior, marketing júnior, técnico adm. e financeiro (≈ 61 500 €/ano com TSU): mês 76</td><td>P3 (18/11)</td></tr>
-      <tr><td>Gastos com pessoal</td><td class="wrap">123 128 € (ano 1); 136 062 € (ano 2); 152 233 € (anos 3–6); 203 099 € (ano 7); 220 054 € (anos 8–10)</td><td>Salários</td></tr>
+      <tr><td>Assistentes de apoio</td><td class="wrap">1 pessoa em Operações por 750 produtores ou 30 contactos por dia útil: 7 assistentes, do mês 28 ao mês 119</td><td>PP19 (16/12)</td></tr>
+      <tr><td>Perfis da fase 3</td><td class="wrap">Programador júnior, marketing júnior, técnico adm. e financeiro (custo completo de ≈ 73 000 €/ano): não entram em 10 anos</td><td>P3 (18/11); 17/12</td></tr>
+      <tr><td>Gastos com pessoal</td><td class="wrap">123 128 € (ano 1); 153 336 € (ano 3); 203 291 € (ano 5); 251 568 € (ano 7); 301 752 € (ano 10)</td><td>Salários</td></tr>
       <tr><td>Seguro de acidentes</td><td class="wrap">1 % das remunerações</td><td>Pressuposto</td></tr>
-      <tr><td>Embaixadores</td><td class="wrap">10 € por produtor novo nas zonas dos anos 2–5</td><td>Pressuposto</td></tr>
+      <tr><td>Embaixadores</td><td class="wrap">10 € por produtor novo nas zonas abertas a partir do ano 2</td><td>Pressuposto</td></tr>
       <tr><td>Formação</td><td class="wrap">500 € por pessoa por ano, desde o mês 13</td><td>Retenção</td></tr>
       <tr><td>Benefícios</td><td class="wrap">120 € por pessoa por mês, desde o mês 13</td><td>Pressuposto</td></tr>
       <tr><td><i>Coworking</i></td><td class="wrap">100 € por pessoa por mês</td><td>Local de trabalho</td></tr>
       <tr><td>Constituição</td><td class="wrap">360 € + capital social de 5 000 €</td><td>Forma jurídica</td></tr>
       <tr><td>Contabilista</td><td class="wrap">200 €/mês</td><td>Pressuposto</td></tr>
-      <tr><td>Financiamento</td><td class="wrap">5 000 € + 150 000 € + 455 000 € = 610 000 €, mais apoios (ver Financiamento)</td><td>PP8 (20/11); P5</td></tr>
+      <tr><td>Financiamento</td><td class="wrap">5 000 € + 150 000 € + 650 000 € = 805 000 €, mais apoios (ver Financiamento)</td><td>PP8 (20/11); 16/12</td></tr>
       <tr><td>Taxa de serviço</td><td class="wrap">0,50 € + 5 % por reserva (≈ 1,47 € numa encomenda média de 19,40 €), IVA incluído</td><td>D16</td></tr>
     </tbody>
   </table></div>
   <p class="small muted">Histórico: a 12/11 os salários do ano 1 seriam pagos com um empréstimo de ≈ 125 000 €, e os colaboradores da D10 custariam ≈ 41 600 € no ano 2 e ≈ 61 500 € no ano 3. Os salários são de entrada no mercado do Porto (pesquisa de 12/11/2026).</p>
 
   <h2 id="financiamento">Financiamento dos salários e aumentos</h2>
-  <p>Plano de financiamento por tranches (P5 de 18/11, com os valores de 20/11; PP8). <b>A 16/12 decidiu-se que a 2.ª tranche passa a 650 000 € no mês 12</b>, de um investidor (PP14) com menos de 49 % do capital, com o marco 2 antecipado para o mês 12. O quadro tem os valores do modelo de 20/11, até o Excel mudar.</p>
+  <p>Plano de financiamento por tranches (P5 de 18/11), com os valores de 20/11 (PP8) e a 2.ª tranche de 16/12: 650 000 € no mês 12, de um investidor (PP14) com menos de 49 % do capital, com o marco 2 antecipado para o mês 12.</p>
   <div class="tw"><table>
     <thead><tr><th>Fonte</th><th>Valor</th><th>Quando</th><th>Condições</th></tr></thead>
     <tbody>
       <tr><td>Capital social</td><td class="num">5 000 €</td><td>Mês 1</td><td class="wrap">1 000 € por sócio</td></tr>
       <tr><td class="wrap">Empréstimo, <b>Linha Impulsar Portugal</b></td><td class="num"><b>150 000 €</b></td><td class="wrap">Mês 1 (pedido antes da constituição)</td><td class="wrap">Sublinha Novos Negócios: BPF + garantia mútua até 80 %, através dos bancos. 120 meses: 24 de carência + 96 de reembolso; TAN ≈ 6,1 % (exemplo do ABANCA). Exige ≥ 15 % de capitais próprios; provavelmente avales dos sócios. Linha ativa até 31/12/2028</td></tr>
-      <tr><td class="wrap"><b>2.ª tranche</b> (sócios ou investidor)</td><td class="num"><b>455 000 €</b></td><td>Mês 15</td><td class="wrap">Só se o <b>marco 2</b> for cumprido (compradores e produtores na zona 1 a ≥ 70 % do previsto). Um investidor exige 3/4 dos votos e dilui os 20 % de cada sócio</td></tr>
+      <tr><td class="wrap"><b>2.ª tranche</b> (investidor, menos de 49 %)</td><td class="num"><b>650 000 €</b></td><td>Mês 12</td><td class="wrap">Só se o <b>marco 2</b> for cumprido (compradores e produtores na zona 1 a ≥ 70 % do previsto). Entra como prestações suplementares ou prémio de emissão. O investidor exige 3/4 dos votos e dilui os 20 % de cada sócio</td></tr>
       <tr><td class="wrap"><b>Empreende XXI</b> (IEFP, fundo perdido)</td><td class="num">≈ <b>40 285 €</b></td><td class="wrap">65 % no mês 3; 35 % no mês 13</td><td class="wrap">15 × IAS × 5 promotores. Fechado desde 23/06/2023; <b>presume-se a reabertura em 2027</b> (orientação do professor, 19/11). Obriga a manter os 5 postos ≥ 2 anos</td></tr>
-      <tr><td class="wrap"><b>+Emprego</b> (IEFP, contratação)</td><td class="num">≈ <b>8 702 €</b> por colaborador</td><td class="wrap">40 % / 40 % / 20 % (1, 12 e 24 meses depois)</td><td class="wrap">Desempregado inscrito no IEFP, até 35 anos, contrato sem termo, não sócio. No modelo: o assistente (mês 23) e os 3 perfis da fase 3 (mês 76), ≈ 34 806 € no total</td></tr>
+      <tr><td class="wrap"><b>+Emprego</b> (IEFP, contratação)</td><td class="num">≈ <b>8 702 €</b> por colaborador</td><td class="wrap">40 % / 40 % / 20 % (1, 12 e 24 meses depois)</td><td class="wrap">Desempregado inscrito no IEFP, até 35 anos, contrato sem termo, não sócio. No modelo: os 7 assistentes, ≈ 54 000 € recebidos em 10 anos</td></tr>
     </tbody>
   </table></div>
-  <div class="note"><b>Total: 5 000 + 150 000 + 455 000 = 610 000 €</b>, mais ≈ 75 000 € de apoios a fundo perdido. A necessidade até ao mês 120 é de ≈ 506 000 €; a caixa mínima nos 120 meses é de ≈ 17 100 € (acima dos 15 000 € de segurança). Os salários sobem quando a receita cobrir os custos fixos durante um trimestre (não está no modelo). Os dividendos só depois de cobertos os prejuízos acumulados: no cenário de referência não há nos 10 anos (≈ −456 000 € acumulados).</div>
-  <p class="small muted">Histórico: a 12/11, empréstimo de ≈ 125 000 € para os salários do ano 1; a 18/11 (P5), 75 000 € no arranque + 310 000 € no mês 15 (390 000 €). A 20/11 a 1.ª tranche passou a 150 000 € (caixa mínima até ao marco 2, com os 5 salários desde o mês 1) e a 2.ª a 455 000 € (caixa mínima até ao mês 120).</p>
+  <div class="note"><b>Total: 5 000 + 150 000 + 650 000 = 805 000 €</b>, mais ≈ 94 000 € de apoios a fundo perdido. A necessidade até ao mês 120 é de ≈ 580 000 €; a diferença paga o empréstimo e mantém o capital próprio positivo no fim de todos os anos. A caixa mínima é de ≈ 48 400 € (mês 11, antes da 2.ª tranche), acima dos 15 000 € de segurança. Os salários sobem 2 % ao ano (inflação) e mais do que isso só quando a receita cobrir os custos fixos durante um trimestre (não está no modelo). Os dividendos só depois de cobertos os prejuízos acumulados: no cenário de referência não há nos 10 anos (≈ −444 000 € acumulados).</div>
+  <p class="small muted">Histórico: a 12/11, empréstimo de ≈ 125 000 € para os salários do ano 1; a 18/11 (P5), 75 000 € no arranque + 310 000 € no mês 15 (390 000 €). A 20/11 a 1.ª tranche passou a 150 000 € (caixa mínima até ao marco 2, com os 5 salários desde o mês 1) e a 2.ª a 455 000 € no mês 15 (caixa mínima até ao mês 120). A 16/12 a 2.ª passou a 650 000 € no mês 12, para manter também o capital próprio positivo.</p>
 
   <h2 id="propostas">Histórico das decisões: propostas de 18/11, decisões de 20/11 e validação de 26/11</h2>
   <p><b>Porque houve propostas a 18/11.</b> O modelo de então (5 anos; zonas 1 / 3 / 5 / 7 / 9) mostrava que a D3 e a D10, como decididas a 12/11, não eram financiáveis: ≈ 965 000 € de perda em 5 anos, ≈ 940 000 € de necessidade, ≈ 0,62 € de margem por reserva e ≈ 38 000 reservas por mês para pagar 9 pessoas (a previsão do ano 5 era de 14 600). O grupo propôs cinco alterações (P1–P5).</p>
-  <p><b>O que mudou.</b> A 19/11 o professor respondeu à PP4 que se deve pôr salário aos fundadores, presumindo que não têm outro rendimento. A 20/11 o modelo passou a pagar os 5 fundadores desde o mês 1. Aplicaram-se também as outras respostas: zonas 1 / 4 / 8 / 12 / 16 e GrowNear Pro desde o mês 13 (PP1), 10 anos (PP2), 9 % de taxa de atualização (PP3), app como ativo intangível (PP6), apoios e Linha Impulsar (PP8).</p>
+  <p><b>O que mudou.</b> A 19/11 o professor respondeu à PP4 que se deve pôr salário aos fundadores, presumindo que não têm outro rendimento. A 20/11 o modelo passou a pagar os 5 fundadores desde o mês 1. Aplicaram-se também as outras respostas: zonas 1 / 4 / 8 / 12 / 16 e GrowNear Pro desde o mês 13 (PP1), 10 anos (PP2), 9 % de taxa de atualização (PP3), app como ativo intangível (PP6), apoios e Linha Impulsar (PP8). Os estados e os efeitos do quadro são os do modelo de 20/11: a regra da P3 mudou a 17/12, a da P4 e a 2.ª tranche da P5 a 16/12.</p>
   <div class="tw"><table>
     <thead><tr><th>#</th><th>Proposta de 18/11</th><th>Estado a 20/11</th><th>Efeito (cenário de referência)</th></tr></thead>
     <tbody>
@@ -455,34 +456,34 @@ footer{margin-top:56px;color:var(--muted);font-size:.85rem;border-top:1px solid 
       <tr><td>P5</td><td class="wrap"><b>Financiamento por fases</b>, 2.ª tranche condicionada ao marco 2</td><td class="wrap"><b>Mantida, valores novos</b> (PP8)</td><td class="wrap">5 000 € + 150 000 € + 455 000 € = 610 000 €, mais Empreende XXI e +Emprego</td></tr>
     </tbody>
   </table></div>
-  <div class="note"><b>Resultado (referência, 20/11):</b> resultado líquido de −117 / −153 / −146 / −87 / −26 mil € nos anos 1–5, +45 mil € no ano 6 e perto de zero nos anos 7–10 (+22 / +6 / +2 / −1 mil €). Acumulado a 10 anos ≈ −456 000 €; VAL a 10 anos (9 %) ≈ −326 000 €; TIR −33 %; sem payback. Necessidade ≈ 506 000 €, coberta pelos 610 000 €. <b>Pessimista:</b> ≈ −1 089 000 € acumulados; faltam ≈ 624 000 € e a caixa fica abaixo do mínimo a partir do mês 44. <b>Otimista:</b> ≈ +206 000 €; VAL ≈ +46 000 €; TIR 12 %; payback ≈ 7,4 anos. A 18/11, com a P1 e a P2, o acumulado a 5 anos era de −310 834 € (contra −965 091 € com a equipa de 12/11).</div>
+  <div class="note"><b>Resultado atual (referência, modelo de 17/12):</b> resultado líquido de −117 / −156 / −147 / −106 / −64 / −18 mil € nos anos 1–6 e de <b>+9 / +32 / +47 / +76 mil €</b> nos anos 7–10. Acumulado a 10 anos ≈ −444 000 €; VAL a 10 anos (9 %) ≈ −332 000 €; TIR −14,7 %; sem <i>payback</i>. Necessidade ≈ 580 000 €, coberta pelos 805 000 €. <b>Pessimista:</b> ≈ −1 477 000 € acumulados; faltam ≈ 805 000 €. <b>Otimista:</b> <i>breakeven</i> no ano 6; ≈ −81 000 €; <i>payback</i> ≈ 9,5 anos. <b>Histórico:</b> no modelo de 20/11 o <i>breakeven</i> era no ano 6 (+45 mil €), com resultado perto de zero nos anos 8–10 e acumulado de ≈ −456 000 €; a 18/11, com a P1 e a P2, o acumulado a 5 anos era de −310 834 € (contra −965 091 € com a equipa de 12/11).</div>
   <h3>O que a professora disse a 26/11</h3>
   <p>Respostas às perguntas PP10–PP32 (<code>Plano_Financeiro/GrowNear_Plano_Financeiro.md</code> §11.1) que tocam neste plano:</p>
   <div class="tw"><table>
     <thead><tr><th>PP</th><th>Resposta</th><th>Efeito neste plano</th><th>Estado</th></tr></thead>
     <tbody>
       <tr><td>PP28</td><td class="wrap">O Plano Organizacional está bem: 5 fundadores com 20 % cada, salário desde o mês 1, estrutura e organograma</td><td class="wrap">As decisões de 20/11 deixam de estar "a confirmar"</td><td>Aplicado</td></tr>
-      <tr><td>PP19</td><td class="wrap">Operações deve ser <b>mais realista</b></td><td class="wrap">Mais pessoas em Operações e Comunidade: muda o organograma, as contratações e o custo com pessoal</td><td class="wrap">Decidido a 16/12: 1 pessoa em Operações por cada 750 produtores captados ou 30 contactos humanos por dia útil, o que der mais pessoas. Falta pôr no modelo (#4)</td></tr>
-      <tr><td>PP20</td><td class="wrap">Assumir que a empresa cresce sempre, também nos anos 6–10</td><td class="wrap">Zonas novas nos anos 6–10: mais Operações; dá uma razão às contratações da fase 3</td><td class="wrap">Decidido a 16/12: +2 zonas por ano. Falta pôr no modelo (#4)</td></tr>
-      <tr><td>PP17, PP32</td><td class="wrap">Incluir inflação (e TSU); breakeven antes do ano 10</td><td class="wrap">Os salários passam a subir com a inflação; muda o custo com pessoal</td><td class="wrap">Decidido a 16/12: 2 % ao ano. Falta pôr no modelo (#4)</td></tr>
+      <tr><td>PP19</td><td class="wrap">Operações deve ser <b>mais realista</b></td><td class="wrap">Mais pessoas em Operações e Comunidade: muda o organograma, as contratações e o custo com pessoal</td><td class="wrap">Decidido a 16/12: 1 pessoa em Operações por cada 750 produtores captados ou 30 contactos humanos por dia útil, o que der mais pessoas. Aplicado a 17/12: 4 no ano 5 e 8 no ano 10</td></tr>
+      <tr><td>PP20</td><td class="wrap">Assumir que a empresa cresce sempre, também nos anos 6–10</td><td class="wrap">Zonas novas nos anos 6–10: mais Operações; dá uma razão às contratações da fase 3</td><td class="wrap">Decidido a 16/12: +2 zonas por ano. Aplicado a 17/12</td></tr>
+      <tr><td>PP17, PP32</td><td class="wrap">Incluir inflação (e TSU); breakeven antes do ano 10</td><td class="wrap">Os salários passam a subir com a inflação; muda o custo com pessoal</td><td class="wrap">Decidido a 16/12: 2 % ao ano. Aplicado a 17/12; <i>breakeven</i> no ano 7</td></tr>
       <tr><td>PP15</td><td class="wrap">Manter o Empreende XXI (reabertura presumida em 2027)</td><td class="wrap">Mantém-se a obrigação dos 5 postos durante 2 anos</td><td>Aplicado</td></tr>
-      <tr><td>PP14</td><td class="wrap">A 2.ª tranche (investidor ou dívida) é decisão do grupo</td><td class="wrap">Financiamento</td><td class="wrap">Decidido a 16/12: investidor, 650 000 € no mês 12</td></tr>
+      <tr><td>PP14</td><td class="wrap">A 2.ª tranche (investidor ou dívida) é decisão do grupo</td><td class="wrap">Financiamento</td><td class="wrap">Decidido a 16/12: investidor, 650 000 € no mês 12. Aplicado a 17/12</td></tr>
     </tbody>
   </table></div>
   <h3>Riscos e pontos em aberto para o grupo</h3>
   <ul>
-    <li><b>Capacidade de Operações e Comunidade</b> (PP19; decidida a 16/12). 2 pessoas desde o mês 23 até ao fim, para ≈ 3 400 produtores e até ≈ 122 contactos de apoio por dia útil no pico (anos 6–10): ≈ 1 700 produtores e ≈ 61 contactos por dia por pessoa, além da captação, das sessões e dos 48 pontos de recolha. O próprio modelo assume ≈ 500 produtores por pessoa e 20 contactos por dia como limite para um assistente: seriam precisas ≈ 6–7 pessoas no pico, cujo custo não está no modelo. <b>Decisão de 16/12:</b> 1 pessoa em Operações por cada 750 produtores captados ou 30 contactos humanos por dia útil, o que der mais pessoas (pela simulação, 4 pessoas no ano 5 e 8 no ano 10).</li>
-    <li><b>A regra da fase 3.</b> Mede se a empresa pode pagar, não se precisa: nos anos 6–10 não há zonas novas e os 3 perfis não trazem receita no modelo. O lucro do ano 6 (+45 000 €) desaparece (≈ 0 nos anos 8–10). No mês 76 a margem dos últimos 12 meses (≈ 299 700 €) passa a ficar abaixo dos custos fixos anualizados com as novas pessoas (≈ 303 700 €), porque o custo real das contratações é maior do que os 61 500 € da regra. <b>Regra nova, decidida a 17/12:</b>
+    <li><b>Capacidade de Operações e Comunidade</b> (PP19; resolvido a 16/12). No modelo de 20/11 havia 2 pessoas para ≈ 3 400 produtores e até ≈ 122 contactos por dia útil. Com o rácio são 8 pessoas no ano 10, para 5 305 produtores e até ≈ 187 contactos: ≈ 660 produtores e ≈ 23 contactos por pessoa. <b>O risco que fica</b> é o próprio rácio, que é um pressuposto: com 500 produtores por pessoa, o <i>breakeven</i> não chega em 10 anos. Mede-se no arranque.</li>
+    <li><b>A regra da fase 3</b> (decidida a 17/12; mantida depois de ver os números). A regra antiga só comparava a margem com os salários dos 3 perfis: no modelo de 20/11 entravam no mês 76 e o lucro desaparecia. A regra nova exige duas condições:
       <ul>
-        <li>As contratações da fase 3 passam a exigir duas condições. (1) <b>Pode pagar:</b> a margem dos últimos 12 meses cobre os custos fixos mais o <b>custo completo</b> dos 3 perfis (salários, TSU, benefícios, formação, <i>coworking</i>, software e computador), e não só os 61 500 €. (2) <b>Precisa:</b> há zonas novas a abrir nos 12 meses seguintes.</li>
-        <li><i>Efeito:</i> com +2 zonas por ano nos anos 6–10 (decidido a 16/12), a condição 2 cumpre-se sempre e só trava as contratações se a expansão parar. O que pode adiar o mês 76 é a condição 1. Evita que a empresa deixe de cobrir os custos fixos no mês em que contrata.</li>
-        <li><i>Porque não trocar os perfis por Operações:</i> o reforço de Operações já entra pelo rácio de 16/12.</li>
-        <li>Falta pôr no modelo (issue #4); até lá, o mês 76 e os quadros são os da regra anterior.</li>
+        <li><b>pode pagar:</b> a margem dos últimos 12 meses cobre os custos fixos mais o custo completo dos 3 perfis (salários, TSU, seguro, benefícios, formação, <i>coworking</i>, software e computador);</li>
+        <li><b>precisa:</b> há zonas novas a abrir nos 12 meses seguintes.</li>
+        <li><i>Efeito no modelo:</i> no cenário de referência não entra em 10 anos. No mês 120 a margem é de ≈ 544 000 € e eram precisos ≈ 576 000 €. No otimista entra no mês 81.</li>
+        <li><i>Consequência:</i> Tecnologia, Marketing e Finanças ficam 10 anos com uma pessoa cada, com 26 zonas abertas. É um risco de sobrecarga e de dependência do CTO. Se aparecer, os sócios podem antecipar um dos perfis, sabendo que adia o <i>breakeven</i>.</li>
       </ul></li>
     <li><b>Empreende XXI</b> fechado desde 23/06/2023: se não reabrir em 2027, faltam ≈ 40 285 € no arranque. Obriga a manter os 5 postos ≥ 2 anos, com os 5 promotores inscritos no IEFP à data da candidatura e com pelo menos 51 % do capital.</li>
     <li><b>+Emprego</b> exige desempregados inscritos no IEFP: sem isso perdem-se ≈ 8 702 € por contratação.</li>
     <li><b>Linha Impulsar</b> exige ≥ 15 % de capitais próprios; com 5 000 € de capital (≈ 3 % dos 155 000 € do arranque) o banco deve pedir mais capital ou avales dos sócios.</li>
-    <li><b>2.ª tranche de 650 000 € no mês 12</b> (decisão de 16/12; no modelo de 20/11 eram 455 000 € no mês 15): na prática exige um investidor, com menos de 49 % do capital, que dilui os 20 % de cada sócio e precisa de 3/4 dos votos.</li>
+    <li><b>2.ª tranche de 650 000 € no mês 12</b> (decisão de 16/12; eram 455 000 € no mês 15): na prática exige um investidor, com menos de 49 % do capital, que dilui os 20 % de cada sócio e precisa de 3/4 dos votos.</li>
   </ul>
   <h2 id="decisoes">Decisões do grupo (D1–D16)</h2>
   <p>Decisões tomadas na reunião de 12/11/2026 e revistas na mesma semana. São a base de todas as secções acima.</p>
@@ -498,7 +499,7 @@ footer{margin-top:56px;color:var(--muted);font-size:.85rem;border-top:1px solid 
       <tr><td>D7</td><td class="wrap">Captação de produtores</td><td>Por fases: fundadores, depois embaixadores locais</td></tr>
       <tr><td>D8</td><td class="wrap">Apoio ao cliente e moderação</td><td>Fundadores no ano 1, com FAQ e <i>chatbot</i> de respostas; contratação só quando o volume o justificar</td></tr>
       <tr><td>D9</td><td class="wrap">Decisão</td><td>Gerente (CEO) + decisões estratégicas por maioria dos sócios</td></tr>
-      <tr><td>D10</td><td class="wrap">Contratações (anos 1–3)</td><td>Ano 1: só os fundadores. Ano 2: + programador júnior e + marketing júnior. Ano 3: + técnico administrativo e financeiro. Um 2.º programador júnior e um assistente de apoio e comunidade só se o volume o justificar, a partir do ano 2 (não orçamentados). Os sócios aprovam o orçamento de cada contratação; a pessoa é escolhida pelo CEO e pelo líder da equipa. <b>Proposta de 18/11, mantida a 20/11: P3, P4</b> (as contratações deixam de ter ano marcado)</td></tr>
+      <tr><td>D10</td><td class="wrap">Contratações (anos 1–3)</td><td>Ano 1: só os fundadores. Ano 2: + programador júnior e + marketing júnior. Ano 3: + técnico administrativo e financeiro. Um 2.º programador júnior e um assistente de apoio e comunidade só se o volume o justificar, a partir do ano 2 (não orçamentados). Os sócios aprovam o orçamento de cada contratação; a pessoa é escolhida pelo CEO e pelo líder da equipa. <b>Alterado a 18/11 (P3, P4), a 16/12 e a 17/12</b>: as contratações deixam de ter ano marcado; os assistentes entram pelo rácio de Operações e os outros perfis só se a margem permitir</td></tr>
       <tr><td>D11</td><td class="wrap">Gestão de pessoas</td><td>Modelo Soft, com objetivos claros</td></tr>
       <tr><td>D12</td><td class="wrap">Recrutamento e seleção</td><td>Interno primeiro; ISEP / P.Porto; IEFP; rede local; entrevista + prova prática + período experimental</td></tr>
       <tr><td>D13</td><td class="wrap">Retenção</td><td>Prémio ligado aos resultados (sem cedência de quotas); horário flexível e remoto; formação; benefícios; cultura e missão</td></tr>
@@ -508,7 +509,7 @@ footer{margin-top:56px;color:var(--muted);font-size:.85rem;border-top:1px solid 
     </tbody>
   </table></div>
 
-  <footer>GrowNear · "Do quintal para a mesa do vizinho" · Plano Organizacional com base nas decisões do grupo de 12/11/2026, revisto a 20/11/2026 com as respostas do professor e validado pela professora a 26/11/2026 (PP28); atualizado a 14/12/2026</footer>
+  <footer>GrowNear · "Do quintal para a mesa do vizinho" · Plano Organizacional com base nas decisões do grupo de 12/11/2026, revisto a 20/11/2026 com as respostas do professor e validado pela professora a 26/11/2026 (PP28); atualizado a 17/12/2026 com o modelo financeiro novo</footer>
 </main>
 <script>
 (function(){
