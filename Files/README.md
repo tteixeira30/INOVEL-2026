@@ -19,7 +19,7 @@ Pasta `Entrega_1_Ideia_Estudo_Mercado/`
 | Script do Google Forms | `Estudo_Mercado/GrowNear_Inquerito_Forms.gs` |
 | Respostas em bruto (114) | `Estudo_Mercado/GrowNear_Inquerito_Respostas.csv` / `.xlsx` |
 
-O BMC, a proposta de valor, o relatório e os objetivos foram revistos depois de 19/10 (feedback de 05/11). A versão entregue está no histórico do git (commit `879e5c3`, 19/10).
+O BMC, a proposta de valor, o relatório e os objetivos foram revistos depois de 19/10 (feedback de 05/11; a 14/12, o valor da taxa e as formas de pagamento). A versão entregue está no histórico do git (commit `879e5c3`, 19/10).
 
 ## Entrega 2 — Plano de negócio (depois de 19/10)
 
@@ -29,7 +29,8 @@ Pasta `Entrega_2_Plano_Negocio/`
 |---|---|
 | **Decisões e tarefas da semana 11** (página para a reunião de 26/11; não entregável) | `GrowNear_Decisoes_Semana_11.html` |
 | **I. Sumário Executivo** (rascunho) | `Sumario_Executivo/GrowNear_Sumario_Executivo.md` |
-| **II. Apresentação do Negócio** (rascunho; campos a preencher pelo grupo) | `Apresentacao_Negocio/GrowNear_Apresentacao_Negocio.md` |
+| **Decisões da semana 14, com números** (tomadas a 16/12; issue #2; não entregável) | `GrowNear_Decisoes_Semana_14.md` |
+| **II. Apresentação do Negócio** (BMC, SWOT e ligação Entrega 1 → Entrega 2; campos a preencher pelo grupo) | `Apresentacao_Negocio/GrowNear_Apresentacao_Negocio.md` |
 | **IV. Estudo de Mercado** (rascunho de 14/12; a análise completa fica em anexo) | `Estudo_Mercado/GrowNear_Estudo_Mercado.md` |
 | Análise dos resultados do inquérito (IC, testes, segmentos; anexo do capítulo IV) | `Analise_Inquerito/GrowNear_Analise_Resultados.md` |
 | Cálculos da análise (`node GrowNear_Analise_Estatistica.js`) | `Analise_Inquerito/GrowNear_Analise_Estatistica.js` |
