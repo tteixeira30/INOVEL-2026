@@ -396,8 +396,8 @@ Estado a 14/12. As questões decididas ficam com a decisão; as abertas mantêm 
 | Q2 | Zona de lançamento | Proposta: Águas Santas (Maia), 10 517 agregados (INE, Censos 2021, confirmado a 13/12; Plano de Marketing, M1 e §5.3) |
 | Q4 | A taxa inclui IVA? | Sim: o comprador paga 1,47 €; a GrowNear recebe 1,20 € |
 | Q10 | Custo dos pagamentos | Fica com a GrowNear. Tarifa Stripe confirmada: 1,5 % + 0,25 € nos cartões e [no MB WAY](https://stripe.com/pt-pt/pricing/local-payment-methods) (confirmado a 16/12). O Connect acrescenta ≈ 0,14–0,19 € por reserva |
-| Q11 | Tesouraria | Perfil sazonal no modelo; transferência ao produtor depois da recolha confirmada, quinzenal |
-| Q15 | Taxa em cancelamentos | Devolvida se o produtor cancelar (5 % das reservas no modelo); retida se o comprador não recolher |
+| Q11 | Tesouraria | Perfil sazonal no modelo; transferência ao produtor depois da recolha confirmada, quinzenal. Exceção (17/12): se o comprador não recolher, 48 h depois do fim da janela |
+| Q15 | Taxa em cancelamentos | Devolvida se o produtor cancelar (5 % das reservas no modelo); retida se o comprador cancelar ou não recolher. Produto pago na app (17/12): devolvido se falhar o produtor ou se o comprador cancelar até 24 h antes da janela; senão, vai para o produtor (Plano de Produção §5.3). O custo destas devoluções não está no modelo |
 | Q16 | Pagamento num ponto de recolha | Na app ou por MB WAY direto ao produtor; o parceiro não recebe dinheiro |
 | Q18 | Critério para o assistente de apoio | Mais de 20 contactos humanos por dia útil, ou mais de 500 produtores captados. Com as zonas de 20/11, entra no mês 23 no cenário de referência (era o mês 27). **Substituído a 16/12 pelo rácio da Q28** |
 | Q19 | Custo do reembolso | A GrowNear reembolsa e desconta ao produtor quando a falha é dele; suporta 25 % dos casos (pressuposto) |
