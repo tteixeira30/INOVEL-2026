@@ -1,6 +1,6 @@
 # GrowNear — Apresentação do Negócio
 
-> Capítulo II do Milestone 02 (10 % da nota). **Versão de 14/12** (a de 26/11 revista): parte do Milestone 01 (relatório, missão, proposta de valor, BMC, SWOT) com o feedback de 05/11, as decisões posteriores e as respostas da professora de 26/11. O enunciado (slides da UC, Milestone 01) pede: os empreendedores, a empresa e a ideia; as motivações do projeto; o estado atual; as atividades a desenvolver; os objetivos pessoais e empresariais; as parcerias previstas. O que só o grupo pode escrever está marcado **[a preencher pelo grupo]**; os números marcados **[#4]** são os do modelo de 20/11 e mudam quando o Excel fechar. A ligação entre a Entrega 1 e a Entrega 2 (PP9) está na §11.
+> Capítulo II do Milestone 02 (10 % da nota). **Versão de 18/12** (a de 14/12 com os números do modelo de 17/12): parte do Milestone 01 (relatório, missão, proposta de valor, BMC, SWOT) com o feedback de 05/11, as decisões posteriores e as respostas da professora de 26/11. O enunciado (slides da UC, Milestone 01) pede: os empreendedores, a empresa e a ideia; as motivações do projeto; o estado atual; as atividades a desenvolver; os objetivos pessoais e empresariais; as parcerias previstas. O que só o grupo pode escrever está marcado **[a preencher pelo grupo]**. Os números são os do modelo de 17/12 (decisões de 16/12; #4), os mesmos do PowerPoint-relatório (diapositivos 9 a 17), que é o que se entrega. A ligação entre a Entrega 1 e a Entrega 2 (PP9) está na §11.
 
 ## 1. A ideia
 
@@ -95,7 +95,7 @@ Pontos fortes da equipa: competência técnica para fazer a app dentro de casa (
 |---|---|
 | Denominação | GrowNear, Lda. (a confirmar a disponibilidade da firma no Registo Nacional de Pessoas Coletivas) |
 | Forma jurídica | Sociedade por quotas, 5 sócios a 20 % (D1, D2) |
-| Capital social | 5 000 € no modelo **[depende de decisão: Q6]** |
+| Capital social | 5 000 € (Q6, decidida a 16/12). A 2.ª tranche (650 k€ no mês 12) entra como prestações suplementares ou prémio de emissão, não como capital social: assim a medida do art. 35.º do CSC resulta (Plano Financeiro §5) |
 | Gerência | Um gerente (o CEO); decisões estratégicas por maioria dos sócios; alterações ao contrato de sociedade por 3/4 dos votos |
 | Atividade (CAE) | 63120 — Portais *web* (a confirmar com o contabilista; alternativa: 47910, comércio a retalho por correspondência ou *Internet*, menos adequada porque a GrowNear não vende produtos) |
 | Sede e local de trabalho | Remoto, com *coworking* quando preciso (D14); sede proposta na Maia, junto à zona de lançamento |
@@ -116,8 +116,8 @@ Pontos fortes da equipa: competência técnica para fazer a app dentro de casa (
 1. **Meses 1–4:** desenvolver o MVP (mapa, anúncios, reservas, taxa na app, pagamento opcional do produto, avaliações).
 2. **Meses 5–6:** captar produtores e 3 pontos de recolha na zona 1 (Águas Santas).
 3. **Mês 7 (julho de 2027):** lançar a app aos compradores, no pico da época.
-4. **Mês 9 (marco 1):** pelo menos 408 reservas no mês **[#4]**.
-5. **Mês 15 (marco 2):** pelo menos 356 compradores ativos e 141 produtores **[#4]**; decidir a 2.ª tranche e abrir as zonas 2–4.
+4. **Mês 9 (marco 1):** pelo menos 403 reservas no mês (previstas 575).
+5. **Mês 12 (marco 2):** pelo menos 234 compradores ativos e 65 produtores na zona 1 (previstos 334 e 93); decidir a 2.ª tranche (650 k€) e abrir as zonas 2–4. Antecipado do mês 15 a 16/12.
 6. **Mês 13 em diante:** GrowNear Pro para produtores.
 7. **Anos 3–5:** expansão a 16 zonas nos concelhos vizinhos (Maia, Gondomar, Valongo, Matosinhos).
 8. **Anos 6–10:** continuar a abrir zonas, incluindo o Porto e Vila Nova de Gaia (PP20; 2 por ano, de 16 para 26; decidido a 16/12).
@@ -130,8 +130,9 @@ Calendário detalhado: Plano de Produção §9.
 - ano 1: lançar e validar o modelo numa zona;
 - ano 2: abrir novas zonas e lançar o GrowNear Pro;
 - anos 3–5: 16 zonas;
-- ano 6: primeiro ano com lucro (cenário de referência) **[#4]**;
-- anos 6–10: crescer todos os anos, com zonas novas.
+- anos 6–10: crescer todos os anos, com 2 zonas novas por ano (26 no ano 10);
+- ano 7: primeiro ano com lucro (*breakeven*; cenário de referência);
+- ano 10: ≈ 672 mil reservas e 934 k€ de vendas.
 
 **Pessoais:** **[a preencher pelo grupo: por exemplo, criar emprego próprio na área de formação, ganhar experiência de gestão, impacto local]**
 
@@ -153,7 +154,7 @@ O inquérito da Entrega 1 (114 respostas, 113 válidas, outubro de 2026) é a ba
 
 | # | O que perguntámos (P1) | O que responderam | O que decidimos (P2) | Onde |
 |---|---|---|---|---|
-| 1 | Aceitaria pagar 1,00 € de taxa numa encomenda de 10 €? (P14) | **64 % aceitam** (IC: 55 % a 73 %; H6 confirmada) | Preço: 0,50 € + 5 %, IVA incluído, o valor testado | Marketing §5.2; Financeiro §1.3 |
+| 1 | Aceitaria pagar 1,00 € de taxa numa encomenda de 10 €? (P14) | **64 % aceitam** (IC: 55 % a 73 %; H6 confirmada) | Preço: 0,50 € + 5 %, IVA incluído, o valor testado. **Ressalva:** a P14 apresentou a taxa com reembolso garantido; no modelo, o reembolso garantido só existe nas compras pagas na app (linha 4), por isso a aceitação real pode ficar abaixo dos 64 % e mede-se no marco 1 | Marketing §5.2; Financeiro §1.3 |
 | 2 | Quanto gastaria por encomenda? (P12) | **19,40 €** em média (IC: 17,63 € a 21,17 €) | Taxa média de 1,47 € por reserva: base de toda a receita | Financeiro §4 |
 | 3 | Que valor mínimo aceitaria? (P16) | 86 % aceitam 5 € | Valor mínimo de 5 € por reserva | Marketing §5.2 |
 | 4 | Sente-se seguro a pagar antecipadamente na app? Como prefere pagar? (P15, P13) | **54 % não se sentem seguros**; 52 % preferem pagar na recolha e 16 % na app | O produto paga-se na app ou na recolha; reembolso garantido nas compras pagas na app; avaliações. O modelo assume 15,9 % de produtos pagos na app | Marketing §5.1; Financeiro §4 |
