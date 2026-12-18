@@ -33,11 +33,11 @@ Pasta `Entrega_2_Plano_Negocio/`
 
 | O quê | Ficheiro |
 |---|---|
-| **Relatório final em PowerPoint** (o entregável; capa, índice e separadores dos capítulos I–VIII e Anexos; capítulos I, II, IV, V, VI, VII e Anexos já preenchidos, faltam III e VIII; no II há campos "[a preencher pelo grupo]"; diapositivos novos com o layout `Conteudo` ou `So_Titulo`; um só dono de cada vez) | `GrowNear_Plano_Negocio.pptx` |
+| **Relatório final em PowerPoint** (o entregável; capa, índice e separadores dos capítulos I–VIII e Anexos; capítulos I, II, IV, V, VI, VII e Anexos já preenchidos, faltam III e VIII; diapositivos novos com o layout `Conteudo` ou `So_Titulo`; um só dono de cada vez) | `GrowNear_Plano_Negocio.pptx` |
 | **Decisões e tarefas da semana 11** (página para a reunião de 26/11; não entregável) | `GrowNear_Decisoes_Semana_11.html` |
 | **I. Sumário Executivo** | `Sumario_Executivo/GrowNear_Sumario_Executivo.md` |
 | **Decisões da semana 14, com números** (tomadas a 16/12; issue #2; não entregável) | `GrowNear_Decisoes_Semana_14.md` |
-| **II. Apresentação do Negócio** (BMC, SWOT e ligação Entrega 1 → Entrega 2; campos a preencher pelo grupo) | `Apresentacao_Negocio/GrowNear_Apresentacao_Negocio.md` |
+| **II. Apresentação do Negócio** (BMC, SWOT e ligação Entrega 1 → Entrega 2; fundadores e motivações) | `Apresentacao_Negocio/GrowNear_Apresentacao_Negocio.md` |
 | **IV. Estudo de Mercado** (versão final de 18/12; já está no PowerPoint; a análise completa fica em anexo) | `Estudo_Mercado/GrowNear_Estudo_Mercado.md` |
 | **Resultados totais do tratamento de dados do inquérito** (3.º ficheiro da entrega; gera-se com `node GrowNear_Resultados_Inquerito.js`) | `Analise_Inquerito/GrowNear_Resultados_Inquerito.pdf` / `.js` |
 | Análise dos resultados do inquérito (IC, testes, segmentos; anexo do capítulo IV) | `Analise_Inquerito/GrowNear_Analise_Resultados.md` |
