@@ -1,6 +1,6 @@
 # GrowNear — Decisões em aberto (issue #2)
 
-> **Decidido a 16/12:** as recomendações **A** (inflação de 2 %, também na parte fixa da taxa), **B** (Operações: 1 pessoa por cada 750 produtores ou 30 contactos por dia útil) e **C** (+2 zonas por ano nos anos 6–10), e a **2.ª tranche de 650 k€ no mês 12** (§2). Decidiu-se também retirar a parte variável do CEO (D3) e usar a mensagem "viável sob condições". A §3 continua por confirmar. **Aplicado ao Excel a 17/12** (#4); resultados na §6.
+> **Decidido a 16/12:** as recomendações **A** (inflação de 2 %, também na parte fixa da taxa), **B** (Operações: 1 pessoa por cada 750 produtores ou 30 contactos por dia útil) e **C** (+2 zonas por ano nos anos 6–10), e a **2.ª tranche de 650 k€ no mês 12** (§2). Decidiu-se também retirar a parte variável do CEO (D3) e usar a mensagem "viável sob condições". A §3 fica aprovada se ninguém se opuser até ao fim de 18/12 (ver §3). **Aplicado ao Excel a 17/12** (#4); resultados na §6.
 >
 > Apoio à reunião da semana 14 (14/12). **Não entregável.** O resto do texto é o que foi à reunião: opções, números e recomendações. O que sair daqui desbloqueia o Excel (#4) e, a seguir, as #5, #6, #8, #9, #11 e #12.
 >
@@ -79,6 +79,8 @@ Com A + B + C:
 **O que dizer se perguntarem pelo risco:** com A + B + C, o cenário pessimista nunca chega ao *breakeven* (acumulado de ≈ −1 485 k€). O otimista chega no ano 6, com acumulado de ≈ −102 k€. O plano só avança para a 2.ª tranche se o marco 2 for cumprido.
 
 ## 3. Confirmar (sim ou não)
+
+> **Estado a 18/12:** o Tiago confirmou as recomendações dos 5 pontos que estavam em aberto na #2 (M1, PP27, PP21, Q7 / PP16 e M3). Pela proposta do Luís de 17/12, ficam **aprovados tal como recomendados se ninguém se opuser até ao fim do dia 18/12**. Os pontos M7, Q20 e Q9 / Q17 seguem como está escrito na tabela.
 
 | Ponto | Recomendação |
 |---|---|
