@@ -2,6 +2,8 @@
 // Lê GrowNear_Inquerito_Respostas.csv e imprime em Markdown os números usados em
 // GrowNear_Analise_Resultados.md, §11. Uso: node GrowNear_Analise_Estatistica.js
 // Sem dependências (não há Python neste PC). Nível de confiança 95 %, α = 5 %.
+// Os dados, as funções e as definições dos grupos são exportados (module.exports, no fim)
+// para GrowNear_Resultados_Inquerito.js, que gera o PDF com os resultados completos.
 
 const fs = require('fs');
 const path = require('path');
@@ -302,6 +304,26 @@ const idade3 = r => ['18 a 24', '25 a 34'].includes(r[C.P23]) ? '18–34' : ['35
 const pagar3 = r => r[C.P13].startsWith('Na app') ? 'Na app' : r[C.P13].startsWith('Ao produtor') ? 'Na recolha' : 'Indiferente';
 const papel3 = r => r[C.P29].startsWith('Sou') ? 'Principal' : r[C.P29].startsWith('Partilho') ? 'Partilha' : 'Não faz';
 const zona3 = r => r[C.P26].split(' ')[0];
+const recolha4 = r => r[C.P10].startsWith('Num ponto') ? 'Ponto' : r[C.P10].startsWith('É-me') ? 'Indiferente' : r[C.P10].startsWith('Em casa') ? 'Casa produtor' : 'Só entrega';
+const motivo3 = r => { const v = r[C.P22]; return v.startsWith('Não vejo') ? 'Sem obstáculo' : (v.startsWith('Prefiro') || v.startsWith('Não quero')) ? 'Hábito' : 'Barreira da app'; };
+
+// ---------- Grupos e listas usados nos testes ----------
+const GRUPOS_NORMALIDADE = [['Urbana', r => zona3(r) === 'Urbana'], ['Rural', r => zona3(r) === 'Rural'], ['Comprou a produtor', r => r[C.P4] === 'Sim'], ['Não comprou', r => r[C.P4] === 'Não'], ['Com horta', r => r[C.P5] === 'Sim'], ['Sem horta', r => r[C.P5] === 'Não']];
+const GRUPOS_LEVENE = [['Urbana / Rural', [by(r => zona3(r) === 'Urbana'), by(r => zona3(r) === 'Rural')]], ['Comprou / Não comprou', [by(r => r[C.P4] === 'Sim'), by(r => r[C.P4] === 'Não')]], ['Com / Sem horta', [by(r => r[C.P5] === 'Sim'), by(r => r[C.P5] === 'Não')]], ['Pagamento (3 grupos)', ['Na app', 'Indiferente', 'Na recolha'].map(g => by(r => pagar3(r) === g))]];
+const H56 = [['H5 Aceita > 10 min (H1: p < 0,5)', r => P9mais10.includes(r[C.P9]), 'lt'], ['H6 Aceita a taxa (H1: p > 0,5)', r => r[C.P14] === 'Sim', 'gt']];
+const LACUNAS = [['Frescura', 1, 0], ['Preço', 0, 2], ['Origem', 2, 3]]; // [atributo, índice em P8, índice em P7]
+const QI6_ZONAS = [['3 zonas', zona3, ['Urbana', 'Suburbana', 'Rural']], ['Urbana vs não urbana', r => zona3(r) === 'Urbana' ? 'Urbana' : 'Não urbana', ['Urbana', 'Não urbana']]];
+const QI6_RECOLHA = [['4 categorias', recolha4, ['Ponto', 'Indiferente', 'Casa produtor', 'Só entrega']], ['3 categorias (casa do produtor + só entrega juntas)', r => ['Casa produtor', 'Só entrega'].includes(recolha4(r)) ? 'Outra' : recolha4(r), ['Ponto', 'Indiferente', 'Outra']]];
+const FATORES = [...P7_ITENS.map((t, i) => [`P7 Satisfação: ${t}`, C.P7[i]]), ...P8_ITENS.map((t, i) => [`P8 Importância: ${t}`, C.P8[i]]), ...P15_ITENS.map((t, i) => [`P15 ${t}`, C.P15[i]]), ...P17_ITENS.map((t, i) => [`P17 ${t}`, C.P17[i]])];
+const KW_PERFIL = [['QI14 Zona', ['Urbana', 'Suburbana', 'Rural'], zona3], ['QI17 Idade', ['18–34', '35–54', '55+'], idade3], ['QI17 Papel nas compras', ['Principal', 'Partilha', 'Não faz'], papel3], ['QI18 Forma de pagamento', ['Na app', 'Indiferente', 'Na recolha'], pagar3]];
+const MW_PERFIL = [
+  ['QI17 Género: Feminino vs Masculino', r => r[C.P24] === 'Feminino', r => r[C.P24] === 'Masculino'],
+  ['QI17 Região: Norte (incl. AMP) vs resto', r => r[C.P25].includes('Porto') || r[C.P25].startsWith('Norte'), r => !(r[C.P25].includes('Porto') || r[C.P25].startsWith('Norte'))],
+  ['QI17 Local de compra: super/hiper vs outros', r => r[C.P1].startsWith('Hiper'), r => !r[C.P1].startsWith('Hiper')],
+  ['QI17 Papel: Principal vs Partilha', r => papel3(r) === 'Principal', r => papel3(r) === 'Partilha'],
+  ['QI17 Idade: 35–54 vs 55+', r => idade3(r) === '35–54', r => idade3(r) === '55+'],
+  ['QI18 Pagamento: app ou indiferente vs recolha', r => pagar3(r) !== 'Na recolha', r => pagar3(r) === 'Na recolha'],
+];
 
 // =====================================================================
 // §11.2 Testes de hipóteses
@@ -312,12 +334,12 @@ h('### Pressupostos: normalidade (Lilliefors) das escalas 1–5');
 out.push('| Variável | Assimetria | D | Valor crítico (5 %) | Normal? |', '|---|---|---|---|---|');
 for (const [nome, j] of escalas) { const a = D.map(r => num(r, j)), L = lilliefors(a); out.push(`| ${nome} | ${f(skew(a))} | ${f(L.D, 3)} | ${f(L.crit, 3)} | ${L.D > L.crit ? 'não' : 'sim'} |`); }
 out.push('', '| P19 por grupo | n | D | Valor crítico | Normal? |', '|---|---|---|---|---|');
-for (const [nome, cond] of [['Urbana', r => zona3(r) === 'Urbana'], ['Rural', r => zona3(r) === 'Rural'], ['Comprou a produtor', r => r[C.P4] === 'Sim'], ['Não comprou', r => r[C.P4] === 'Não'], ['Com horta', r => r[C.P5] === 'Sim'], ['Sem horta', r => r[C.P5] === 'Não']]) {
+for (const [nome, cond] of GRUPOS_NORMALIDADE) {
   const a = by(cond), L = lilliefors(a); out.push(`| ${nome} | ${a.length} | ${f(L.D, 3)} | ${f(L.crit, 3)} | ${L.D > L.crit ? 'não' : 'sim'} |`);
 }
 h('### Pressupostos: homogeneidade das variâncias de P19 (Levene, Brown-Forsythe)');
 out.push('| Grupos | DP de cada grupo | F | p | Variâncias iguais? |', '|---|---|---|---|---|');
-for (const [nome, gs] of [['Urbana / Rural', [by(r => zona3(r) === 'Urbana'), by(r => zona3(r) === 'Rural')]], ['Comprou / Não comprou', [by(r => r[C.P4] === 'Sim'), by(r => r[C.P4] === 'Não')]], ['Com / Sem horta', [by(r => r[C.P5] === 'Sim'), by(r => r[C.P5] === 'Não')]], ['Pagamento (3 grupos)', ['Na app', 'Indiferente', 'Na recolha'].map(g => by(r => pagar3(r) === g))]]) {
+for (const [nome, gs] of GRUPOS_LEVENE) {
   const L = levene(gs); out.push(`| ${nome} | ${gs.map(g => f(sd(g))).join(' / ')} | F(${L.d1}, ${L.d2}) = ${f(L.F)} | ${fp(L.p)} | ${L.p >= 0.05 ? 'sim' : 'não'} |`);
 }
 
@@ -347,7 +369,7 @@ for (const [nome, g1, g2, alt] of H234) {
   const se = Math.sqrt(sd(a) ** 2 / a.length + sd(b) ** 2 / b.length), dObs = Math.abs(mean(a) - mean(b));
   out.push(`   diferença mínima detetável (80 %) = ${f((1.959964 + 0.841621) * se)}; potência para a diferença observada (${f(dObs)}) = ${pc(normCdf(dObs / se - 1.959964))}`);
 }
-for (const [nome, cond, alt] of [['H5 Aceita > 10 min (H1: p < 0,5)', r => P9mais10.includes(r[C.P9]), 'lt'], ['H6 Aceita a taxa (H1: p > 0,5)', r => r[C.P14] === 'Sim', 'gt']]) {
+for (const [nome, cond, alt] of H56) {
   const x = D.filter(cond).length, p = x / N, z = (p - 0.5) / Math.sqrt(0.25 / N);
   out.push(`${nome}: p̂ = ${pc(p, 1)}; z = ${f(z)}; p unilateral = ${fp(alt === 'lt' ? normCdf(z) : pUni(z))}; valor crítico ${alt === 'lt' ? '−' : ''}1,645`);
 }
@@ -371,7 +393,7 @@ h('### QI2 Friedman: os 8 fatores de P8 têm a mesma importância?');
   out.push('', `Pares NÃO significativos (${ns.length} de 28):`, ...ns); }
 
 h('### QI3 Importância (P8) > satisfação (P7) no mesmo atributo (Wilcoxon emparelhado, unilateral)');
-for (const [nome, i8, i7] of [['Frescura', 1, 0], ['Preço', 0, 2], ['Origem', 2, 3]]) {
+for (const [nome, i8, i7] of LACUNAS) {
   const d = D.map(r => num(r, C.P8[i8]) - num(r, C.P7[i7])), w = wilcoxon(d);
   out.push(`${nome}: lacuna média ${f(mean(d))}; % com importância > satisfação ${pc(d.filter(x => x > 0).length / N)}; z = ${f(w.z)}, p = ${fp(pUni(w.z))}, r = ${f(w.r)}`);
 }
@@ -382,9 +404,8 @@ h('### QI5 Tempo máximo de deslocação (P9) × transporte (P11): a pé vs carr
   out.push(`n = ${a.length}/${b.length}; classe mediana ${Object.keys(P9_ORD)[median(a)]} / ${Object.keys(P9_ORD)[median(b)]}; % > 10 min ${aceit(a)} / ${aceit(b)}; % ≤ 5 min ${pc(a.filter(x => x <= 1).length / a.length)} / ${pc(b.filter(x => x <= 1).length / b.length)}; U = ${f(mw.U, 1)}, z = ${f(mw.z)}, p = ${fp(pBi(mw.z))}, r = ${f(mw.r)}`); }
 
 h('### QI6 Forma de recolha (P10) × zona (P26)');
-{ const rec = r => r[C.P10].startsWith('Num ponto') ? 'Ponto' : r[C.P10].startsWith('É-me') ? 'Indiferente' : r[C.P10].startsWith('Em casa') ? 'Casa produtor' : 'Só entrega';
-  for (const [nomeZ, zf, zl] of [['3 zonas', zona3, ['Urbana', 'Suburbana', 'Rural']], ['Urbana vs não urbana', r => zona3(r) === 'Urbana' ? 'Urbana' : 'Não urbana', ['Urbana', 'Não urbana']]])
-    for (const [nomeR, rf, rl] of [['4 categorias', rec, ['Ponto', 'Indiferente', 'Casa produtor', 'Só entrega']], ['3 categorias (casa do produtor + só entrega juntas)', r => ['Casa produtor', 'Só entrega'].includes(rec(r)) ? 'Outra' : rec(r), ['Ponto', 'Indiferente', 'Outra']]]) {
+{ for (const [nomeZ, zf, zl] of QI6_ZONAS)
+    for (const [nomeR, rf, rl] of QI6_RECOLHA) {
       const t = crosstab(D.map(rf), D.map(zf), rl, zl);
       out.push(`${nomeR} × ${nomeZ}: ${JSON.stringify(t.O)}; χ²(${t.df}) = ${f(t.X2)}, p = ${fp(t.p)}, V = ${f(t.V)}; E mín = ${f(t.minE, 1)}; células com E < 5: ${pc(t.pctE5)}`);
     } }
@@ -404,31 +425,36 @@ h('### QI9 Confiança em pagar antecipadamente (P15, 1.º item) × forma de paga
 kwOut('P15a', ['Na app', 'Indiferente', 'Na recolha'], ['Na app', 'Indiferente', 'Na recolha'].map(g => by(r => pagar3(r) === g, C.P15[0])));
 
 h('### QI10 e QI12 Fatores associados ao interesse (Spearman com P19)');
-{ const fat = [...P7_ITENS.map((t, i) => [`P7 Satisfação: ${t}`, C.P7[i]]), ...P8_ITENS.map((t, i) => [`P8 Importância: ${t}`, C.P8[i]]), ...P15_ITENS.map((t, i) => [`P15 ${t}`, C.P15[i]]), ...P17_ITENS.map((t, i) => [`P17 ${t}`, C.P17[i]])];
+{ const fat = FATORES;
   out.push(`| Fator | ρ | p | Significativo a 5 % | Significativo com Bonferroni (α = 0,05/${fat.length}) |`, '|---|---|---|---|---|');
   fat.map(([t, j]) => [t, spearman(P19, D.map(r => num(r, j)))]).sort((a, b) => b[1].rho - a[1].rho)
     .forEach(([t, s]) => out.push(`| ${t} | ${f(s.rho)} | ${fp(s.p)} | ${sig(s.p)} | ${sig(s.p * fat.length)} |`));
   const s20 = spearman(P19, D.map(r => num(r, C.P20))); out.push(`P19 × P20: ρ = ${f(s20.rho)}, p = ${fp(s20.p)}`); }
 
 h('### QI13 Motivo para não usar (P22) × interessado (P19 ≥ 4)');
-{ const mot = r => { const v = r[C.P22]; return v.startsWith('Não vejo') ? 'Sem obstáculo' : (v.startsWith('Prefiro') || v.startsWith('Não quero')) ? 'Hábito' : 'Barreira da app'; };
-  const t = crosstab(D.map(mot), D.map(r => num(r, C.P19) >= 4 ? 'Interessado' : 'Não interessado'), ['Sem obstáculo', 'Hábito', 'Barreira da app'], ['Interessado', 'Não interessado']);
+{ const t = crosstab(D.map(motivo3), D.map(r => num(r, C.P19) >= 4 ? 'Interessado' : 'Não interessado'), ['Sem obstáculo', 'Hábito', 'Barreira da app'], ['Interessado', 'Não interessado']);
   out.push(`Linhas Sem obstáculo / Hábito (prefiro locais + não quero app) / Barreira da app (deslocação, preço, variedade, taxa, confiança; juntas porque com 4 categorias 25 % das células tinham E < 5) × colunas Interessado / Não interessado (P19 ≤ 3)`);
   out.push(`${JSON.stringify(t.O)}; χ²(${t.df}) = ${f(t.X2)}, p = ${fp(t.p)}, V = ${f(t.V)}; E mín = ${f(t.minE, 1)}; células com E < 5: ${pc(t.pctE5)}`); }
 
 h('### QI14, QI17, QI18 Interesse (P19) por segmento');
-kwOut('QI14 Zona', ['Urbana', 'Suburbana', 'Rural'], ['Urbana', 'Suburbana', 'Rural'].map(g => by(r => zona3(r) === g)));
-kwOut('QI17 Idade', ['18–34', '35–54', '55+'], ['18–34', '35–54', '55+'].map(g => by(r => idade3(r) === g)));
-kwOut('QI17 Papel nas compras', ['Principal', 'Partilha', 'Não faz'], ['Principal', 'Partilha', 'Não faz'].map(g => by(r => papel3(r) === g)));
-kwOut('QI18 Forma de pagamento', ['Na app', 'Indiferente', 'Na recolha'], ['Na app', 'Indiferente', 'Na recolha'].map(g => by(r => pagar3(r) === g)));
-for (const [nome, g1, g2] of [
-  ['QI17 Género: Feminino vs Masculino', r => r[C.P24] === 'Feminino', r => r[C.P24] === 'Masculino'],
-  ['QI17 Região: Norte (incl. AMP) vs resto', r => r[C.P25].includes('Porto') || r[C.P25].startsWith('Norte'), r => !(r[C.P25].includes('Porto') || r[C.P25].startsWith('Norte'))],
-  ['QI17 Local de compra: super/hiper vs outros', r => r[C.P1].startsWith('Hiper'), r => !r[C.P1].startsWith('Hiper')],
-  ['QI17 Papel: Principal vs Partilha', r => papel3(r) === 'Principal', r => papel3(r) === 'Partilha'],
-  ['QI17 Idade: 35–54 vs 55+', r => idade3(r) === '35–54', r => idade3(r) === '55+'],
-  ['QI18 Pagamento: app ou indiferente vs recolha', r => pagar3(r) !== 'Na recolha', r => pagar3(r) === 'Na recolha'],
-]) { const a = by(g1), b = by(g2), mw = mannWhitney(a, b); out.push(`${nome}: n = ${a.length}/${b.length}; médias ${f(mean(a))}/${f(mean(b))}; U = ${f(mw.U, 1)}, z = ${f(mw.z)}, p = ${fp(pBi(mw.z))}, r = ${f(mw.r)}`); }
+for (const [nome, labels, g] of KW_PERFIL) kwOut(nome, labels, labels.map(l => by(r => g(r) === l)));
+for (const [nome, g1, g2] of MW_PERFIL) { const a = by(g1), b = by(g2), mw = mannWhitney(a, b); out.push(`${nome}: n = ${a.length}/${b.length}; médias ${f(mean(a))}/${f(mean(b))}; U = ${f(mw.U, 1)}, z = ${f(mw.z)}, p = ${fp(pBi(mw.z))}, r = ${f(mw.r)}`); }
 
-console.log(`Amostra válida: n = ${N} (de ${all.length} respostas)`);
-console.log(out.join('\n'));
+if (require.main === module) {
+  console.log(`Amostra válida: n = ${N} (de ${all.length} respostas)`);
+  console.log(out.join('\n'));
+}
+
+module.exports = {
+  // dados
+  all, D, N, C, P7_ITENS, P8_ITENS, P15_ITENS, P17_ITENS, num, P19,
+  // estatística descritiva e IC
+  mean, sd, median, normCdf, Z95, icMedia, icProp, icDifMedias, icDifProp,
+  // testes
+  chi2Sf, tSf2, fSf, ranks, pUni, pBi, wilcoxon, mannWhitney, kruskal, friedman, crosstab, fisher2x2, spearman, lilliefors, skew, levene, welch,
+  // formatação
+  f, pc, fp,
+  // variáveis, grupos e listas
+  escalas, props, P9mais10, mensal, P12_PM, P3_PM, P9_PM, grupos, P9_ORD, by, idade3, pagar3, papel3, zona3, recolha4, motivo3,
+  GRUPOS_NORMALIDADE, GRUPOS_LEVENE, H234, H56, LACUNAS, QI6_ZONAS, QI6_RECOLHA, FATORES, KW_PERFIL, MW_PERFIL,
+};

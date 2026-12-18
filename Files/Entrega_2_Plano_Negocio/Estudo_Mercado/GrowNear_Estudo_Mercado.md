@@ -1,8 +1,8 @@
 # GrowNear — Estudo de Mercado
 
-> Capítulo IV do Milestone 02 (10 % da nota). **Rascunho de 14/12** (issue #7). Passa a capítulo a análise completa (`Analise_Inquerito/GrowNear_Analise_Resultados.md`), que fica como anexo de resultados estatísticos. "Análise §n" indica onde está o detalhe.
+> Capítulo IV do Milestone 02 (10 % da nota). **Versão final de 18/12** (issue #7), com os números do modelo de 17/12. Passa a capítulo a análise completa (`Analise_Inquerito/GrowNear_Analise_Resultados.md`), que fica como anexo de resultados estatísticos. "Análise §n" indica onde está o detalhe.
 > Segue as orientações da UC para a análise estatística (`Inovel.Context/INOVEL-OBJETIVOS-26-27.pdf`): objetivos, variáveis e escalas, descritivas, questões de investigação, testes com os pressupostos verificados, conclusões por objetivo com a decisão que apoiam, limitações e síntese.
-> Os números do inquérito vêm de `Analise_Inquerito/GrowNear_Analise_Estatistica.js` (IC e testes) e de `Plano_Financeiro/GrowNear_Plano_Financeiro.js` (valores que entram no modelo), calculados a partir das respostas em bruto. Os números que vêm do modelo financeiro e ainda podem mudar estão marcados **[#4]**.
+> Os números do inquérito vêm de `Analise_Inquerito/GrowNear_Analise_Estatistica.js` (IC e testes) e de `Plano_Financeiro/GrowNear_Plano_Financeiro.js` (valores que entram no modelo), calculados a partir das respostas em bruto. Os números que vêm do modelo financeiro são os do modelo de 17/12 (cenário de referência).
 > Pensado para o PowerPoint-relatório (#11): cada secção dá 1 a 2 slides e o título de cada secção é a mensagem do slide. As figuras propostas (**Figura IV.n**) e os anexos estão na §10.
 
 ## 0. Em resumo
@@ -100,7 +100,7 @@ As 18 questões de investigação (QI1 a QI18), com as variáveis e o método de
 | Situação profissional | Conta de outrem 75 % · Outras situações 25 % |
 | Papel nas compras | Principal responsável 48 % · Partilha 44 % · Não costuma fazer 8 % |
 
-- A amostra é mais velha do que se previa (69 % entre 45 e 64 anos), feminina e empregada; os 35–44 anos quase não estão (n = 7).
+- A amostra é mais velha do que se previa (68 % entre 45 e 64 anos), feminina e empregada; os 35–44 anos quase não estão (n = 7).
 - 92 % fazem ou partilham as compras de alimentos: é a população que decide a compra.
 - **Alcance:** as conclusões valem para adultos que fazem as compras do agregado, não para a população em geral (§8).
 
@@ -177,7 +177,7 @@ Os grupos são os do teste (QI13): os não interessados incluem os 31 neutros (P
 | 11 a 20 minutos | 29 % | Em casa do produtor | 7 % | | |
 | 21 minutos ou mais | 4 % | | | | |
 
-- **A hipótese do grupo foi rejeitada** (H5): só 32,7 % aceitam mais de 10 minutos (IC: 24,1 % a 41,4 %; z = −3,67; p < 0,001). O tempo médio aceite é de **9,4 minutos** (IC: 8,3 a 10,5).
+- **A hipótese do grupo foi rejeitada** (H5): só 32,7 % aceitam mais de 10 minutos (IC: 24,1 % a 41,4 %; z = −3,67; p < 0,001). O tempo médio aceite é de **9,4 minutos** (IC: 8,3 a 10,4).
 - **O ponto de recolha é a forma mais escolhida no total (44 %); não se detetou diferença entre zonas** (QI6; χ²(2) = 3,44; p = 0,179). Mas não detetar uma diferença não prova que a preferência seja igual, e na amostra não é:
   - zonas urbanas (n = 74): o ponto de recolha lidera (50 %);
   - zonas suburbanas (n = 24), o tipo de zona de Águas Santas: ganha "é-me indiferente" (46 %, contra 33 % do ponto de recolha);
@@ -210,7 +210,9 @@ A importância não é igual (Friedman, Q(7) = 124,04; p < 0,001). Nas comparaç
 |---|---|---|---|---|
 | Frescura | 4,25 | 3,39 | **0,86** | **Sim** (z = 6,59; p < 0,001) |
 | Preço | 3,25 | 2,71 | 0,54 | **Sim** (z = 3,60; p < 0,001) |
-| Origem | 3,11 | 2,88 | 0,23 | Não (p = 0,065) |
+| Origem | 3,11 | 2,88 | 0,22 | Não (p = 0,065) |
+
+A lacuna calcula-se com as médias exatas: na origem é 0,22, embora as médias arredondadas (3,11 − 2,88) deem 0,23.
 
 - A frescura é o fator mais importante e **a maior necessidade por satisfazer**: 59 % dão-lhe mais importância do que a satisfação que têm.
 - A variedade é o segundo fator, mas **choca com a oferta da época** (SWOT: "Oferta irregular e sazonal"). É um risco a gerir (§4.6).
@@ -261,7 +263,7 @@ A importância não é igual (Friedman, Q(7) = 124,04; p < 0,001). Nas comparaç
 - **Aceitar comprar "o que houver" é o fator mais associado ao interesse** (QI10; ρ = 0,43; p < 0,001; resiste a Bonferroni). Quem o aceita é o cliente natural.
 
 **Decisões que apoia:**
-- **Quota de mercado:** prevê-se uma quota pequena do gasto da zona, ≈ 3,5 % numa zona madura **[#4]** (Cap. III §1.2).
+- **Quota de mercado:** prevê-se uma quota pequena do gasto da zona, **≈ 3,4 %** numa zona madura. No modelo de 17/12, uma zona madura faz ≈ 27 400 reservas por ano, limitadas pela oferta (210 produtores × 15 reservas no pico × sazonalidade média de 0,725 × 12 meses). Com 19,40 € por encomenda, são ≈ 0,53 M€ de um mercado de ≈ 15,5 M€ (Cap. III §1.2; Cap. VI).
 - **Lançamento:** em **julho**, em plena época, com as zonas novas a abrir em abril (Cap. III §1.2).
 - **Produto:** quando falta um produto, a app mostra as **alternativas disponíveis** (27 % aceitam-nas). O alerta "avisem-me", apresentado como diferenciador na Entrega 1, passa a secundário, porque só 12 % o pedem.
 
@@ -375,7 +377,7 @@ A lista completa das ligações entre as duas entregas (BMC, proposta de valor, 
 
 | Limitação | Efeito | Como foi tratada |
 |---|---|---|
-| Amostra por conveniência | Não é representativa da população portuguesa: concentrada em 45–64 anos (69 %), mulheres (65 %) e trabalhadores por conta de outrem (75 %). Os IC e os testes pressupõem amostragem aleatória | Limitação declarada e resultados lidos como indicativos (decisão de 05/11). O interesse não difere por idade, género, região nem zona, por isso o desequilíbrio do perfil distorce menos |
+| Amostra por conveniência | Não é representativa da população portuguesa: concentrada em 45–64 anos (68 %), mulheres (65 %) e trabalhadores por conta de outrem (75 %). Os IC e os testes pressupõem amostragem aleatória | Limitação declarada e resultados lidos como indicativos (decisão de 05/11). O interesse não difere por idade, género, região nem zona, por isso o desequilíbrio do perfil distorce menos |
 | Autosseleção | Quem responde a um inquérito sobre produtos locais tende a interessar-se mais: os 53 % estão provavelmente sobrestimados | O cenário de referência usa os entusiastas (16 %), não os interessados |
 | Dimensão da amostra | ±9,2 p.p. no total e ≈ ±14 p.p. num segmento de 50 pessoas; para ±5 p.p. seriam precisas 385 respostas | Categorias agrupadas nos segmentos |
 | Potência dos testes | Só diferenças de 0,6 pontos ou mais são detetáveis entre segmentos | A ausência de diferenças não se lê como igualdade (§5) |
@@ -416,6 +418,8 @@ Os dados não chegam para escolher um segmento pela idade ou pela região. Chega
 
 ## 10. Figuras e anexos para o PowerPoint-relatório (#11)
 
+**No PowerPoint (18/12):** o capítulo IV tem 13 diapositivos a seguir ao separador IV. São eles: objetivos e método; hábitos (IV.1); interesse e frequência (IV.2); funil e passagem para o modelo (IV.3, §7.2); barreiras (IV.4); deslocação e recolha (IV.5); critérios (IV.6); pagamento e taxa (IV.7); produtos da época (com a quota de ≈ 3,4 % numa zona madura); hipóteses H1–H6; segmentos (IV.8); conclusões por objetivo (§7.1); limitações e síntese. Os gráficos são nativos do PowerPoint e os números vêm das respostas em bruto. O detalhe estatístico remete para os Anexos A1–A9 e para o ficheiro de resultados (§10.2).
+
 ### 10.1 Figuras essenciais
 
 Uma figura por mensagem; as tabelas deste capítulo completam-nas.
@@ -434,6 +438,8 @@ Uma figura por mensagem; as tabelas deste capítulo completam-nas.
 Tabelas a manter nos slides: a ficha técnica (§2.1), as hipóteses H1–H6 (§5), as conclusões por objetivo (§7.1) e a passagem para o modelo (§7.2).
 
 ### 10.2 Anexos
+
+No PowerPoint, o inquérito (A) está nos Anexos A1–A4 e o resumo dos resultados estatísticos (B a F) nos Anexos A5–A9. O tratamento completo (variáveis, frequências de todas as perguntas, IC, testes e segmentos) é o ficheiro de resultados que se entrega com o relatório: `Analise_Inquerito/GrowNear_Resultados_Inquerito.pdf`, gerado por `node GrowNear_Resultados_Inquerito.js`.
 
 | Anexo | Conteúdo | Origem |
 |---|---|---|
