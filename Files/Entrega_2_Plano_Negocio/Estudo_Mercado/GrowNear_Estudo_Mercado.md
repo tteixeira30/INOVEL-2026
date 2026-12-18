@@ -418,7 +418,7 @@ Os dados não chegam para escolher um segmento pela idade ou pela região. Chega
 
 ## 10. Figuras e anexos para o PowerPoint-relatório (#11)
 
-**No PowerPoint (18/12):** o capítulo IV tem 13 diapositivos a seguir ao separador IV. São eles: objetivos e método; hábitos (IV.1); interesse e frequência (IV.2); funil e passagem para o modelo (IV.3, §7.2); barreiras (IV.4); deslocação e recolha (IV.5); critérios (IV.6); pagamento e taxa (IV.7); produtos da época (com a quota de ≈ 3,4 % numa zona madura); hipóteses H1–H6; segmentos (IV.8); conclusões por objetivo (§7.1); limitações e síntese. Os gráficos são nativos do PowerPoint e os números vêm das respostas em bruto. O detalhe estatístico remete para os Anexos A1–A9 e para o ficheiro de resultados (§10.2).
+**No PowerPoint (18/12):** o capítulo tem 13 diapositivos a seguir ao seu separador (diapositivos 28–40; no PowerPoint é o capítulo III, porque o Sumário Executivo deixou de ser numerado; as figuras mantêm aqui a numeração IV.x). São eles: objetivos e método; hábitos (IV.1); interesse e frequência (IV.2); funil e passagem para o modelo (IV.3, §7.2); barreiras (IV.4); deslocação e recolha (IV.5); critérios (IV.6); pagamento e taxa (IV.7); produtos da época (com a quota de ≈ 3,4 % numa zona madura); hipóteses H1–H6; segmentos (IV.8); conclusões por objetivo (§7.1); limitações e síntese. Os gráficos são nativos do PowerPoint e os números vêm das respostas em bruto. O detalhe estatístico remete para os Anexos A1–A9 e para o ficheiro de resultados (§10.2).
 
 ### 10.1 Figuras essenciais
 
