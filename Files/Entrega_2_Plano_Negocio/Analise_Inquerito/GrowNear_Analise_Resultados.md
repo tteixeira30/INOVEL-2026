@@ -11,7 +11,7 @@
 | 1 | Há interesse na app, acima do ponto neutro, mas moderado | Mediana 4, média 3,45 (IC 95 %: 3,24 a 3,66); H1 confirmada (Wilcoxon, p < 0,001); 53 % com 4 ou 5 (IC: 44 % a 62 %) |
 | 2 | Cerca de 45 % formam um núcleo de potenciais utilizadores | Interesse ≥ 4, probabilidade de compra ≥ 4 e uso pelo menos mensal (IC: 36 % a 54 %). Estimativa conservadora (5 nas duas): 16 % (IC: 9 % a 23 %) |
 | 3 | A frescura é o argumento principal; saber quem produziu é o critério menos valorizado | Frescura acima de todos os outros fatores (Friedman, p < 0,001; pares com Bonferroni) e com a maior lacuna face à satisfação atual (p < 0,001) |
-| 4 | O raio de recolha tem de ser curto: 10 minutos | Só 33 % aceitam mais de 10 minutos (H5 rejeitada, p < 0,001); tempo médio aceite 9,4 min (IC: 8,3 a 10,5) |
+| 4 | O raio de recolha tem de ser curto: 10 minutos | Só 33 % aceitam mais de 10 minutos (H5 rejeitada, p < 0,001); tempo médio aceite 9,4 min (IC: 8,3 a 10,4) |
 | 5 | A taxa é aceite, o pagamento antecipado na app não | 64 % aceitam 1,00 € numa encomenda de 10 € (H6 confirmada, p = 0,002), em todas as formas de pagamento (p = 0,585); 52 % preferem pagar ao produtor na recolha e só 16 % na app. Decisão: pagar o produto na app ou na recolha, com a taxa cobrada na reserva |
 | 6 | A confiança é a alavanca mais forte do interesse | Sentir-se seguro a pagar na app e as avaliações estão entre as 3 associações com o interesse que resistem à correção de Bonferroni (ρ = 0,39 e 0,30); 54 % não se sentem seguros; quem prefere pagar na recolha fá-lo por desconfiança (Kruskal-Wallis, p < 0,001) |
 | 7 | A sazonalidade é aceite, mas não fideliza | 69 % aceitam só produtos da época; quando falta um produto, 60 % compram noutro lado e só 12 % pedem alerta. Aceitar comprar "o que houver" é o fator mais associado ao interesse (ρ = 0,43) |
@@ -152,7 +152,7 @@ Critérios comuns a todos os testes:
 | Situação profissional | Conta de outrem 75 % · Outra 7 % · Trabalhador-estudante 5 % · Conta própria 4 % · Estudante 4 % · Reformado 4 % · Desempregado 1 % |
 | Papel nas compras | Principal responsável 48 % · Partilha 44 % · Não costuma fazer 8 % |
 
-A amostra é **mais velha** do que se previa nas limitações (69 % entre 45 e 64 anos; só 6 % entre 35 e 44), **feminina** e **empregada**. É, no entanto, a população que decide as compras: 92 % é responsável ou corresponsável pelas compras de alimentos. Norte e AM Porto somam 55 %.
+A amostra é **mais velha** do que se previa nas limitações (68 % entre 45 e 64 anos; só 6 % entre 35 e 44), **feminina** e **empregada**. É, no entanto, a população que decide as compras: 92 % é responsável ou corresponsável pelas compras de alimentos. Norte e AM Porto somam 55 %.
 
 ## 5. Hábitos de compra (OE2)
 
@@ -204,7 +204,9 @@ Diferença entre importância (P8) e satisfação (P7) nos atributos comuns:
 |---|---|---|---|---|
 | Frescura | 4,25 | 3,39 | **0,86** | **Sim** (p < 0,001) |
 | Preço | 3,25 | 2,71 | 0,54 | **Sim** (p < 0,001) |
-| Origem | 3,11 | 2,88 | 0,23 | Não (p = 0,065) |
+| Origem | 3,11 | 2,88 | 0,22 | Não (p = 0,065) |
+
+A lacuna calcula-se com as médias exatas: na origem é 0,22, embora as médias arredondadas (3,11 − 2,88) deem 0,23.
 
 Leitura:
 - A **frescura** é o fator mais importante, acima de todos os outros com significância (QI2, Friedman), e o que tem maior lacuna. É o argumento central da comunicação ("colhido hoje, perto de si").
@@ -397,7 +399,7 @@ Os valores das secções anteriores descrevem a amostra. Esta secção estima o 
 |---|---|---|
 | P12 Gasto por encomenda | 19,40 € | [17,63 € ; 21,17 €] |
 | P3 Gasto semanal do agregado (n = 105, sem "Não sei") | 28,43 € | [25,25 € ; 31,61 €] |
-| P9 Tempo máximo de deslocação | 9,4 min | [8,3 min ; 10,5 min] |
+| P9 Tempo máximo de deslocação | 9,4 min | [8,3 min ; 10,4 min] |
 
 Pontos médios usados nas classes abertas, um pressuposto que afeta a média: "30 € ou mais" = 35 €, "50 € ou mais" = 60 €, "Não me deslocaria" = 0 min, "Mais de 30 minutos" = 35 min (ninguém escolheu esta opção). São os valores mais prudentes e foram mantidos por decisão do grupo (05/11).
 
@@ -437,7 +439,7 @@ Com n = 113, a margem é de ±9,2 p.p. para uma proporção e de ±0,21 para a m
 - **Preço e origem:** a satisfação atual tem IC abaixo de 3, ou no limite. É uma insatisfação real, não um acaso da amostra.
 - **Confiança:** a segurança em pagar antecipadamente tem IC entre 2,23 e 2,71, todo abaixo de 3. A desconfiança é generalizada, não só de alguns.
 - **Taxa:** mesmo no limite inferior do IC (54,9 %), mais de metade aceita a taxa.
-- **Deslocação:** no máximo 41 % aceitam mais de 10 minutos, e o tempo médio aceite é de 8 a 10,5 minutos. Confirma o raio de 10 minutos.
+- **Deslocação:** no máximo 41 % aceitam mais de 10 minutos, e o tempo médio aceite é de 8,3 a 10,4 minutos. Confirma o raio de 10 minutos.
 - **Receita por encomenda:** com o gasto médio de 19,40 € [17,63 ; 21,17], a taxa (0,50 € + 5 %) gera **1,47 € por encomenda** (IC: 1,38 € a 1,56 €). É o valor a usar na análise económica do plano de marketing e no plano financeiro.
 - **Diferenças entre grupos:** só a preferência de pagamento tem um IC que exclui o zero nas duas medidas. A horta está no limite: a diferença de médias inclui o zero, a de % interessados exclui-o por pouco. Os testes da §11.2 decidem.
 
@@ -453,7 +455,7 @@ Os testes paramétricos (t, ANOVA) exigem dados intervalares, distribuição nor
 |---|---|---|---|
 | Escala intervalar | — | As escalas 1–5 são ordinais (§2) | Falha o 1.º pressuposto |
 | Normalidade | Lilliefors (Kolmogorov-Smirnov com média e DP estimados) | Rejeitada em **todas** as 19 escalas 1–5 (D entre 0,164 e 0,263; valor crítico a 5 %: 0,083) e em P19 dentro de cada grupo de H2 a H4 (por exemplo, rural: D = 0,273 > 0,229) | Falha o 2.º pressuposto. É o esperado numa escala de 5 pontos, que é discreta e, aqui, assimétrica (assimetria de P19: −0,48) |
-| Homogeneidade das variâncias de P19 | Levene (Brown-Forsythe) | Cumprida entre urbana e rural (p = 0,81), comprou e não comprou (p = 0,10), com e sem horta (p = 0,13). **Não** cumprida entre as 3 formas de pagamento (p = 0,031) | Na QI18, o Kruskal-Wallis lê-se como "um grupo tende a valores mais altos", não como diferença de medianas |
+| Homogeneidade das variâncias de P19 | Levene (Brown-Forsythe) | Cumprida entre urbana e rural (p = 0,80), comprou e não comprou (p = 0,10), com e sem horta (p = 0,13). **Não** cumprida entre as 3 formas de pagamento (p = 0,031) | Na QI18, o Kruskal-Wallis lê-se como "um grupo tende a valores mais altos", não como diferença de medianas |
 
 **Decisão:** os testes principais são **não paramétricos** (quadro da §3). O teste t de Welch e o teste z a uma média ficam como confirmação. No H1 a confirmação é aceitável, porque com n = 113 o teorema do limite central garante que a média amostral é aproximadamente normal. Nas comparações com grupos pequenos (rural, n = 15) já não é.
 
@@ -561,10 +563,10 @@ Leitura:
 
 | OE | Conclusão | Evidência estatística | Decisão que apoia |
 |---|---|---|---|
-| **OE1** Perfil | Amostra de 113 pessoas, sobretudo de 45–64 anos (69 %), mulheres (65 %), do Norte e AM Porto (55 %) e urbanas (65 %). 92 % fazem ou partilham as compras de alimentos | Descritiva (§4) | Define o alcance das conclusões: valem para adultos de meia-idade que fazem compras, não para jovens nem para a população em geral |
+| **OE1** Perfil | Amostra de 113 pessoas, sobretudo de 45–64 anos (68 %), mulheres (65 %), do Norte e AM Porto (55 %) e urbanas (65 %). 92 % fazem ou partilham as compras de alimentos | Descritiva (§4) | Define o alcance das conclusões: valem para adultos de meia-idade que fazem compras, não para jovens nem para a população em geral |
 | **OE2** Hábitos | O supermercado domina (62 %), mas 69 % já usam algum canal alternativo. Os concorrentes digitais (cabazes, grupos online, apps anti-desperdício) quase não são usados (2–11 %). Ter horta e comprar a produtores andam juntos | QI1: χ²(1) = 6,34; p = 0,012 | Concorrente real: supermercado e mercado/feira, não outras apps. O espaço digital está livre, mas não há hábito de comprar frescos por app |
 | **OE3** Interesse | Há interesse acima do neutro, mas moderado. Entre 44 % e 62 % estarão interessados, em pessoas com o perfil da amostra e provavelmente com sobrestimação; de forma prudente, entre 9 % e 23 % são entusiastas. Os não interessados rejeitam por hábito; os interessados apontam barreiras que a app pode resolver | H1: z = 3,75; p < 0,001. IC da §11.1. QI13: χ²(2) = 28,28; p < 0,001 | Metas: cenário prudente de 16 % e otimista de 45 % da população-alvo da zona de lançamento. Não gastar esforço a converter quem rejeita por hábito |
-| **OE4** Deslocação | O raio aceitável é curto: o tempo médio aceite é de 9,4 minutos (IC: 8,3 a 10,5) e só 33 % aceitam mais de 10 minutos. O ponto de recolha é a forma mais escolhida no total (44 %); não se detetou diferença entre zonas, mas nos suburbanos ganha "é-me indiferente" (46 %) | H5: z = −3,67; p < 0,001. QI6: p = 0,179. QI5: p = 0,052 (indício: a pé, menor raio) | Raio de 10 minutos por omissão. Pontos de recolha (cafés, mercearias) como canal principal |
+| **OE4** Deslocação | O raio aceitável é curto: o tempo médio aceite é de 9,4 minutos (IC: 8,3 a 10,4) e só 33 % aceitam mais de 10 minutos. O ponto de recolha é a forma mais escolhida no total (44 %); não se detetou diferença entre zonas, mas nos suburbanos ganha "é-me indiferente" (46 %) | H5: z = −3,67; p < 0,001. QI6: p = 0,179. QI5: p = 0,052 (indício: a pé, menor raio) | Raio de 10 minutos por omissão. Pontos de recolha (cafés, mercearias) como canal principal |
 | **OE5** Critérios | A frescura é, com segurança, o fator mais importante, e é também a maior necessidade por satisfazer. "Saber quem produziu" e o preço são os menos importantes. O preço gera insatisfação, mas pesa pouco na decisão | QI2: Friedman Q(7) = 124,04; p < 0,001. QI3: frescura z = 6,59; p < 0,001 | Proposta de valor e comunicação centradas na frescura ("colhido hoje, perto de si"). Não posicionar como alternativa mais barata nem centrar na rastreabilidade |
 | **OE6** Pagamento e taxa | A taxa é aceite por uma maioria (64 %; IC: 55 % a 73 %), qualquer que seja a forma de pagamento preferida. O problema é pagar antecipadamente a um desconhecido: 54 % não se sentem seguros, e é essa desconfiança que explica a preferência por pagar na recolha. O gasto médio previsto é de 19,40 € por encomenda | H6: z = 2,92; p = 0,002. QI8: p = 0,585. QI9: H(2) = 17,98; p < 0,001. IC P15 de 2,23 a 2,71 | Manter a taxa (0,50 € + 5 %; 1,47 € por encomenda média), cobrada na app no momento da reserva. O produto paga-se na app ou ao produtor na recolha, à escolha do comprador. Investir na confiança (reembolso garantido, avaliações). Valor mínimo de 5 € |
 | **OE7** Segmentos | Nenhum perfil sociodemográfico se distingue com significância. Distingue-se a atitude (confiança no pagamento digital) e há indício de que o acesso também conta (sem horta: mais interesse) | H4 (indício): z = −1,69; p = 0,046. QI18: p = 0,030. QI17: todos p > 0,12 | Segmentar por necessidade e atitude (sem acesso a produtos locais, aberto ao pagamento digital), não só por idade ou região |
@@ -574,7 +576,7 @@ Leitura:
 
 | Limitação | Efeito nesta amostra |
 |---|---|
-| Amostra por conveniência | Concentrada em 45–64 anos (69 %), mulheres (65 %) e trabalhadores por conta de outrem (75 %). Os 35–44 (n = 7) e os 65+ (n = 5) estão quase ausentes. Os respondentes são conhecidos do grupo e dos seus contactos. Não é representativa da população portuguesa: os IC e os testes pressupõem amostragem aleatória. O grupo assume que a amostra se aproxima de uma aleatória e declara a limitação, por isso os resultados leem-se como indicativos. **Autosseleção:** quem aceita responder a um inquérito sobre produtos locais tende a interessar-se mais pelo tema, por isso o interesse (53 %) está provavelmente sobrestimado. **Atenuante:** o interesse não difere de forma significativa por idade, género, região nem zona (QI17), por isso o desequilíbrio do perfil distorce menos as conclusões, embora os testes tenham pouca potência para detetar diferenças pequenas |
+| Amostra por conveniência | Concentrada em 45–64 anos (68 %), mulheres (65 %) e trabalhadores por conta de outrem (75 %). Os 35–44 (n = 7) e os 65+ (n = 5) estão quase ausentes. Os respondentes são conhecidos do grupo e dos seus contactos. Não é representativa da população portuguesa: os IC e os testes pressupõem amostragem aleatória. O grupo assume que a amostra se aproxima de uma aleatória e declara a limitação, por isso os resultados leem-se como indicativos. **Autosseleção:** quem aceita responder a um inquérito sobre produtos locais tende a interessar-se mais pelo tema, por isso o interesse (53 %) está provavelmente sobrestimado. **Atenuante:** o interesse não difere de forma significativa por idade, género, região nem zona (QI17), por isso o desequilíbrio do perfil distorce menos as conclusões, embora os testes tenham pouca potência para detetar diferenças pequenas |
 | Dimensão da amostra | n = 113 dá uma margem de ±9,2 p.p. no total e de cerca de ±14 p.p. num segmento de 50 pessoas. Para ±5 p.p. seriam precisas 385 respostas (§11.1) |
 | Potência dos testes | Nas comparações entre segmentos, só diferenças de 0,6 pontos ou mais são detetáveis com 80 % de potência. A ausência de diferenças significativas não prova que os segmentos são iguais (§11.2.2) |
 | Recolha concentrada num dia | 91 % das respostas a 09/10: provavelmente uma ou duas redes de contactos. Pode reforçar a homogeneidade |
