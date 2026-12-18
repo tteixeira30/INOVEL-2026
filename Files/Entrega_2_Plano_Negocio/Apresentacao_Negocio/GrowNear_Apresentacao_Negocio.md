@@ -1,6 +1,6 @@
 # GrowNear — Apresentação do Negócio
 
-> Capítulo II do Milestone 02 (10 % da nota). **Versão de 18/12** (a de 14/12 com os números do modelo de 17/12): parte do Milestone 01 (relatório, missão, proposta de valor, BMC, SWOT) com o feedback de 05/11, as decisões posteriores e as respostas da professora de 26/11. O enunciado (slides da UC, Milestone 01) pede: os empreendedores, a empresa e a ideia; as motivações do projeto; o estado atual; as atividades a desenvolver; os objetivos pessoais e empresariais; as parcerias previstas. O que só o grupo pode escrever está marcado **[a preencher pelo grupo]**. Os números são os do modelo de 17/12 (decisões de 16/12; #4), os mesmos do PowerPoint-relatório (diapositivos 9 a 17), que é o que se entrega. A ligação entre a Entrega 1 e a Entrega 2 (PP9) está na §11.
+> Capítulo II do Milestone 02 (10 % da nota). **Versão de 18/12** (a de 14/12 com os números do modelo de 17/12): parte do Milestone 01 (relatório, missão, proposta de valor, BMC, SWOT) com o feedback de 05/11, as decisões posteriores e as respostas da professora de 26/11. O enunciado (slides da UC, Milestone 01) pede: os empreendedores, a empresa e a ideia; as motivações do projeto; o estado atual; as atividades a desenvolver; os objetivos pessoais e empresariais; as parcerias previstas. Os campos que eram do grupo (fundadores, motivações e objetivos pessoais) foram aprovados a 18/12 (#10). Os números são os do modelo de 17/12 (decisões de 16/12; #4), os mesmos do PowerPoint-relatório (diapositivos 9 a 17), que é o que se entrega. A ligação entre a Entrega 1 e a Entrega 2 (PP9) está na §11.
 
 ## 1. A ideia
 
@@ -74,11 +74,11 @@ Cinco estudantes do Mestrado em Engenharia Informática do ISEP, sócios em part
 
 | Função | Responsabilidade | Fundador | Perfil e experiência |
 |---|---|---|---|
-| CEO / Gerente | Estratégia, finanças de alto nível, parcerias, relação com investidores | **[a preencher pelo grupo]** | **[a preencher pelo grupo]** |
-| CTO / Tecnologia | App (mapa, reservas, pagamentos), infraestrutura, segurança | **[a preencher pelo grupo]** | **[a preencher pelo grupo]** |
-| Marketing e Crescimento | Aquisição de compradores, comunicação, marca, "convida um vizinho" | **[a preencher pelo grupo]** | **[a preencher pelo grupo]** |
-| Operações e Comunidade | Captação de produtores e de pontos de recolha, apoio, moderação, confiança | **[a preencher pelo grupo]** | **[a preencher pelo grupo]** |
-| Finanças e Administração | Contabilidade (com contabilista externo), tesouraria, orçamento, apoios | **[a preencher pelo grupo]** | **[a preencher pelo grupo]** |
+| CEO / Gerente | Estratégia, finanças de alto nível, parcerias, relação com investidores | Luis Santos | Coordenação e gestão de projeto |
+| CTO / Tecnologia | App (mapa, reservas, pagamentos), infraestrutura, segurança | Tiago Teixeira | Desenvolvimento web e mobile |
+| Marketing e Crescimento | Aquisição de compradores, comunicação, marca, "convida um vizinho" | Francisco Peixoto | Produto digital e comunicação |
+| Operações e Comunidade | Captação de produtores e de pontos de recolha, apoio, moderação, confiança | António Guerra | Análise de dados e utilizadores |
+| Finanças e Administração | Contabilidade (com contabilista externo), tesouraria, orçamento, apoios | Bruno Lopes | Modelação financeira e dados |
 
 Pontos fortes da equipa: competência técnica para fazer a app dentro de casa (a principal competência crítica). Ponto fraco reconhecido na SWOT: "Pouca experiência no setor". Por isso o plano prevê entrevistas a produtores antes do lançamento e embaixadores locais.
 
@@ -87,7 +87,7 @@ Pontos fortes da equipa: competência técnica para fazer a app dentro de casa (
 - **Desperdício:** produção caseira que se perde ou se oferece por não haver forma simples de a vender.
 - **Procura de produtos locais e naturais** (SWOT, oportunidades): os compradores valorizam a frescura acima de tudo (inquérito, §6 da análise).
 - **Oportunidade tecnológica:** os canais atuais (feiras, grupos de Facebook, OLX) não têm mapa, reservas, avaliações nem pagamento seguro.
-- **Motivações pessoais:** **[a preencher pelo grupo: porque escolheram esta ideia; ligação pessoal (família com horta, experiência de compra, etc.)]**
+- **Motivações pessoais:** somos cinco engenheiros informáticos e quisemos um projeto em que a tecnologia resolve um problema perto de casa: excedentes que se perdem e vizinhos que querem produto fresco.
 
 ## 6. A empresa
 
@@ -134,7 +134,7 @@ Calendário detalhado: Plano de Produção §9.
 - ano 7: primeiro ano com lucro (*breakeven*; cenário de referência);
 - ano 10: ≈ 672 mil reservas e 934 k€ de vendas.
 
-**Pessoais:** **[a preencher pelo grupo: por exemplo, criar emprego próprio na área de formação, ganhar experiência de gestão, impacto local]**
+**Pessoais:** criar emprego próprio na nossa área de formação, ganhar experiência de gestão e ter impacto local: menos desperdício e rendimento extra para quem produz.
 
 ## 10. Parcerias previstas
 
