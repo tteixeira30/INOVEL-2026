@@ -73,7 +73,7 @@ Com A + B + C:
 | 570 k€ no mês 15 | Nunca abaixo de 15 k€ | Negativo nos anos 1 e 5–8 |
 | **650 k€ no mês 12 (recomendada)** | Nunca abaixo de ≈ 48 k€ | Positivo nos 10 anos, com autonomia financeira acima dos 15 % da Linha Impulsar |
 
-- **Recomendação:** 650 k€ no mês 12, como **ronda de investimento ligada ao marco 2**. Obriga a antecipar o marco de março para dezembro do ano 1. Resolve o art. 35.º do CSC (PP13).
+- **Recomendação:** 650 k€ no mês 12, como **ronda de investimento ligada ao marco 2**. Obriga a antecipar o marco de março para dezembro do ano 1. Resolve o art. 35.º do CSC (PP13), desde que entre como **prestações suplementares ou prémio de emissão** e não como capital social (revisão do PR #18).
 - **Alternativa:** 570 k€ no mês 15 e explicar a medida do art. 35.º no texto. A professora aceita (PP13).
 
 **O que dizer se perguntarem pelo risco:** com A + B + C, o cenário pessimista nunca chega ao *breakeven* (acumulado de ≈ −1 485 k€). O otimista chega no ano 6, com acumulado de ≈ −102 k€. O plano só avança para a 2.ª tranche se o marco 2 for cumprido.
@@ -131,4 +131,4 @@ Os seis pontos da §5 estão no `GrowNear_Plano_Financeiro.xlsx` (no ponto 1, `A
 - **Caixa:** nunca abaixo de ≈ 48 k€ (mês 11, antes da 2.ª tranche).
 - **Porque o acumulado é −444 k€ e não os −458 k€ da §1:** ≈ 9 k€ vêm do primeiro assistente, que na simulação ainda entrava pelos limites antigos (500 / 20) e agora segue o rácio (entra no mês 28); ≈ 4 k€ vêm da regra nova da fase 3.
 - **A fase 3 não entra em 10 anos no cenário de referência.** A margem cobre os custos fixos desde o mês 89, mas no mês 120 ainda faltam ≈ 32 k€ por ano para pagar também os 3 perfis. No otimista entra no mês 81. **Decidido a 17/12: mantém-se a regra.** No Plano Organizacional, estes perfis passam a "só se a margem permitir". Contratá-los no mês 76 impedia o *breakeven* em 10 anos; no mês 100, o ano 9 voltava a dar prejuízo.
-- **Números novos nos capítulos (17/12):** Plano Financeiro (#5), Organizacional (#8), Produção (#9) e Sumário Executivo (#12). Faltam o Plano de Marketing (#6), o Estudo de Mercado (#7) e a Apresentação do Negócio (#10).
+- **Números novos nos capítulos (17/12):** Plano Financeiro (#5), Organizacional (#8), Produção (#9) e Sumário Executivo (#12). A Apresentação do Negócio (#10) passou a tê-los a 18/12. Faltam o Plano de Marketing (#6) e o Estudo de Mercado (#7).
