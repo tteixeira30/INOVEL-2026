@@ -83,7 +83,7 @@ Com A + B + C:
 | Ponto | Recomendação |
 |---|---|
 | M1: Águas Santas como zona de lançamento | Sim |
-| PP27: ordem da expansão | Freguesias contíguas → resto da Maia, Valongo, Gondomar e Matosinhos → Porto e Gaia (Marketing §5.3) |
+| PP27: ordem da expansão | Freguesias contíguas → resto da Maia, Valongo, Gondomar e Matosinhos → Porto e Gaia (Marketing §5.5) |
 | PP21: preço | Manter 0,50 € + 5 %. Mostrar 0,75 € + 5 % como alavanca (*breakeven* no ano 5; acumulado de −21 k€) |
 | Q7 / PP16: valor residual | Não incluir |
 | M3: custo de aquisição de 6 € | Manter, com sensibilidade (PP23) |
